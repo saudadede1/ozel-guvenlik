@@ -113,6 +113,16 @@ input[type=search]{width:100%;height:50px;font-size:17px;border-radius:25px;bord
 @media(max-width:359px){.alt .btn{font-size:15px}}
 @media(min-width:700px){.top .w{padding-block:10px}h1{font-size:42px}}
 @media(prefers-reduced-motion:no-preference){.op b{transition:background .15s}}
+.sl-svg{display:block;width:100%;height:auto;--c1:light-dark(#5b6b7d,#8fa1b5)}
+.sl-svg path,.sl-svg circle{stroke:light-dark(#1f2733,#0f141b);stroke-width:1.2;stroke-linejoin:round}
+.sl-svg .fr{fill:light-dark(#8593a3,#77879a)}.sl-svg .sl{fill:light-dark(#b4c0cd,#a5b4c5)}.sl-svg .ic{fill:light-dark(#f3f6fa,#2a3340)}.sl-svg .nm{fill:light-dark(#6d7c8e,#c3cfdc)}.sl-svg .ko{fill:light-dark(#39434f,#55657a)}.sl-svg .mg{fill:light-dark(#dfe6ee,#39444f)}.sl-svg .yv{fill:light-dark(#c9d2dc,#4c5867)}.sl-svg .bos{fill:var(--bg)}
+.sl-svg .br{fill:#dba63a}.sl-svg .cu{fill:#b9683a}.sl-svg .kr{fill:#8f8f96}.sl-svg .ig{fill:#d8542f}.sl-svg .or{fill:#e8a33d}.sl-svg .pw{fill:#4a4a4a}.sl-svg .pt{fill:#b9b9b9;stroke:none}.sl-svg .ci{fill:#fff}
+.sl-svg .ya{fill:none;stroke:light-dark(#1c57a5,#7db4ff);stroke-width:1.8}.sl-svg .cz,.sl-svg .cr{fill:none;stroke-width:1.2;opacity:.75}.sl-svg .cr{stroke-width:2;opacity:1}.sl-svg .cb{fill:none;stroke:light-dark(#39434f,#8fa1b5);stroke-width:7}.sl-svg .mn{fill:none;stroke:#e8a33d;stroke-width:4}.sl-svg .yl{fill:none;stroke:light-dark(#1c57a5,#7db4ff);stroke-width:3}.sl-svg .mr{fill:none;stroke:#d8542f;stroke-width:2.5}.sl-svg .mk{fill:#d8542f;stroke:none}
+.sl-svg g[class^=im] path{fill:none;stroke-width:2.2;stroke:var(--m)}.sl-svg g[class^=im] .hl{stroke:var(--bg);stroke-width:5;opacity:.85}.sl-svg g[class^=im] circle{fill:var(--m);stroke:var(--bg);stroke-width:1.5}.sl-svg text{fill:var(--bg);font:700 15px Barlow,sans-serif;text-anchor:middle}
+.imd{--m:var(--ok)}.imy{--m:var(--no)}.imn{--m:var(--opt)}
+.sl-svg .kl{fill:none;stroke:light-dark(#39434f,#8fa1b5);stroke-width:5;stroke-linecap:round}.sl-svg .k6{stroke-width:11}.sl-svg text.tx{fill:var(--ink);font-weight:600;font-size:14px}.sl-svg text.k{font-weight:500;font-size:13px;fill:var(--mut)}.sl-svg text.b{font-size:26px;font-weight:700}
+.lg{margin:10px 0 0;padding:0;list-style:none;font-size:15.5px;line-height:1.4}.lg li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding-block:5px}.lg i{font-style:normal;font-weight:700;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--no);color:var(--bg);font-size:14px}.lg .d i{background:var(--ok)}.lg .n i{background:var(--opt)}
+.kb{background:var(--pale);border-radius:14px;padding:16px;margin-top:22px}.kb p+p{margin-top:12px}.kb strong{display:block;color:var(--opt)}.sahne svg+small{display:block;margin:-2px 0 10px}
 </style>
 </head>
 <body>
@@ -124,14 +134,15 @@ input[type=search]{width:100%;height:50px;font-size:17px;border-radius:25px;bord
 </div></nav>
 <dialog id="dlg"></dialog>
 <dialog id="buyuk"><div></div><button class="btn" data-x="kapat" style="margin-top:8px">Kapat</button></dialog>
+<script src="cizim.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),ana=$('ana'),dlg=$('dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KONU={hukuk:'Özel güvenlik hukuku',guv:'Güvenlik tedbirleri',cihaz:'Güvenlik sistemleri ve cihazlar',ilk:'İlk yardım',yan:'Yangın ve doğal afetler',madde:'Uyuşturucu madde bilgisi',ilet:'Etkili iletişim',kal:'Kalabalık yönetimi',kor:'Kişi koruma',kol:'Genel kolluk ile ilişkiler',silah:'Silah bilgisi'};
 const H='ABCDE',IK={geri:'<path d="M15 5l-7 7 7 7"/>',nav:'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',yer:'<path d="M6 3h12v18l-6-4.500L6 21z"/>'};
-const ic=(n,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round">${IK[n]}</svg>`;
-let QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
+const ic=(n,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${IK[n]}</svg>`;
+let NT={},TR={},QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
 // ---- kayıt: a yanıtlar {anahtar:[şık,doğru,zaman]}, f işaretler {anahtar:[1/0,zaman]}, r denemeler
 const LS='ogs1';let S={a:{},f:{},r:{},o:null};
 const oku=()=>{try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.a)S={a:v.a,f:v.f||{},r:v.r||{},o:v.o||null}}catch(e){}};
@@ -188,8 +199,19 @@ function gorsel(k){
   const f=FG[k];if(!f)return'';let x;
   if(f.b)x=`<div class="bx">${f.b.map(([t,h,l])=>`<div class="${t}"><b>${esc(h)}</b><ul>${l.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   else if(f.r){const [h,...r]=f.r;x=`<table class="${h.length>2?'t3':''}"><thead><tr>${h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${r.map(z=>`<tr>${z.map((c,i)=>`<td data-l="${esc(h[i])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`}
+  else if(f.j)x=RESIM[k];
   else x=`<button class="im" data-x="buyut" data-k="${esc(k)}" aria-label="Görseli büyüt: ${esc(f.t)}"><img src="g/${esc(k)}.png" width="${f.w}" height="${f.h}" alt="${esc(f.t)}"></button><small>Büyütmek için görsele dokun.</small>`;
-  return `<figure><h3>${esc(f.t)}</h3>${x}<figcaption>${esc(f.c)}</figcaption></figure>`;
+  return `<figure><h3>${esc(f.t)}</h3>${x}${f.c?`<figcaption>${esc(f.c)}</figcaption>`:''}</figure>`;
+}
+// şıklardaki parçaları çizim üzerinde gösterir, altında her parçanın ne işe yaradığını yazar
+const BAS={s:'Şıklar silahın neresinde?',d:'Doğru sıra, silahın üzerinde',b:'Soruda geçen parça nerede?'};
+function parcalar(q){
+  const v=q.v;if(!v)return'';const S=cizim(v.m,v.z);
+  return `<figure class="sahne"><h3>${S?BAS[v.p]:'Şıklardaki terimler'}</h3>${S}<ul class="lg">${v.m.map(([h,p,o])=>`<li class="${o===1?'d':o===2?'n':''}"><i>${h}</i><span><b>${esc(TR[p][0])}:</b> ${esc(TR[p][1])}</span></li>`).join('')}</ul></figure>`;
+}
+function bilgi(q){
+  const n=NT[q.k];if(!n)return'';
+  return `<section class="kb"><h3>${esc(n[0])}</h3><p>${esc(n[1])}</p><p><strong>Aklında kalsın</strong>${esc(n[2])}</p>${n[3]?`<p><strong>Dikkat</strong>${esc(n[3])}</p>`:''}</section>`;
 }
 function kok(q){let s='',p=0;for(const [a,b] of q.u||[]){s+=esc(q.q.slice(p,a))+'<u>'+esc(q.q.slice(a,b))+'</u>';p=b}return s+esc(q.q.slice(p))}
 // Cevap işaretlenince hemen gösterilsin mi? (yalnız 'Sınav bitince' seçilen denemede hayır)
@@ -200,7 +222,7 @@ function vSoru(){
   return `<div class="sx"><div class="w"><button class="ic" data-x="cik" aria-label="Çık">${ic('geri')}</button><div class="m">${R.p+1} / ${n}<small>${gorur()&&!R.acik&&Object.keys(R.cev).length?puanS():esc(R.ad)}</small></div>${R.sinav?`<span class="tm" id="tm">${sureYaz()}</span>`:''}<button class="ic" data-x="yer" aria-pressed="${F(q.i)}" aria-label="Soruyu işaretle" style="color:var(--opt)">${ic('yer',F(q.i))}</button><button class="ic" data-x="gez" aria-label="Bütün sorular">${ic('nav')}</button></div><div class="pb"><i style="width:${(R.p+1)/n*100}%"></i></div></div>
   <article class="w q"><small>${ad(q.i)} · ${KONU[q.t]}</small><p class="st">${kok(q)}</p>
   <div>${q.o.map((o,i)=>{let k='',e='';if(goster){if(i===q.a){k='ok';e=c===i?'Doğru bildin':'Doğru cevap'}else if(c===i){k='no';e='Senin cevabın'}}else if(c===i)k='sec';return `<button class="op ${k}" data-x="sik" data-c="${i}" ${goster?'disabled':''} aria-pressed="${c===i}"><b>${H[i]}</b><span>${e?`<em>${e}</em>`:''}${esc(o)}</span></button>`}).join('')}</div>
-  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}<h3 class="g">Neden ${H[q.a]} doğru?</h3><p>${esc(q.w)}</p><h3 class="r">Diğerleri neden yanlış?</h3><dl>${q.g.map(([a,t])=>`<div><dt>${[...a].join(', ')}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${q.f?gorsel(q.f):''}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
+  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}<h3 class="g">${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p>${esc(q.w)}</p><h3 class="r">${q.u?'Diğerleri neden cevap değil?':'Diğerleri neden yanlış?'}</h3><dl>${q.g.map(([a,t])=>`<div><dt>${[...a].join(', ')}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${parcalar(q)}${bilgi(q)}${q.f?gorsel(q.f):''}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
   <div class="alt"><div class="w"><button class="btn b2" data-x="on" ${R.p?'':'disabled'} aria-label="Önceki soru">${ic('geri').replace('<svg','<svg width="22"')}</button>${R.sinav?`<button class="btn b2" data-x="bitir">Bitir</button>`:goster||c!=null?`<button class="btn b2" data-x="cik">Listeye dön</button>`:`<button class="btn b2" data-x="goster">Cevabı gör</button>`}<button class="btn" data-x="${R.p<n-1?'son':R.sinav?'bitir':'cik'}">${R.p<n-1?c!=null||R.acik?'Sonraki':'Boş geç':R.sinav?'Sınavı bitir':'Bitti'}</button></div></div>`;
 }
 const sureYaz=()=>R.lim?sure(Math.max(0,R.lim-R.ge)):sure(R.ge);
@@ -306,6 +328,7 @@ async function yukle(){
   const r=await fetch('sorular.json');if(!r.ok)throw 0;let m='';
   if(r.body){const o=r.body.getReader(),d=new TextDecoder;let n=0;for(;;){const {done,value}=await o.read();if(done)break;n+=value.length;m+=d.decode(value,{stream:true});$('yp').value=n/1024;$('yd').textContent=`Sorular yükleniyor: ${Math.round(n/1024)} KB`}m+=d.decode()}else m=await r.text();
   const g=await(await fetch('gorseller.json')).json();for(const f of g)FG[f.k]=f;
+  const n=await(await fetch('notlar.json')).json();NT=n.not_;TR=n.terim;
   QL=JSON.parse(m);for(const q of QL){Q[q.i]=q;q.e=q.i.split('-')[0];q.z=kucuk(q.q+' '+q.o[q.a])}SN=[...new Set(QL.map(q=>q.e))];
 }
 async function start(){

@@ -1,8 +1,9 @@
 // Bütün dosyaları telefona kaydeder; uygulama internetsiz de açılır.
 // Dosyalar değişince V de değişmeli: telefon yeni sürümü o zaman indirir.
-const ON="ozel-guvenlik-",V=ON+"709a3f9f0b";
+const ON="ozel-guvenlik-",V=ON+"ac2a8fe346";
 const FILES=[
  "./",
+ "cizim.js",
  "f/barlow-latin-400-normal.woff2",
  "f/barlow-latin-500-normal.woff2",
  "f/barlow-latin-600-normal.woff2",
@@ -30,7 +31,6 @@ const FILES=[
  "g/eskal.png",
  "g/fisek.png",
  "g/halka.png",
- "g/icten.png",
  "g/kanama.png",
  "g/kbk.png",
  "g/konvoy.png",
@@ -43,12 +43,10 @@ const FILES=[
  "g/puko.png",
  "g/ruhsat.png",
  "g/safha.png",
- "g/sarjor.png",
  "g/silahli.png",
  "g/siniflar.png",
  "g/siralar.png",
  "g/surec.png",
- "g/tabanca.png",
  "g/tepki.png",
  "g/tutukluk.png",
  "g/ucgen.png",
@@ -63,6 +61,7 @@ const FILES=[
  "icon-512.png",
  "icon-m512.png",
  "manifest.webmanifest",
+ "notlar.json",
  "sorular.json"
 ];
 const doldur=async()=>{const c=await caches.open(V);const var_=new Set((await c.keys()).map(r=>r.url));await Promise.all(FILES.filter(f=>!var_.has(new URL(f,registration.scope).href)).map(async f=>{const r=await fetch(new Request(f,{cache:"no-cache"}));if(!r.ok)throw new Error(f);await c.put(new URL(f,registration.scope).href,r)}))};

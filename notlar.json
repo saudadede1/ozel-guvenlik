@@ -1,0 +1,1902 @@
+{
+"not_": {
+"surgu": [
+"Sürgüde ne var, gövdede ne var?",
+"Tabanca iki ana gruba ayrılır. Üstte ileri geri kayan sürgüde (kapak takımı) gez, arpacık, iğne, tırnak ve kovan atma boşluğu bulunur. Altta sabit duran gövdede (çerçeve) tetik, tetik korkuluğu, tetik manivelası, horoz, çıkarıcı, kabza, şarjör yuvası ve şarjör mandalı bulunur.",
+"Nişan alan, kovanı tutan ve kapsüle vuran üstte; tutan, çeken ve taşıyan altta.",
+"Tırnak ile çıkarıcı karıştırılır: tırnak sürgüde, çıkarıcı gövdededir."
+],
+"ana": [
+"Tabancanın başlıca (ana) parçaları",
+"Ana parçalar namlu, sürgü (kapak takımı), gövde (çerçeve), yerine getiren yay ve mili, bir de şarjördür. Silahı sökünce elinde kalan bu beş gruptur. Horoz, tetik, tırnak, iğne ve kabza bu grupların üzerindeki küçük parçalardır.",
+"Söktüğünde masaya dizdiğin beş şey: namlu, sürgü, gövde, yay, şarjör.",
+"“Silahın parçası” ile “başlıca parçası” farklıdır. Horoz silahın parçasıdır ama başlıca parçası sayılmaz."
+],
+"harbi": [
+"Harbi ve bakım malzemeleri",
+"Harbi, ucuna fırça ya da bez takılan namlu temizlik çubuğudur. Önce fırçayla barut ve metal kalıntısı sökülür, sonra bezle silinir, en son ince bir kat koruyucu yağ sürülür. Zımpara gibi aşındırıcı malzeme kullanılmaz.",
+"Harbi temizler, silahla birlikte çalışmaz. Bu yüzden silahın parçası değildir.",
+"Hatve, şıklarda bakım malzemesi gibi verilir. Hatve bir ölçüdür."
+],
+"bakim": [
+"Silahın bakım zamanları",
+"Tanımlı bakımlar atış öncesi, atış sonrası, haftalık, yıllık ve değişik iklim şartlarında yapılan bakımdır. Atış öncesinde namludaki toz, nem ve yağ alınır; atış sonrasında barut kalıntısı temizlenir. Parça değişimi isteyen kapsamlı bakımı ise silah teknisyeni yapar.",
+"Atıştan önce, atıştan sonra, haftada, yılda ve hava değişince.",
+"Günlük, altı aylık, zorunlu, acil durum ve kalibre bakımı uydurma şıklardır."
+],
+"atesleme": [
+"Ateşleme zinciri",
+"Tetik çekilir, tetik manivelası hareketi horoza iletir, horoz kurtulup iğneye çarpar, iğne kapsüle vurur. Kapsül alev alır, barut yanar ve oluşan gaz çekirdeği iter. Zincirin herhangi bir halkası bozulursa fişek patlamaz.",
+"Tetik, manivela, horoz, iğne; sonra kapsül, barut, çekirdek.",
+"Tırnak, gerdel, gez ve arpacık bu zincirde yer almaz. Bozulsalar da yataktaki fişek ateş alır."
+],
+"igne": [
+"Horoz düştü, silah patlamadı",
+"Horoz düşüyorsa tetik düzeni çalışıyordur. Sorun ondan sonraki halkalardadır: iğne kırık ya da kısa olabilir, iğne yayı zayıflamış olabilir, fişek hatalı veya nemli olabilir. İğne yayı zayıfsa kapsülde çok hafif bir iz kalır.",
+"Horozdan sonra sıra iğne ve fişektedir.",
+"Yiv-set aşınması, gez veya arpacık arızası silahın ateş almasını engellemez, yalnız isabeti bozar."
+],
+"tirnak": [
+"Kovan nasıl atılır?",
+"Ateşlemeden sonra sürgü geri giderken tırnak kovanı fişek yatağından çekip çıkarır. Kovan gövdedeki çıkarıcıya çarpar ve kovan atma boşluğundan dışarı fırlar. Tırnak, çıkarıcı ve kovan atma boşluğu birlikte kovan atma tertibatıdır.",
+"Tırnak çeker, çıkarıcı iter, boşluktan çıkar.",
+"Kovan içeride kalıyorsa akla ilk tırnak veya tırnak yayı gelmelidir, iğne değil."
+],
+"gerdel": [
+"Son fişekte sürgü neden geride kalır?",
+"Şarjör boşalınca gerdel en üste çıkar ve sürgü tutucuyu yukarı kaldırır. Sürgü tutucu sürgüyü geride kilitler; atıcı böylece fişeğin bittiğini anlar. Gerdel bozuksa bütün fişekler atılsa bile sürgü ileri kapanır.",
+"Sürgü geride kaldıysa fişek bitti. Kalmadıysa gerdel bozuk.",
+"Sürgünün geride kalması tek başına arıza işareti değildir."
+],
+"sarjor": [
+"Şarjörün parçaları",
+"Şarjör beş parçadan oluşur: gövde (tüp), şarjör yayı, gerdel, kapak ve kapak kilidi. Yay gerdeli iter, gerdel de fişekleri yukarı kaldırır. Yarı otomatik tabancada hazne görevini şarjör yapar.",
+"Kutu, yay, gerdel, kapak, kilit.",
+"Şarjör yuvası şarjörün değil gövdenin parçasıdır. En çok sorulan tuzak budur."
+],
+"hazne": [
+"Hazne ve fişek yatağı",
+"Fişek yatağında atışa hazır tek fişek durur; namlunun gerisindedir, içinde yiv ve set yoktur. Haznede ise atış sırası bekleyen fişekler durur. Hazne yarı otomatikte şarjör, toplu tabancada top yuvalarıdır.",
+"Yatak: sıradaki değil, atılacak olan. Hazne: sıra bekleyenler.",
+"Şarjörü çıkarmak silahı boşaltmaz. Yatakta bir fişek kalmış olabilir."
+],
+"rampa": [
+"Rampa nerede, ne yapar?",
+"Rampa, fişeğin şarjörden fişek yatağına çıkarken tırmandığı küçük eğimdir. Fişek yatağının hemen gerisinde, namlu tarafındadır. Kırılırsa fişek yatağa sürülemez.",
+"Araba rampadan garaja çıkar, fişek rampadan yatağa çıkar.",
+"Rampa sürgüde, şarjörde ya da namlu ağzında değildir."
+],
+"yay": [
+"Yerine getiren yay (icra yayı)",
+"Barut gazı sürgüyü geri iter ve bu yayı sıkıştırır. Yay açılırken sürgüyü ileri götürür, sürgü de şarjörün üstündeki fişeği yatağa sürer. Yay kırılırsa sürgü ileri gidemez, yeni fişek yatağa giremez.",
+"Adı görevini söyler: sürgüyü yerine getirir.",
+"İcra yayı ile yerine getiren yay aynı parçadır. Şarjör yayı ise başka bir yaydır."
+],
+"kurs": [
+"Namlu ile sürgü nasıl kilitlenir?",
+"Fişek patladığı anda basınç çok yüksektir. Namlu ile sürgü bu anda birbirine kilitli kalır. Kilitleme dişleri ve namlunun altındaki dirsekli kurs bunu sağlar. MP-5'te aynı işi kilitleme makaraları yapar. Kilit sayesinde güçlü fişek güvenle atılır.",
+"Kilitlenen silah güçlü fişeği kaldırır.",
+"Dirsekli kurs namlunun parçasıdır, sürgünün değil."
+],
+"tutucu": [
+"Sürgü tutucunun iki görevi",
+"Sürgü tutucu pimi sürgü ve namluyu gövdeye bağlar. Aynı parça, fişek bitince sürgüyü geride tutar. Bu yüzden silah sökülürken sürgüyü ayırmak için çıkarılır.",
+"Hem bağlar hem bekletir.",
+"Sökmede ilk çıkan parça sürgü tutucu değil, şarjördür."
+],
+"fisek": [
+"Fişeğin dört bölümü",
+"Fişek kovan, kapsül, barut ve çekirdekten oluşur. İğne kapsüle vurur, kapsül barutu tutuşturur, barut gazı çekirdeği iter. Kovan hepsini bir arada tutar ve dış etkilerden korur. 9x19 mm yazısında 9 çekirdeğin çapını, 19 kovanın boyunu gösterir.",
+"KKBÇ: kovan, kapsül, barut, çekirdek.",
+"İğne, yiv, hatve, rampa ve hazne silaha aittir, fişeğe değil."
+],
+"yivset": [
+"Yiv ve set ne işe yarar?",
+"Namlu içindeki oyuklara yiv, çıkıntılara set denir. Çekirdek bunların arasından dönerek geçer. Dönen çekirdek havada takla atmaz, hedefe ucuyla vurur, daha uzağa gider ve delme gücü artar. Yiv ve setler aşınırsa isabet, menzil ve hız düşer.",
+"Yiv oyuk, set çıkıntı. Topaç döndükçe ayakta kalır, çekirdek de öyle.",
+"“Takla atarak gitmesini sağlar” ve “hedefi parçalar” yanlış şıklardır."
+],
+"olcu": [
+"Hatve, çap ve rayyür",
+"Çap (kalibre), karşılıklı iki set arasındaki açıklıktır; milimetre ya da inçle söylenir. Hatve, çekirdeğin namluda bir tam dönüş yaparken aldığı yoldur. Rayyür, setlerin çekirdek üzerinde bıraktığı izdir ve merminin hangi silahtan çıktığını bulmaya yarar.",
+"Çap genişlik, hatve yol, rayyür iz.",
+"Üçü de silahın veya fişeğin parçası değildir. Parça sorularında şıkta görürsen dikkat et."
+],
+"nisan": [
+"Nişan hattı",
+"Doğru nişanda göz, gez, arpacık ve hedef aynı çizgidedir. Gez göze yakın ve geridedir, arpacık uçtadır. Göz arpacığa odaklanır; arpacık net, hedef hafif bulanık görünür. Arpacık en küçük titremeyi bile belli eder.",
+"Göz, gez, arpacık, hedef. Net olan arpacıktır.",
+"Hedefe bakmak doğal gelir ama netlik arpacıkta olmalıdır."
+],
+"atis": [
+"İsabetli atışın temelleri",
+"Temel atış teknikleri duruş, kabza kavrama, nişan alma, nefes kontrolü ve tetik ezmedir. Tetik, işaret parmağının birinci boğumunun etli kısmıyla ve giderek artan baskıyla düz geriye ezilir. Önce istinat boşluğu alınır; bu, tetiğin direnç noktasına kadarki boş hareketidir.",
+"Dur, kavra, nişan al, nefesini tut, tetiği ez.",
+"Tetik çekilmez, ezilir. Patlama sesini beklemek ve omzu öne vermek isabeti bozar."
+],
+"atici": [
+"İyi atıcı nasıl olur?",
+"İyi atıcı silahını tanır, korur, bakımını yapar, güvenli ve kanuna uygun kullanır, hedefini tanıdıktan sonra vurur. Silahını kimseyle paylaşmaz. İlaç, alkol veya yorgunluk varken silaha dokunmaz.",
+"Tanır, korur, bakar, kanuna uyar, sonra vurur.",
+"“Gördüğünü anında vurur” iyi bir özellik gibi görünür ama yanlıştır."
+],
+"tutukluk": [
+"Poligonda silah ateş almazsa",
+"Fişek geç patlayabilir. Bu yüzden namlu hedeften ayrılmaz, en az 15 saniye beklenir, el kaldırılıp nezaretçiye haber verilir ve komutu beklenir. Atıcı arızayı kendisi gidermez, arkasını dönmez, namluya bakmaz.",
+"Namlu hedefte, 15 saniye bekle, elini kaldır.",
+"Silahı nezaretçiye götürmek yanlıştır. Dönersen namlu insanlara döner."
+],
+"poligon": [
+"Poligon kuralları",
+"Silah yalnız atış hattında ve komutla doldurulup boşaltılır. Hazırlık hattında silah boş kalır. Fişek görevlinin komutuyla alınır. Atışı biten kişi komut gelmeden hedefe yürümez. Kontrol edilmemiş silah atış hattından çıkarılmaz.",
+"Poligonda her şey komutla başlar, komutla biter.",
+"Şıkta “komut beklemeden” geçiyorsa o davranış yanlıştır."
+],
+"aci": [
+"Dinlenirken silah nasıl tutulur?",
+"Atış arasında silah bırakılmaz. İki elle tutulur, namlu hedef yönünde ve yere 45 derece açıyla eğilir, parmak tetik korkuluğunun dışında durur. Kaza olursa mermi atıcının önündeki toprağa gider.",
+"Dik açının yarısı: 45 derece.",
+""
+],
+"guvenlik": [
+"Silahta dört temel kural",
+"Her silahı dolu say. Namluyu vurmak istemediğin hiçbir şeye çevirme. Ateş etmeye karar verene kadar parmağını tetik korkuluğunun dışında tut. Hedefini ve arkasını bil. Silah gereksiz yere dolu taşınmaz, şakası yapılmaz, bakımda bile önce güvenlik gelir.",
+"Aksi ispatlanana kadar her silah doludur.",
+"Emniyetin kapalı olması silahı boş yapmaz."
+],
+"bosalt": [
+"Silah hangi sırayla boşaltılır?",
+"Önce namlu ölü noktaya çevrilir, sonra şarjör çıkarılır, sürgü çekilip fişek yatağına gözle bakılır. Yatak boşsa sürgü bırakılır ve ölü noktaya tetik düşürülür. Şarjör takılıyken sürgü çekilirse yatağa yeni bir fişek girer.",
+"Yön, şarjör, sürgü, göz.",
+"Önce sürgü sonra şarjör sırası silahı dolu bırakır. Kazaların bilinen nedenidir."
+],
+"sokme": [
+"Sökme ve takma sırası",
+"Sökerken şarjör çıkarılır, fişek yatağı kontrol edilir, sürgü ayrılır, yerine getiren yay alınır, en son namlu çıkar. Takarken sıra tersine döner: namlu, yay, sürgü, sürgü tutucu ve en son şarjör. Zor çıkan parça çekiçle zorlanmaz.",
+"Son çıkan ilk takılır.",
+"Şıkta sürgü ya da namlu şarjörden önceyse o şıkkı ele."
+],
+"mp5sok": [
+"MP-5 nasıl sökülür?",
+"Şarjör çıkarılır, dipçik pimi çekilip dipçik ayrılır, yerine getiren yay ile mekanizma alınır, kabza ve tetik grubu çıkarılır, en son el kundağı sökülür. Tabancadaki gibi ilk iş yine şarjördür.",
+"Şarjörden başla, arkadan öne doğru git.",
+""
+],
+"mp5": [
+"MP-5 kısaca",
+"MP-5, 9x19 mm fişek atan makineli tabancadır. Hem tek tek hem seri atış yapar. Ana parçaları gövde (namluyla birlikte), mekanizma ve yerine getiren yay, kabza ve tetik tertibatı, dipçik, el kundağı ve şarjördür. Kurma kolu namlunun üstündedir ve atış sırasında hareket etmez.",
+"Kurma kolu yalnız elle kurarken çalışır, atışta durur.",
+"Kurma kolu, iğne ve fişek yatağı ana parça sayılmaz."
+],
+"secici": [
+"MP-5 atış seçici mandalı",
+"Mandalın üç konumu vardır. Üstte emniyet (E), ortada tek tek atış (T), altta seri atış (S) bulunur. Harfler Türkiye'de kullanılan modele göredir. Alman modelinde emniyet S, tek atış E, seri atış F harfidir.",
+"Yukarıdan aşağı E, T, S. Aşağı indikçe atış hızlanır.",
+"Harf sorularında “ülkemizde kullanılan” sözüne dikkat et."
+],
+"emniyet": [
+"Ana ve yardımcı emniyetler",
+"Ana emniyetler mandal, kabza ve şarjör emniyetidir. Mandal elle açılıp kapanır ve tetiği işlevsiz bırakır. Kabza emniyeti avuç içi basınca açılır. Şarjör emniyeti şarjör yokken tetiği kilitler. Horoz emniyeti, iğne emniyeti ve ikaz pimi yardımcı emniyettir.",
+"Ana üçlü MKŞ: mandal, kabza, şarjör.",
+"Fişek yatağı, tırnak, rayyür ve kemer emniyeti diye bir emniyet yoktur."
+],
+"tertibat": [
+"Silahın beş tertibatı",
+"Tertibat, birlikte tek iş yapan parça grubudur. Beş tertibat vardır: fişek verme, ateşleme, kovan atma, emniyet ve nişan. Örneğin gez ile arpacık nişan tertibatını, tırnak ile çıkarıcı kovan atma tertibatını oluşturur.",
+"Fişeği ver, ateşle, kovanı at; nişan al, emniyette tut.",
+"Tetik, hatve, el kundağı, susturucu ve geri tepme tertibatı bu beşlide yoktur."
+],
+"sinif": [
+"Silahların sınıflandırılması",
+"Silahlar ateşli, ateşsiz, kimyasal, biyolojik, nükleer silahlar ve patlayıcı maddeler diye ayrılır. Ateşli silah barut gazıyla mermi atar. Ateşsiz silah keser, deler veya bereler. Patlayıcı madde ısı ya da şokla çok miktarda gaz çıkarır.",
+"Sınıfı belirleyen, silahın nasıl zarar verdiğidir.",
+"“Elektronik”, “ilkel” ve “parlatıcı” silah sınıfı değildir. Uzun ve kısa namlu da ana sınıf değil, ateşli silahın alt ayrımıdır."
+],
+"kimbiyo": [
+"Kimyasal ve biyolojik silah farkı",
+"Kimyasal silah cansız bir maddenin etkisiyle çalışır: yakıcı, zehirleyici, bayıltıcı veya göz yaşartıcıdır. Biyolojik silah bakteri ve virüs gibi canlı etkenler ya da onların zehirlerini kullanır; hastalık yapar, çoğalır ve bulaşır.",
+"Biyo canlı demektir. Bulaşan biyolojiktir.",
+"Ezici, delici, bereleyici ve parça tesirli etkiler kimyasal değildir."
+],
+"tanim": [
+"Silah nedir?",
+"Silah, uzaktan veya yakından canlıları öldüren, yaralayan, etkisiz bırakan, hasta eden, cansızları parçalayan ya da yok eden araç ve aletlerin tümüdür. Tanım hem canlıyı hem cansızı, hem uzağı hem yakını kapsar.",
+"Tam tanımda dört şey aranır: uzak, yakın, canlı, cansız.",
+"Yalnız canlıdan veya yalnız ateşli silahtan söz eden tanım eksiktir."
+],
+"tur": [
+"Silahlar nasıl doldurulur, nasıl atar?",
+"Tek atışlı silahın haznesi yoktur, her fişek elle konur. Toplu tabancada fişekler topta durur. Yarı otomatikte ilk dolduruşu atıcı yapar, sonra her tetik çekişte bir fişek atılır. Tam otomatikte tetik basılı tutuldukça şarjör boşalana kadar atış sürer.",
+"Yarı otomatik: bir çek, bir at. Tam otomatik: basılı tut, hepsini at.",
+"İki türde de ilk dolduruşu atıcı yapar."
+],
+"hareket": [
+"Tek hareketli ve çift hareketli",
+"Tek hareketli tabancada horoz önce kurulur, tetik yalnız kurulu horozu düşürür. Çift hareketli tabancada tetik tek çekişte horozu hem kurar hem düşürür. Bu ayrım silahın kaç fişek attığını değil, tetiğin kaç iş yaptığını anlatır.",
+"Tetiğin yaptığı işi say: bir iş tek, iki iş çift hareketli.",
+"Yarı otomatik olmak ile çift hareketli olmak ayrı şeylerdir. Bir tabanca ikisi birden olabilir."
+],
+"toplu": [
+"Toplu tabanca (revolver)",
+"Toplu tabancada şarjör, sürgü ve yerine getiren yay yoktur. Fişekler toptaki yuvalarda bekler, hazne görevini bu yuvalar yapar. Boş kovanları çıkarıcı yıldız topluca iter, yani tırnağın işini görür. Horoz, tetik ve namlu iki tabancada da vardır.",
+"Şarjör yerine top, tırnak yerine yıldız.",
+""
+],
+"namluboy": [
+"Kısa ve uzun namlulu silahlar",
+"Kısa namlulu ateşli silahlar tek atışlı, toplu, otomatik (şarjörlü) ve makineli tabancalardır. Av tüfeği ve piyade tüfeği uzun namluludur. Hafif ateşli silahların isabeti yüksek, menzili ve tahrip gücü ağır silahlara göre azdır.",
+"Adında tabanca geçen kısa, tüfek geçen uzun namluludur.",
+"“Mekanik tabanca” diye bir sınıf yoktur."
+],
+"balistik": [
+"Balistiğin üç bölümü",
+"İç balistik namlunun içini inceler: barut miktarı, basınç, kirlenme, imalat hatası ve çekirdek ağırlığı. Dış balistik havadaki uçuşu inceler: rüzgâr, hava yoğunluğu, ısı, çekirdeğin şekli ve ağırlığı. Hedef balistiği çarpma anını inceler: vuruş hızı, vuruş açısı, çekirdeğin biçimi ve cinsi.",
+"Mermiyi takip et: namluda iç, havada dış, hedefte hedef balistiği.",
+"Çekirdeğin ağırlığı üçünü de etkiler. Barut yalnız iç balistiktedir."
+],
+"adli": [
+"Balistik ve komşu bilimler",
+"Balistik, merminin namludaki, havadaki ve hedefteki hareketini inceler. Adli balistik, silahlı olaylardan toplanan bulguları inceleyip delil hâline getirir. Kriminoloji suçun nedenlerini, kriminalistik delillerin bilimsel incelenmesini, grafoloji el yazısını ele alır.",
+"Mermi varsa balistik, yazı varsa grafoloji, suçun nedeni varsa kriminoloji.",
+""
+],
+"belge": [
+"Silah belgeleri",
+"Silahı üzerinde taşımak için taşıma ruhsatı, yalnız ev veya iş yerinde tutmak için bulundurma ruhsatı alınır. Bulundurma ruhsatlı silahı başka yere götürmek için mülki amirden silah nakil belgesi gerekir. Nakilde silah boş, şarjör ayrı olur; belgedeki kişi, gün ve güzergâh dışına çıkılmaz.",
+"Üzerinde taşıma, evde bulundurma, yolda nakil.",
+"Belgede adı olmayan yakın akraba bile nakil yapamaz."
+],
+"gorevsilah": [
+"Görev silahı",
+"Kişi ve kuruluşlara silah alma ve bulundurma izni valilikçe verilir. Görev silahı görevliye değil kuruma aittir. Görevli kimlik kartının yanında özel güvenlik silah taşıma/bulundurma belgesini de taşır. Silahı yalnız görev alanında ve görev süresince taşır, devir teslimi deftere yazar.",
+"Silah kurumun, sorumluluk senin.",
+"Görev silahı eve götürülmez. Kişisel ruhsat bu belgenin yerini tutmaz."
+],
+"kanun": [
+"Silahla ilgili kanunlar",
+"5188 sayılı Kanun özel güvenlik görevlisinin silah taşıma yetkisini düzenler. 6136 sayılı Kanun kişilerin ateşli silah ve bıçaklarını, 2521 sayılı Kanun yivsiz av tüfeklerini düzenler. Silah ruhsatı için 21 yaşını doldurmak gerekir. Devredilecek veya imha edilecek görev silahı için kriminal laboratuvardan ekspertiz raporu alınır.",
+"5188 görev, 6136 ruhsat, 2521 av tüfeği.",
+""
+],
+"giris": [
+"Silahla girilemeyen yerler",
+"Taşıma ruhsatı her yere silahla girme hakkı vermez. Sınavda en çok mahkeme salonu, ceza ve tutukevi, eğitim kurumu, sendika, toplantı ve gösteri yürüyüşü ile spor karşılaşmaları sorulur. Metro, otogar, sinema, banka ve alışveriş merkezi bu listede sayılmaz.",
+"Adalet, ceza, gösteri, spor.",
+"Bir yerin girişinde dedektör olması onu kanundaki listeye sokmaz."
+],
+"cesit": [
+"Fişek türleri",
+"Muharebe fişeği gerçek çekirdeklidir. Manevra fişeğinde çekirdek yoktur, yalnız ses çıkarır. Eğitim fişeği doldurma ve boşaltma çalışmak içindir. Tabancada en yaygın çap 9x19 mm Parabellum'dur. 7,65 mm Browning daha küçük, 5,56 mm ise tüfek fişeğidir.",
+"Parabellum 9x19, MP-5 de aynı fişeği atar.",
+"Balistik bir bilim dalıdır, fişek türü değildir."
+],
+"dolmaz": [
+"Fişek yatağa neden sürülmez?",
+"Fişeğin yatağa girmesi için şarjör tam oturmalı, gerdel ve şarjör yayı fişeği kaldırmalı, yerine getiren yay sürgüyü ileri itmeli, rampa sağlam, yatak temiz ve fişek uygun çapta olmalıdır. Önceki kovan içeride kaldıysa da yeni fişek giremez.",
+"Fişeğin yolunu izle: şarjör, rampa, yatak. Yol üzerinde olmayan parça suçsuzdur.",
+"Barut, iğne, yiv-set, gez ve arpacık bu yolun üzerinde değildir."
+],
+"namlu": [
+"Namlu ne yapar?",
+"Namlu, çekirdeğe hız ve yön veren çelik borudur. Gerisinde fişek yatağı, içinde yiv ve set bulunur. Ömrünü uzatmak için her atıştan sonra harbiyle temizlenir; el dolgusu ve rutubetli fişek kullanılmaz.",
+"Namlu yön ve hız verir, gövde taşır.",
+""
+],
+"supriz": [
+"Sürpriz atış çalışması",
+"Hoca şarjöre dolu ve boş fişekleri karışık koyar. Atıcı hangisinin patlayacağını bilmez. Boş fişekte silah hâlâ aşağı oynuyorsa atıcının sesi bekleyip tetiği kaçırdığı ortaya çıkar.",
+"Patlamayınca hata görünür.",
+""
+],
+"c_renk": [
+"X-ray'de renkler",
+"Organik maddeler turuncu, inorganik maddeler ve metaller mavi, ikisinin karışımı yeşil görünür. Işının geçemediği kurşun gibi yoğun maddeler siyahtır. Renk farkı maddelerin yoğunluğundan ve yapısından gelir.",
+"Turuncu yemek ve patlayıcı, mavi metal, yeşil karışık, siyah kurşun.",
+"Patlayıcı ve narkotik de organiktir, turuncu görünür. Pembe ve beyaz madde rengi değildir."
+],
+"c_xray": [
+"X-ray cihazı",
+"X-ray, çanta ve koli gibi kapalı eşyanın içini gösterir. Ana parçaları X ışını kaynağı, tünel, konveyör bant, kurşun vinil perdeler, dedektörler ve ekrandır. Perdeler ışının dışarı sızmasını önler. FWD tuşu bandı ileri götürür.",
+"Forward ileri, perde radyasyonu tutar.",
+"Canlı X-ray'den geçirilmez. Çalışırken bakım yapılmaz. Dozimetre cihazın parçası değil, ayrı bir radyasyon ölçerdir."
+],
+"c_metal": [
+"Metal dedektörleri",
+"Metal dedektörü manyetik alan oluşturur, metal bu alanı bozunca alarm verir. El tipi vücuda 2,5–7,5 cm uzaktan, değdirmeden ve paralel tutulur. Kapı tipi yalnız metali algılar.",
+"İki buçuktan yedi buçuğa.",
+"Maya, uyuşturucu ve plastik patlayıcı metal dedektöründe ses çıkarmaz."
+],
+"c_iz": [
+"İz dedektörü ve trap",
+"İz dedektörü patlayıcı ve narkotik maddelerin gözle görülmeyen, nanogram düzeyindeki kalıntısını bulur. Örnek, “trap” denen özel kâğıtla yüzeye sürülerek alınır ve cihazda incelenir.",
+"Trap topla, cihaz tanısın.",
+"İz dedektörü yangın algılama sisteminin parçası değildir."
+],
+"c_eds": [
+"EDS / EDDS",
+"EDS, patlayıcı tespit sistemi demektir (Explosive Detection System). Uçağın altına verilen bagajı otomatik tarar. Bu yüzden havalimanlarına özgüdür.",
+"E patlayıcı, D tespit, S sistem.",
+""
+],
+"c_sivi": [
+"Sıvı dedektörü",
+"Sıvı dedektörü cam ve plastik gibi metal olmayan kapların içindeki yanıcı ve patlayıcı sıvıyı kabı açmadan tanır. Sınavda kabul edilen en fazla kap kalınlığı 9 mm'dir.",
+"Cam ve plastikte çalışır, metalde çalışmaz.",
+""
+],
+"c_biyo": [
+"Biyometrik geçiş sistemi",
+"Kişinin değişmeyen bedensel özelliğini okur: parmak izi, yüz, iris, retina, damar, el geometrisi ve ses. Yüksek güvenlikli iç alanlarda kullanılır, çünkü önceden kayıt gerekir.",
+"Unutulmaz, kaybolmaz, ödünç verilmez.",
+"Kart, şifre, imza ve boy biyometrik değildir. Ziyaretçi girişine iris tanıma kurulmaz."
+],
+"c_fiz": [
+"Fiziki mi, elektronik mi?",
+"Duvar, çit, tel örgü, bariyer, kapan, turnike ve koruyucu aydınlatma fiziki önlemdir. Kartlı geçiş, kart okuyucu, kamera, dedektör ve alarm elektronik sistemdir. İleri düzey korumada dış çember tesisten en az 200 metre uzakta kurulur.",
+"Engelliyorsa fiziki, algılıyorsa elektronik.",
+"Elektrikli tel örgü adına rağmen fiziki sayılır."
+],
+"c_gecis": [
+"Geçiş sistemleri",
+"Kartlı geçiş, kimin nereye ne zaman girdiğini denetler ve kaydeder. Bileşenleri kart, okuyucu, kontrol paneli, yazılım ve kapı kilididir. Tam boy turnike yerden tavana kadar uzanır, üstünden atlanamaz.",
+"Kart kimin girdiğini, X-ray neyin girdiğini söyler.",
+"Kamera kartlı geçişin değil, CCTV'nin parçasıdır."
+],
+"c_cctv": [
+"CCTV: kapalı devre kamera",
+"CCTV izler, kaydeder ve ekranda gösterir. Kör nokta, kameranın doğru yere ve açıya konmasıyla önlenir. Kayıtlar en az 30 gün saklanır.",
+"İzle, kaydet, 30 gün sakla.",
+"Kamera çantanın içini göstermez, onu X-ray yapar."
+],
+"c_kam": [
+"Kamera türleri",
+"PTZ kamera sağa sola döner (pan), yukarı aşağı hareket eder (tilt) ve yakınlaştırır (zoom). Termal kamera ısıyı görüntüler, ışığa gerek duymaz. Araç altı görüntüleme sistemi aracın altını eski kayıtla karşılaştırır.",
+"Pan yatay, tilt dikey, zoom yakın.",
+"Lens kameranın parçasıdır, kamera türü değildir."
+],
+"c_pir": [
+"PIR ve öteki algılayıcılar",
+"PIR (pasif infrared) dedektör, insandan yayılan kızılötesi ısıyı ve onun hareketini algılar. Kendisi ışın yaymaz, bu yüzden pasif denir. Sensör, güvenlik sisteminin temel bileşenidir.",
+"Pasif: yaymaz, bekler ve algılar.",
+""
+],
+"c_yangin": [
+"Yangın algılama dedektörleri",
+"Yangın algılama ve uyarma sisteminde duman, ısı, alev ve gaz dedektörleri kullanılır.",
+"Duman, ısı, alev, gaz.",
+"İz ve metal dedektörü yangın sisteminde bulunmaz."
+],
+"c_yetki": [
+"Cihazları hangi yetkiyle kullanırız?",
+"Cihazla kontrol yetkisi 5188 sayılı Kanun'un 7. maddesinden gelir. Radyasyon denetimini Nükleer Düzenleme Kurumu yapar. Kapı dedektörlerinde TSA uluslararası kabul gören standartlardandır.",
+"Yetki 7. madde, radyasyon NDK.",
+"Jop, kelepçe ve silah kişisel teçhizattır; dedektör teknik kontrol cihazıdır."
+],
+"g_ifade": [
+"Kolluğun işi, senin işin değil",
+"İfade alma, sorgulama, soruşturma, gözaltı, kimlik tespiti, parmak izi ve fotoğraf alma, delil inceleme özel güvenliğin yetkisinde değildir. Özel güvenlik önler, korur, yakalar ve tutanakla genel kolluğa teslim eder.",
+"“Şüphelinin ifadesini almak” gördüğün her listede yanlıştır.",
+"Kimlik bilgilerini not etmek serbesttir, bu kimlik tespiti sayılmaz."
+],
+"g_silahgel": [
+"Kapıya silahla gelen kişi",
+"Taşıma ruhsatlı silah emanete alınmaz; kişiyi alana almamak gerekir. Ruhsatsız veya ruhsatı gösterilemeyen silah suç şüphesidir: kişi yakalanır, silah emanete alınır, genel kolluk çağrılır ve ikisi tutanakla teslim edilir.",
+"Ruhsatlı: emanet yok. Ruhsatsız: yakala, emanete al, bildir.",
+"Alışveriş merkezi 6136'da silahla girilemeyecek yerler arasında sayılmaz."
+],
+"g_paket": [
+"Şüpheli paket",
+"Pakete dokunulmaz, açılmaz, yeri değiştirilmez. Çevre boşaltılır, şerit çekilir, yaya ve araç girişi kapatılır, genel kolluğa haber verilir. Basın dahil kimse şeridin içine alınmaz. X-ray'de şüpheli cisim görülürse bant durdurulur, çanta cihazda kalır.",
+"Dokunma, boşalt, kapat, haber ver.",
+"“Güvenli yere taşır” ifadesi en sık verilen tuzaktır."
+],
+"g_tutanak": [
+"Tutanak nasıl yazılır?",
+"Bölümleri başlık, giriş, metin, sonuç, tarih ve imzadır. Beş N bir K sorularına yanıt verir. Yalnız görülen ve yapılan yazılır; yorum, öneri ve kişisel görüş yazılmaz. İmza atmak istemeyen için “imzadan imtina etti” notu düşülür.",
+"Tutanak ne olduğunu yazar, ne düşündüğünü değil.",
+"Paraf ve karar bölümü yoktur. Görüş ve öneri rapora yazılır."
+],
+"g_tuttur": [
+"Hangi tutanağı özel güvenlik tutar?",
+"Özel güvenlik olay, yakalama, suçüstü, emanete alma, teslim-tesellüm, terk edilmiş eşya ve görgü tespit tutanağı tutabilir. İfade alma, teşhis, yer gösterme ve gözaltı tutanakları soruşturma işlemidir, bunları kolluk düzenler.",
+"Yaptığın işin tutanağını tutarsın. İfade almıyorsan ifade tutanağın da olmaz.",
+"Olay sürerken yakalamada suçüstü tutanağı, bulunan eşyada emanete alma tutanağı düzenlenir."
+],
+"g_rapor": [
+"Rapor nedir?",
+"Rapor, bir konu veya olay hakkında üst makamı bilgilendirmek için yazılır. Tutanaktan farkı görüş ve öneri içerebilmesidir. Hizmetin etkinliğini ve verimliliğini ölçen rapora değerlendirme raporu denir.",
+"Tutanak olayı belgeler, rapor üste bilgi verir.",
+"Kâğıt boyu ve kenar boşluğu şekil kuralıdır, içerik kuralı değildir."
+],
+"g_risk": [
+"Risk analizi ve güvenlik planı",
+"Önce riskler belirlenir, sonra değerlendirilir, en son önem sırasına göre kontrol altına alınır. Tehlike zarar verebilecek durum, risk ise o zararın gerçekleşme ihtimalidir. Güvenlik, yasal düzenin sürmesi ve insanların korkusuz yaşamasıdır.",
+"Belirle, değerlendir, kontrol et.",
+"Plan yapılmadan “ne olur ne olmaz” diye rastgele tedbir alınmaz."
+],
+"g_plan": [
+"İyi güvenlik planının özellikleri",
+"Plan dinamiktir: geliştirilir, artırılır, azaltılır. Caydırıcıdır, uygulanabilirdir, fayda-maliyet dengesini gözetir ve insanların özgürlüğünü gereksiz kısıtlamaz.",
+"Esnek, caydırıcı, ölçülü, hesaplı.",
+"Görevlinin rahatı, en pahalı cihaz, son sistem veya sürekli artan personel ölçüt değildir."
+],
+"g_devyon": [
+"Devriye yöntemleri",
+"Dört yöntem vardır. Rutin devriyede bölge gelişigüzel gezilir. Planlı devriyede yer ve zaman önceden bellidir. Geri dönüşlü devriyede kontrol edilen yere beklenmedik biçimde yeniden dönülür. Dairesel devriyede merkezden dışa ya da dıştan içe halka çizilir.",
+"Rutin, planlı, geri dönüşlü, dairesel.",
+"Sınırlı, olağanüstü, doğrusal, bölgesel, kararsız ve kombine devriye uydurmadır."
+],
+"g_dev": [
+"Devriyede doğru davranış",
+"Devriyenin en önemli özelliği caydırıcı olmasıdır. Bu yüzden üniformalı ve görünür gezilir, saat ve güzergâh sık sık değiştirilir, öteki devriyelerle irtibat kesilmez, bölge izinsiz terk edilmez. Yolda yemek yenmez.",
+"Görün, değiş, haberleş.",
+"“Her zaman aynı güzergâh” ifadesi yanlıştır."
+],
+"g_devhaz": [
+"Devriyeye hazırlık",
+"Devriyeden önce üç hazırlık yapılır: psikolojik, zihinsel ve fiziksel. Telsiz, fener, not defteri, kalem ve düdük gibi teçhizat alınır.",
+"Ruh, akıl, beden.",
+"Ekonomik, sosyolojik ve toplumsal hazırlık yoktur. Kamera, dergi ve cep telefonu devriye teçhizatı değildir."
+],
+"g_gorev": [
+"Görevlerin türleri",
+"Suç olmadan yapılan her şey önleyici görevdir: gözlem, girişte arama, caydırma. Suçtan sonrası adli görevdir: yakalama, delili koruma. Bulunan eşyayı emanete almak koruyucu, yaşlıya veya yangında kalana yardım etmek yardım görevidir.",
+"Önce önleyici, sonra adli.",
+"İdari, siyasi, takip ve “dış görev” özel güvenliğin görev türü değildir."
+],
+"g_telsiz": [
+"Telsiz kullanımı",
+"Konuşma kısa ve açık olur. Mandala basılıp kısa süre beklenir, sonra konuşulur. Başkası konuşurken mandala basılmaz, çünkü yayın kesilir. Ses kısık tutulur.",
+"Dinle, bas, bekle, konuş, bırak.",
+"Telsiz dinlenebilir. Gizli ve özel konu konuşulmaz."
+],
+"g_halka": [
+"Kontrol noktasının halkaları",
+"Dıştan içe doğru: uzak çevre (en dış halka), ana giriş (dış halka), bina girişi (orta halka) ve kritik alan (iç halka). İlk savunma ana giriştedir. Kişi ve eşya kontrolü orta halkada yapılır. İç halkaya yalnız izinliler girer.",
+"Dış: savun. Orta: ara. İç: yalnız yetkili.",
+"Duvar, çit ve tel örgü dış çevreye kurulur, iç halkaya değil. Dış halkada görevli üniformalı olur."
+],
+"g_kont": [
+"Kontrol noktasının kuralları",
+"Amaç suç unsuru eşyanın, şüpheli kişi ve aracın içeri girmesini önlemektir. Nokta sayısı az tutulur, sabit ve dayanıklı kurulur. Sık gelen ziyaretçi ve personel de kontrol edilir. Cihazdan geçmeyi reddeden içeri alınmaz, girmekten vazgeçen de tutulmaz.",
+"Herkes kontrol edilir, geçmeyen girmez.",
+"Çantadaki evrak okunmaz, televizyon bulundurulmaz, cihaz başındaki görevli sık değiştirilir."
+],
+"g_kontgor": [
+"Kontrol noktasında kimler olur?",
+"Noktada yönlendirme, kontrol, cihaz (X-ray) ve koruma görevlileri bulunur. Suç eşyasını veya tehlikeli eşyayı bulup emanete alan kontrol görevlisidir.",
+"Yönlendir, tara, kontrol et, koru.",
+"Danışma, inceleme, izleme, sorgulama ve kimlik tespit görevlisi bu listede yoktur. İzleme görevlisi kamera odasındadır."
+],
+"g_elle": [
+"Çantaya ve üste elle bakılır mı?",
+"Özel güvenlik cihazla kontrol eder. Şüphe varsa çantanın sahibinden açması istenir. Görevli çantayı, bagajı veya kişinin üstünü elle arayamaz. İstisna, özel kanunun izin verdiği ve genel kolluğun gözetiminde olan yerlerdir; örneğin spor alanları.",
+"Sen açma, sahibine açtır.",
+"Konser ve alışveriş merkezinde elle arama yapılmaz."
+],
+"g_arac": [
+"Araç kontrol noktası",
+"Araç ve sürücü bilgisinin önceden bilinmesi güvenliği artırır. Araç altı ayna veya kamerayla görüntülenir. Bagaj ve kapalı bölmeleri aramak özel güvenliğin işi değildir, şüphede genel kolluk çağrılır.",
+"Altına bakılır, içi aranmaz.",
+""
+],
+"g_spor": [
+"Spor alanında görev (6222)",
+"Görevliler usulsüz ve biletsiz seyirci girişini önler, yasak maddeyi engeller, düzeni bozanı genel kolluğa bildirir ve seyirci alanı boşaltana kadar yerinde kalır. Görevlilerin kimlik bilgileri karşılaşmadan en geç 48 saat önce kolluğa bildirilir.",
+"Bildirim zabıtaya veya savcıya değil, genel kolluğa.",
+"Stat dışındaki seyyar satıcı zabıtanın işidir. Cep telefonu yasak madde değildir."
+],
+"g_kamera": [
+"Kamera izleme odası",
+"Odaya yalnız yetkililer girer. Olay hem ilgiliye bildirilir hem deftere yazılır. Kayıtlar en az 30 gün saklanır. Yerine görevli gelmeden oda terk edilmez.",
+"Kapı kapalı, defter açık, kayıt 30 gün.",
+"Evlerin içine yakınlaştırma yapmak özel hayatın ihlalidir."
+],
+"g_olay": [
+"Olay yerini koruma",
+"Olay yeri şeritle çevrilir, giriş çıkış durdurulur, iz ve delile dokunulmaz, gelen genel kolluğa devredilir. Yaralı varsa önce ona yardım edilir. Basın, meraklı ve mağdur yakını içeri alınmaz.",
+"Çevir, dokundurma, devret.",
+"Şüphelinin elini yüzünü yıkaması kan ve barut artığını siler. İzin verme."
+],
+"g_delil": [
+"Bulgu ve delil türleri",
+"Bulgu, henüz hukuki nitelik kazanmamış maddi unsurdur; davayla ilgisi kurulunca delil olur. Silah, kovan ve mektup fizikseldir. Kan, kıl ve tükürük biyolojiktir. Atış artığı ve uyuşturucu kimyasaldır. Tanık sözü beyan delilidir.",
+"Tutuyorsan fiziksel, canlıdan geldiyse biyolojik, artıksa kimyasal.",
+"Maddi delil tanık sözünden daha güvenilirdir."
+],
+"g_parmak": [
+"Parmak izi",
+"Parmak izi değişmez, değiştirilemez, kimseninkine benzemez, sınıflandırılabilir ve arşivlenebilir. Her tür yüzeyde bulunabilir. Bulgu türü olarak “iz bulgular” içindedir ve kişiyi tek başına tanıtır.",
+"Değişmez, benzemez, tasnif edilir.",
+"“Tasnif edilemez” ve “biyolojik bulgudur” yanlış şıklardır."
+],
+"g_eskal": [
+"Eşkal tarifi",
+"Eşkal, kişinin dışarıdan görülen özelliklerinin tarifidir: cinsiyet, yaş, boy, kilo, vücut yapısı, saç, göz, yüz, giysi ve yara izi, dövme gibi ayırt edici izler.",
+"Fotoğrafta görünmeyen şey eşkal değildir.",
+"Karakter, mizaç ve korku gibi iç özellikler eşkale yazılmaz."
+],
+"g_suphe": [
+"Şüpheli kişi ve araç",
+"Mevsime uymayan kıyafet, amaçsız dolaşma, plakası sökük veya sahte araç, uzun süre terk edilmiş araç şüphe nedenidir. Aracın eski ya da yeni model olması, mevsime uygun giyinmek şüphe nedeni değildir.",
+"Ortama uymayan şey şüphelidir.",
+""
+],
+"g_durdur": [
+"Durdurma",
+"Durdurma için makul bir neden gerekir. Görevli kendini tanıtır, nedeni söyler, nazik ve tetikte olur. Kişi kaba davransa bile sakin kalınır. Durdurulan her kişinin bilgisi kayda geçirilmez.",
+"Tanıt, açıkla, sakin kal.",
+""
+],
+"g_zor": [
+"Zor kullanmanın şartları",
+"Üç şart birlikte aranır: kanuni dayanak, zorunluluk ve orantılılık. Kademesi bedeni kuvvet, maddi güç, silahtır. Direnç kırılınca zor da biter.",
+"Kanun, zorunluluk, denge.",
+"Silah maddi güç sayılmaz, ayrı ve son kademedir. Zor kullanma cezalandırma aracı değildir."
+],
+"g_konut": [
+"Konuta hangi hâlde girilir?",
+"Görev alanındaki konut ve iş yerine yangın, deprem gibi afetlerde ve imdat istendiğinde girilir. Gaz patlaması da böyledir ve yardım görevidir.",
+"Afet veya imdat.",
+"Gürültü konuta girme nedeni değildir, kolluğa bildirilir."
+],
+"g_arama": [
+"Adli arama, önleme araması",
+"Suç işlendikten sonra şüpheliyi veya delili bulmak için yapılan arama adlidir. Suç işlenmeden, can ve mal güvenliği için umuma açık yerlerde yapılan arama önlemedir. Hâkim, savcı, vali, kaymakam, milletvekili ve avukat gibi kişilerin aranması özel hükme bağlıdır.",
+"Suçtan önce önleme, suçtan sonra adli.",
+"Kurum amiri ve bürokrat özel hükümlü kişi değildir."
+],
+"g_nokta": [
+"Nokta görevi",
+"Nokta görevlisi yerini izinsiz terk etmez, uyanık kalır, çevresini gözler. Gerektiğinde kabinden çıkıp müdahale eder. İhtiyaçlar noktada değil, nöbetleşe verilen molada giderilir.",
+"Yerinde, uyanık, müdahaleye hazır.",
+"Oyalayıcı işle uğraşmak, noktada yemek yemek yanlıştır."
+],
+"g_yakala": [
+"Suçla karşılaşınca müdahale",
+"Suç işlenirken müdahale imkânı varsa önce olay durdurulur, ardından kolluk aranır. Yakalanan kişi olay yerinde muhafaza edilir ve gelen genel kolluğa tutanakla teslim edilir. Yakalama hâkim kararı olmaksızın ve geçici olarak yapılır.",
+"Durdur, yakala, ara, teslim et.",
+"Kişi karakola götürülmez, gözaltına alınmaz. Ağır suçta şikâyet beklenmez."
+],
+"g_kimlik": [
+"Kimlik nerede sorulmaz?",
+"Kimlik yalnız m.7'de sayılan yerlerde sorulur: etkinlikler, törenler, ulaşım tesisleri. Fabrika, hastane ve alışveriş merkezi bu listede yoktur.",
+"Etkinlik, tören, terminal.",
+"Kimlik göstermeyene zor kullanılmaz, alana alınmaz."
+],
+"g_guzer": [
+"Güzergâh ne zaman görev alanıdır?",
+"Para nakli, değerli eşya nakli ve cenaze töreni gibi güzergâhı olan işlerde yolun tamamı görev alanıdır. İşe gidiş ve eve dönüş görev sayılmaz.",
+"Taşıdığın bir şey varsa yol görevdir.",
+""
+],
+"g_kanun": [
+"Akılda tutulacak kanun numaraları",
+"5188 özel güvenlik, 6222 sporda şiddet, 6284 ailenin korunması ve kadına karşı şiddet, 5442 il idaresi, 6136 ateşli silahlar, 2559 polis vazife ve salahiyet kanunudur. Şiddet şüphesi, başvuru olmasa da kolluğa bildirilir.",
+"62-84 aile, 62-22 spor, 54-42 vali.",
+""
+],
+"g_yetki": [
+"Özel güvenliğin yetki sınırı",
+"Yetki 5188 m.7'dedir: cihazla kontrol, sayılan yerlerde kimlik sorma, yakalama, emanete alma, olay yerini koruma, afet ve imdatta konuta girme, zor kullanma. Tehlike doğurabilecek eşyayı alıp saklamaya emanete alma denir.",
+"Cihaz, kimlik, yakalama, emanet, koruma, imdat, zor.",
+"Amirin emri de hukuka uygunsa yerine getirilir, koşulsuz değildir."
+],
+"h_yetki": [
+"5188 m.7: yetki listesi",
+"Özel güvenlik; dedektör, X-ray ve duyarlı kapıyla kontrol eder, kanunda sayılan yerlerde kimlik sorar, yakalar, eşyayı emanete alır, olay yerini korur, afet ve imdatta konuta girer, şartları oluşunca zor kullanır. İfade alma, delil toplama, gözaltı, tutuklama ve karakola götürme yetkisi yoktur.",
+"Kontrol et, sor, yakala, koru, teslim et. Gerisi kolluğun işidir.",
+"Kimlik sormak vardır, kimlik tespiti yoktur. Delili korumak vardır, delil toplamak yoktur."
+],
+"h_elle": [
+"Elle üst araması",
+"5188 m.7 aramayı cihazla sınırlar: duyarlı kapı, dedektör, X-ray. Elle aramanın tek istisnası 6222 sayılı Kanun'dur; spor alanında, genel kolluğun gözetim ve denetiminde yapılır.",
+"El yok, cihaz var. Tek istisna: maç ve yanında polis.",
+"Kurum müdürünün veya rektörün emri elle arama yetkisi doğurmaz."
+],
+"h_yakala": [
+"Yakalama",
+"Suçüstünde herkes geçici yakalama yapabilir (CMK m.90). Özel güvenlik ayrıca görev alanında hakkında yakalama emri veya mahkûmiyet kararı bulunanı ve olay yerindeki tedbirlere aykırı davrananı yakalar. Yakalanan kişi derhal genel kolluğa bildirilir ve teslim edilir.",
+"Yakala, bildir, teslim et.",
+"Yalnız iddiaya veya borca dayanarak yakalama yapılamaz. Kontrolü reddeden kişi de yakalanmaz, içeri alınmaz."
+],
+"h_kimlik": [
+"Nerede kimlik sorulur?",
+"Kimlik sorma yetkisi kanunda sayılan yerlerle sınırlıdır: toplantı, konser, spor karşılaşması, sahne gösterisi, cenaze ve düğün törenleri ile hava meydanı, liman, gar, istasyon ve terminal gibi toplu ulaşım tesisleri.",
+"Tören, gösteri ve terminal.",
+"Park ve bahçe bu listede yoktur."
+],
+"h_zor": [
+"Zor kullanma",
+"Zor kullanma son çaredir ve kademelidir: önce bedeni kuvvet, sonra kelepçe, cop gibi maddi güç, en son silah. Kanuna uygun, zorunlu ve tehlikeyle orantılı olmalıdır. Yetki 5188 m.7'de Medeni Kanun m.981, Borçlar Kanunu m.64 (eskisinde m.52), Ceza Kanunu m.24 ve 25'e dayanır.",
+"Beden, madde, silah. Hep en hafifinden başla.",
+"Tehlikeye bilerek kendisi yol açan kişi zorunluluk hâlinden yararlanamaz."
+],
+"h_kelepce": [
+"Kelepçe ne zaman takılır?",
+"Yakalanan kişinin kaçacağına ya da kendisi veya başkaları için tehlike oluşturduğuna ilişkin belirti varsa kelepçe takılabilir (CMK m.93). Kelepçe ayrıca komisyonun izin verdiği teçhizat arasında olmalıdır.",
+"Kaçma ya da zarar verme belirtisi yoksa kelepçe yok.",
+""
+],
+"h_emanet": [
+"Emanete alma",
+"Terk edilmiş veya bulunmuş eşya ile suç teşkil eden ya da delil olabilecek eşya emanete alınır ve genel kolluğa derhal bildirilir. Sahibi çıkan eşya teslim-tesellüm tutanağıyla verilir.",
+"Al, bildir, tutanakla ver.",
+"Taşıma ruhsatlı silah emanete alınmaz. Sahibi silahıyla içeri de sokulmaz."
+],
+"h_alan": [
+"Görev alanı ve süresi",
+"Yetki yalnız görev alanında ve görev süresince kullanılır; kimlik yakada görünür olmalıdır. Para ve değerli eşya naklinde güzergâhın tamamı, kişi korumada korunan kişiyle birlikteyken bütün ülke görev alanıdır. Kişi yanında değilse izin verilen il sınırları geçerlidir.",
+"Yer, zaman, yaka kartı: üçü birlikte.",
+"Görev alanının dışında özel güvenlik görevlisi sıradan vatandaştır."
+],
+"h_olay": [
+"Suçla karşılaşınca ne yapılır?",
+"Olay yeri ve deliller korunur, suça el konur, işlenmesi önlenir, sanık varsa yakalanır ve durum derhal genel kolluğa bildirilir. Delile dokunulmaz, ifade alınmaz, soruşturma yapılmaz.",
+"Koru, önle, yakala, haber ver.",
+"Bildirim savcıya değil genel kolluğa yapılır. Savcıyı kolluk bilgilendirir."
+],
+"h_kolluk": [
+"Genel kolluk, özel kolluk",
+"Genel kolluk polis, jandarma ve sahil güvenliktir. Özel kolluk, özel kanunla belirli bir iş için kurulur: belediye zabıtası, orman muhafaza ve gümrük muhafaza gibi. Özel güvenlik ikisi de değildir, kamu güvenliğini tamamlar.",
+"Genel üçlü: polis, jandarma, sahil güvenlik.",
+"Adında “özel” olması özel güvenliği özel kolluk yapmaz."
+],
+"h_kom": [
+"İl özel güvenlik komisyonu",
+"Başkanı valinin görevlendirdiği vali yardımcısıdır. Üyeler il emniyet müdürlüğü, il jandarma komutanlığı, ticaret odası ve sanayi odası temsilcileridir. İzin isteyen kişi veya kuruluşun temsilcisi de oy hakkıyla katılır. Kararlar oy çokluğuyla alınır, eşitlikte başkanın tarafı kazanır. Kararı başkan ve üyeler birlikte imzalar.",
+"Vali yardımcısı + emniyet + jandarma + ticaret + sanayi.",
+"Savcı, ziraat odası, milli eğitim ve güvenlik şirketi komisyonda yoktur."
+],
+"h_izin": [
+"Özel güvenlik izni nasıl alınır?",
+"İzin, komisyonun kararı üzerine valilikçe verilir. Başvuruda korunacak yer, hizmetin nasıl sağlanacağı, en çok kaç görevli çalışacağı, silah ve teçhizatın miktarı ve niteliği yazılır. Uygulamayı sona erdirmek için en az bir ay önce başvurulur.",
+"Kim, nerede, kaç kişi, hangi teçhizat.",
+"Çalışma saati, ücret ve hizmetin maliyeti başvuruda istenmez. Zararlı gaza hiçbir zaman izin verilmez."
+],
+"h_gecici": [
+"Geçici ve acil izin",
+"Toplantı, konser, sahne gösterisi ve benzeri etkinlikler ile para ve değerli eşya nakli gibi geçici veya acil hâllerde vali, komisyon kararı aramadan izin verebilir. Acil hâller dışında etkinlikten en az 48 saat önce başvurulur.",
+"Geçici işte komisyon yok, 48 saat var.",
+"Banka şubesi gibi sürekli korunan yerler geçici izne girmez."
+],
+"h_sart": [
+"Görevli olma şartları",
+"Türk vatandaşı olmak ortak şarttır. Silahsız görev için 18 yaş ve en az sekiz yıllık ilköğretim veya ortaokul, silahlı görev için 21 yaş ve en az lise veya dengi okul gerekir. Ayrıca eğitim, sağlık ve güvenlik soruşturması şartları vardır.",
+"Silahsız 18 + ortaokul, silahlı 21 + lise.",
+"Üniversite mezuniyeti veya okul başarı puanı aranmaz. Hapis cezasında sınır bir yıldır, altı ay değil."
+],
+"h_engel": [
+"Görevliliğe engel suçlar",
+"m.10'daki dört grup için devam eden soruşturma veya kovuşturma bile engeldir: anayasal düzene karşı suçlar, özel hayata karşı suçlar, cinsel dokunulmazlığa karşı suçlar ve uyuşturucu suçları. Dolandırıcılık, güveni kötüye kullanma, hileli iflas gibi suçlarda ise mahkûmiyet aranır.",
+"Anayasa, özel hayat, cinsel suç, uyuşturucu: soruşturma yeter.",
+"Soruda “soruşturma” mı “mahkûmiyet” mi yazdığına bak."
+],
+"h_egitim": [
+"Eğitim ve sertifika",
+"Eğitimi İçişleri Bakanlığı, Bakanlıktan izinli özel güvenlik eğitim kurumları ve yükseköğretim kurumları verebilir. Sertifika 5 yıl geçerlidir. Süre dolunca en az 60 ders saatlik yenileme eğitimi alınır. Kimliğin beş yılı, başarılı olunan sınavın tarihinden başlar.",
+"Bakanlık, kurs, üniversite. Her 5 yılda 60 saat yenileme.",
+"MEB okulu, özel hoca ve meslek kursu eğitim veremez."
+],
+"h_emekli": [
+"Kolluktan ve MİT'ten ayrılanlar",
+"Emniyet, jandarma, sahil güvenlik ve MİT'te çalışıp emekli olan veya ayrılanlar için kanun kolaylık tanır. Soruda sorulan grupta temel eğitim ve öğrenim şartları aranmaz.",
+"Mesleği zaten yapmış olana temel eğitim yok.",
+""
+],
+"h_sirket": [
+"Şirket ve eğitim kurumu izinleri",
+"Özel güvenlik şirketine ve eğitim kurumuna faaliyet iznini İçişleri Bakanlığı verir. Alarm izleme merkezinin yeterlilik belgesini ise valilik verir. Kurucu veya yönetici şartını kaybederse eksiklik iki ay içinde giderilir, yoksa izin iptal edilir.",
+"Şirket ve kurs: Bakanlık. Alarm merkezi ve kimlik kartı: valilik.",
+"Yönetici için lisans mezuniyeti aranır, önlisans yetmez."
+],
+"h_mut": [
+"Mütekabiliyet",
+"Mütekabiliyet karşılıklılık demektir. Yabancı bir şirketin Türkiye'de çalışabilmesi için onun ülkesinin de Türk şirketlerine aynı hakkı tanıması gerekir. Bu durum Dışişleri Bakanlığından sorulur.",
+"Sen bana, ben sana. Soran yer: Dışişleri.",
+"Faaliyet iznini İçişleri verir, karşılıklılığı Dışişleri bildirir."
+],
+"h_sorumlu": [
+"Güvenlik sorumlusu",
+"15 ve üzeri görevli çalışan yerlerde en az bir güvenlik sorumlusu belirlenir. Şirket şubelerinde de sorumlu bulunur. Sorumlunun sivil giyinme zorunluluğu yoktur.",
+"15 kişi, 1 sorumlu.",
+"15 sayısı iki yerde geçer: 15 görevlide sorumlu, 15 günde valiliğe bildirim."
+],
+"h_silahsor": [
+"Silah sorumlusu",
+"Demirbaşa kaydedilen silah ve fişeklerin korunmasından, teslim alınıp verilmesinden silah sorumlusu sorumludur. Her teslim deftere yazılır.",
+"Silahın defterini tutan kişi.",
+"Güvenlik sorumlusuyla karıştırma."
+],
+"h_sigorta": [
+"Mali sorumluluk sigortası",
+"Özel hukuk tüzel kişileri ve özel güvenlik şirketleri, görevlilerin üçüncü kişilere vereceği zararlar için özel güvenlik mali sorumluluk sigortası yaptırır. Sigortasız görevli çalıştırmak adli para cezası gerektirir.",
+"Başkasına zarar için sigorta.",
+"Kamu kurum ve kuruluşları bu zorunluluğun dışındadır."
+],
+"h_silahli": [
+"Silahlı görev yapılamayan yerler",
+"5188 m.8'e göre eğitim ve öğretim kurumlarında, sağlık tesislerinde, talih oyunu işletmelerinde ve içkili yerlerde silahlı görev yapılamaz. Özel toplantı, spor karşılaşması, sahne gösterisi ve benzeri etkinliklerde de silahla görev yapılmaz. Banka, kişi koruma ve para naklinde yapılabilir.",
+"Okul, hastane, içki, kumar, eğlence: silah yok. Para ve kişi: silah var.",
+""
+],
+"h_silah": [
+"Görev silahının kuralları",
+"Silah kuruma aittir. Görev alanı dışına çıkarılmaz, eve götürülmez. Şirketler kural olarak silah alamaz; para ve değerli eşya nakli ile geçici koruma hizmetleri istisnadır. Eğitim amaçlı silah izni ise eğitim kurumlarına verilir.",
+"Görev biter, silah kurumda kalır.",
+"Görev silahını alan dışına çıkarmanın sonucu kimlik iptalidir."
+],
+"h_belge": [
+"Görevde hangi belgeler taşınır?",
+"Her görevli kimlik kartını yakasında görünür taşır. Silahlıysa silah taşıma/bulundurma belgesi de yanındadır. Kişi koruma ile değerli eşya naklinde bunlara görev belgesi eklenir.",
+"Kimlik + silah belgesi + görev belgesi.",
+"Sürücü belgesi, pasaport ve sağlık raporu istenmez."
+],
+"h_kiyafet": [
+"Üniforma ve sivil kıyafet",
+"Görevde üniforma giyilir; üniformada şirketin adı, işareti veya logosu bulunur ve genel kolluk üniformasına benzemez. İşin özelliği gerektiriyorsa sivil kıyafete özel güvenlik komisyonu izin verir.",
+"Üniforma kural, sivil için komisyon.",
+""
+],
+"h_yaptirim": [
+"5188'in yaptırımları",
+"Kimliğini başkasına kullandırana idari para cezası verilir ve kimliği iptal edilir. Suçu kolluğa bildirmeyen bir yıl, grev yasağına uymayan altı ay görev alamaz. Silahı alan dışına çıkaran, üniformayla gösteriye katılan veya kolluğa direnenin kimliği iptal edilir ve bir daha bu alanda çalışamaz.",
+"Grev 6 ay, bildirmeme 1 yıl, silah ve direnme ömür boyu.",
+"Çalışma izni olmayanı çalıştıran yetkiliye hapis, görevliyi başka işte çalıştırana para cezası verilir."
+],
+"h_yasak": [
+"Üç yasak: başka iş, grev, lokavt",
+"m.16'ya göre görevli koruma ve güvenlik dışında bir işte çalıştırılamaz. m.17'ye göre greve katılamaz. m.18'e göre lokavt nedeniyle işten uzaklaştırılamaz.",
+"16 iş, 17 grev, 18 lokavt.",
+"Grev işçinin, lokavt işverenin eylemidir."
+],
+"h_kamu": [
+"Kamu görevlisi sayılma (m.23)",
+"Görevli, göreviyle bağlantılı suç işlerse kamu görevlisi gibi cezalandırılır. Görevi nedeniyle ona karşı suç işleyen de kamu görevlisine karşı suç işlemiş sayılır.",
+"Hem suç işlerken hem suça uğrarken kamu görevlisi gibi.",
+""
+],
+"h_is": [
+"İş sözleşmesinin haklı feshi",
+"İşçi; sağlığı tehlikedeyse, hakarete uğrarsa, ücreti ödenmezse ya da iş bir haftadan uzun durursa derhal ayrılabilir (m.24). İşveren; hakaret, hırsızlık, hatırlatılan görevi yapmamakta ısrar ve art arda iki iş günü izinsiz gelmeme hâlinde derhal çıkarabilir (m.25).",
+"24 işçinin, 25 işverenin kapısı.",
+"Uyuşmazlık iş mahkemesinde görülür."
+],
+"h_yillik": [
+"Yıllık izin ve fazla mesai",
+"Yıllık izin hakkı bir yıl çalışınca doğar. İzin 1–5 yılda en az 14, 5 yıldan fazla 15 yıldan azsa 20, 15 yıl ve üzerinde 26 gündür. Bölünürse bir parçası en az 10 gün olur. Haftalık 45 saati aşan çalışma %50 zamlı ödenir.",
+"14 – 20 – 26 gün; 45 saat; %50 zam.",
+""
+],
+"h_hak": [
+"Temel hak ve özgürlükler",
+"Temel haklar doğuştan gelir, evrenseldir, herkes için eşittir, devredilemez ve vazgeçilemez. Devlet bunları güvence altına alır. Kişi özgürlüğü ve güvenliği Anayasa m.19'dadır: kimse kanuni neden olmadan özgürlüğünden yoksun bırakılamaz.",
+"Doğuştan, herkese, devredilmez.",
+"Çalışma ve sözleşme hürriyeti kişi hakları değil, sosyal ve ekonomik haklar bölümündedir."
+],
+"h_arama": [
+"Genel kolluğun araması",
+"Önleme araması suç işlenmeden önce, kamuya açık yerlerde yapılır. Konutta, yerleşim yerinde ve kamuya açık olmayan iş yerinde yapılamaz. Buralarda adli arama için hâkim kararı, gecikmesinde sakınca varsa Cumhuriyet savcısının yazılı emri gerekir.",
+"Önleme araması sokakta, adli arama kararla evde.",
+"Kolluk amirinin izni konut araması için yetmez."
+],
+"h_emir": [
+"Sözlü ve yazılı emir",
+"Bazı acil durumlarda sözlü emir hemen yerine getirilir, yazılı hâli sonra istenir. Kanuna aykırı görülen emirde ise amire bildirilir ve emrin yazılı verilmesi istenir. Konusu suç olan emir yazılı da olsa yerine getirilmez.",
+"Acilse sözlü yeter, şüpheliyse yazılı iste.",
+""
+],
+"h_tarih": [
+"Kanunun geçmişi ve amacı",
+"İlk düzenleme 1981 tarihli 2495 sayılı Kanun'dur. 5188 sayılı Kanun 2004'te onun yerine geçti. Amacı, kamu güvenliğini tamamlayıcı nitelikteki özel güvenlik hizmetlerini düzenlemektir.",
+"1981: 2495. 2004: 5188.",
+"“Tamamlayıcı” sözcüğü önemlidir. Özel güvenlik polisin yerini almaz."
+],
+"h_bildirim": [
+"Valiliğe bildirim",
+"Göreve başlayan ve ayrılan görevli 15 gün içinde valiliğe bildirilir. Bildirmeyene ceza uygulanır. Kimlik kartını da valilik verir.",
+"15 gün, valilik.",
+"Emniyet müdürlüğü, kaymakamlık ve 30 gün çeldiricidir."
+],
+"h_denetim": [
+"Denetim ve ek tedbir",
+"İçişleri Bakanlığı ve valilikler özel güvenlik hizmetlerini her zaman, haber vermeden denetleyebilir. Mülki idare amiri ek tedbir isteyebilir; bunu yerine getirmeyen yöneticiye idari para cezası verilir.",
+"Denetim habersiz olabilir.",
+""
+],
+"h_afet": [
+"Konut ve iş yerine girme",
+"Görev alanındaki konut ve iş yerine yalnız yangın, deprem gibi afetlerde ve içeriden imdat istendiğinde girilir. Bunun dışında girmek konut dokunulmazlığını bozar.",
+"Yangın, deprem, imdat.",
+"Dinlenmek veya merak için girilmez."
+],
+"h_kontrol": [
+"Girişte kontrolü reddeden kişi",
+"Kapıda duyarlı kapı, dedektör veya X-ray kontrolü yapılır. Reddeden kişi içeri alınmaz, ısrar eder veya olay çıkarırsa genel kolluk çağrılır. Cihazda silah görülürse bant durdurulur, silah içerideyken ruhsat sorulur.",
+"Kontrol yoksa giriş yok.",
+"Kontrolü reddetmek suç değildir, yakalama nedeni de değildir."
+],
+"h_kaan": [
+"KAAN uygulaması",
+"KAAN, genel kolluk ile özel güvenliğin iş birliği ve bilgi paylaşımı projesidir. Amacı haberleşmeyi hızlandırmak ve suçu birlikte önlemektir.",
+"Birlikte çalışma projesi.",
+"Hiçbir tarafın görev alanını veya yetkisini genişletmez."
+],
+"h_mevzuat": [
+"Mevzuat nedir?",
+"Anayasa, kanun, Cumhurbaşkanlığı kararnamesi ve yönetmelik gibi yürürlükteki kuralların tümüne mevzuat denir. Alttaki kural üsttekine aykırı olamaz.",
+"Yürürlükteki bütün kurallar.",
+""
+],
+"h_plan": [
+"Koruma ve güvenlik planı",
+"Planda korunan yerin özellikleri, tehdit ve riskler, görevlilerin yeri ve görevi, teçhizat ve acil durumda yapılacaklar yazılır.",
+"Kim, nerede, neye karşı, nasıl.",
+"Şirketin envanter listesi planın konusu değildir."
+],
+"e_surec": [
+"İletişim süreci",
+"Kaynak mesajı kodlar, kanal taşır, alıcı kodu çözer ve geri bildirim verir. Televizyonda dizi izlemek gibi düşün: yapımcı kaynak, dizi mesaj, televizyon kanal, sen alıcısın; yorum yazman geri bildirimdir.",
+"Kaynak, mesaj, kanal, alıcı, geri bildirim.",
+"Yönetici, amaç ve ikon temel öge değildir. Kodlamayı kaynak, kod çözmeyi alıcı yapar."
+],
+"e_geri": [
+"Geri bildirim (dönüt)",
+"Alıcının mesaja verdiği tepkidir: baş sallamak, soru sormak, “anladım” demek. Mesajın doğru anlaşılıp anlaşılmadığını gösterir. Yoksa iletişim tek yönlü kalır ve yanlış anlama artar.",
+"Dönüt yoksa iletişim tek yönlüdür.",
+"Etkili geri bildirim açık ve somuttur, belirsiz olmaz."
+],
+"e_gurultu": [
+"Gürültü",
+"İletişimde gürültü yalnız ses değildir. Mesajın ulaşmasını veya anlaşılmasını bozan her etkendir. Mikrofon cızırtısı fiziksel, kaygı psikolojik, bilinmeyen sözcük anlamsal gürültüdür.",
+"Mesajı bozan her şey gürültüdür.",
+""
+],
+"e_ozellik": [
+"İletişimin özellikleri",
+"İletişim çift yönlüdür, süreklidir, bilinçli ya da bilinçsiz gerçekleşir, ortamdan etkilenir ve anlam paylaşımıdır. Her davranış bir mesaj taşır.",
+"Susmak bile iletişimdir.",
+"“Yalnız bilinçli”, “her zaman bilinçli” ve “tek yönlü” ifadeleri yanlıştır."
+],
+"e_tur": [
+"İletişim türleri",
+"Kişi sayısına göre: kişi içi (kendi kendine düşünme), kişiler arası, örgüt içi ve kitle iletişimi. Koda göre: sözlü, sözsüz ve yazılı. Örgütte üst ile ast arasındaki iletişim dikey, eşitler arasındaki yatay iletişimdir.",
+"İçimle, seninle, işyerimle, herkesle.",
+"Televizyon ve gazete kitle iletişim aracıdır, tek yönlüdür."
+],
+"e_sozsuz": [
+"Sözsüz iletişim",
+"Jest, mimik, göz teması, duruş, mesafe, kıyafet ve ses tonu sözsüz iletişimdir. Söz ile beden dili çelişirse insanlar beden diline inanır.",
+"Asık yüzle söylenen “hoş geldiniz” hoş gelmez.",
+"Jest el-kol, mimik yüz hareketidir."
+],
+"e_yazili": [
+"Yazılı ve sözlü iletişim",
+"Sözlü iletişimde tepki anında alınır. Yazılı iletişim kalıcıdır ve kanıt olur, ama geri bildirim gecikir. Kurumsal e-postada resmî dil kullanılır.",
+"Söz hızlıdır, yazı kalıcıdır.",
+"İş e-postasında emoji ve simge kullanılmaz."
+],
+"e_empati": [
+"Empati",
+"Empati, kendini karşıdakinin yerine koyup duygu ve düşüncesini doğru anlamak ve bunu ona iletmektir. Aynı fikirde olmak gerekmez. Üç aşaması yerine koyma, doğru anlama ve anladığını iletmedir.",
+"Seni anlıyorum: empati.",
+"Yargılamak, öğüt vermek ve “abartıyorsun” demek empatiyi bitirir."
+],
+"e_sempati": [
+"Sempati ile empati farkı",
+"Sempati duyguyu paylaşmak ve ona katılmaktır: birlikte üzülmek, onun gibi olmak istemek, yandaş olmak. Empatide anlarsın ama kendi yerini korursun.",
+"Empati anlar, sempati katılır.",
+"Fazla sempati tarafsızlığı bozar ve duygusal olarak yorar."
+],
+"e_ben": [
+"Ben dili, sen dili",
+"Ben dili kendi duygunu ve somut davranışı anlatır: “Geç kalınca kaygılanıyorum.” Sen dili kişiyi suçlar: “Hep geç kalıyorsun.” Sen dili karşıdakini savunmaya iter.",
+"Ben duygumu söylerim, sen diyerek suçlarım.",
+"Kişiye yönelik olan ben dili değil, sen dilidir."
+],
+"e_dinle": [
+"Etkin dinleme",
+"Etkin dinleyici göz teması kurar, söz kesmez, soru sorar, özetler ve geri bildirim verir. Eleştirel dinlemede anlatılan değerlendirilir ama konuşmacının sözü kesilip yanlışı yüzüne vurulmaz.",
+"Bak, sus, sor, özetle.",
+"Akıl okumak ve söz kesmek dinleme becerisi değildir."
+],
+"e_dinletur": [
+"Yanlış dinleme türleri",
+"Görünüşte: dinliyor gibi yapar. Seçerek: yalnız işine geleni alır. Yüzeysel: ayrıntıyı atlar, genelle yetinir. Savunucu: her sözü saldırı sayar. Tuzak kurucu: açık bulmak için dinler.",
+"Gibi yapan görünüşte, işine geleni alan seçerek.",
+"108. ve 111. sınavda çok benzer tanıma iki farklı cevap verilmiştir. Şıklarda hangisinin olduğuna bak."
+],
+"e_engel": [
+"İletişim engelleri",
+"Ön yargı, yargılama, savunuculuk, alınganlık, kararsızlık, benmerkezcilik, yanlış algılama ve gürültü iletişimi engeller. Ortak dil, dinleme, açıklık, tutarlılık, duyarlılık ve kendine güven ise güçlendirir.",
+"Olumlu bir özellik görürsen o engel değildir.",
+""
+],
+"e_mesafe": [
+"Kişiler arası mesafe",
+"Mahrem alan 0–40 cm, kişisel alan 40–80 cm, sosyal alan 80–200 cm, ortak (kamusal) alan 200 cm'den fazladır. İş arkadaşı ve resmî işler sosyal alandadır.",
+"40 – 80 – 200: aile, arkadaş, iş, topluluk.",
+"“Duygusal alan” diye bir alan yoktur."
+],
+"e_elestiri": [
+"Yapıcı eleştiri ve kuralı söylemek",
+"Eleştiri kişiye değil davranışa yöneltilir, zamanında ve baş başa yapılır, eski hatalar karıştırılmaz. Bir kural söylenirken gerekçesi kibarca açıklanır.",
+"Gerekçe + rica = daha az tartışma.",
+"Tehdit, alay ve suçlama içeren şık yanlıştır."
+],
+"e_catisma": [
+"Tartışma ve çatışma yönetimi",
+"Çatışma yönetiminin amacı soruna kalıcı ve yapıcı çözüm bulmaktır. Taraf dinlenir, haklı eleştiri kabul edilir, sakin konuşulur ve görev sınırında kalınır.",
+"Önce sakinleş, sonra çöz.",
+"Dinlenmek zor insanı yumuşatır."
+],
+"e_stres": [
+"Stres",
+"Kaygı, öfke ve huzursuzluk stresin duygusal, baş ağrısı ve çarpıntı fiziksel belirtisidir. Spor, düzenli uyku, plan yapma ve konuşma stresi azaltır.",
+"Hareket et, konuş, planla.",
+"Duyguyu bastırmak ve arkadaşlarından uzaklaşmak stresi artırır."
+],
+"e_motiv": [
+"Motivasyon ve ekip ruhu",
+"Motivasyon, davranışı başlatan ve sürdüren güdüdür. Açık bilgi, ortak amaç ve takdir onu artırır; belirsizlik ve söylenti düşürür. Örgüt kültürü çalışanları ortak amaçta birleştirir.",
+"“Biz” diyen ekip kazanır.",
+"Motivasyon çatışma nedeni değildir."
+],
+"e_mobbing": [
+"Mobbing",
+"İş yerinde bir kişiye sistemli ve sürekli biçimde uygulanan psikolojik baskı, dışlama ve yıldırmadır. Tek seferlik tartışma mobbing sayılmaz.",
+"Sistemli + sürekli + yıldırıcı.",
+""
+],
+"e_neden": [
+"Neden iletişim kurarız?",
+"Bilgi almak ve vermek, etkilemek, yönlendirmek, paylaşmak, ihtiyaçları karşılamak ve toplumsallaşmak için iletişim kurarız. Güvenlik görevlisi en çok etkilemek ve yönlendirmek için iletişim kurar.",
+"Kimse üzülmek ya da yalnız kalmak için konuşmaz.",
+""
+],
+"e_sapka": [
+"Altı şapka tekniği",
+"Beyaz tarafsız bilgi, kırmızı duygu, siyah risk, sarı yarar ve iyimserlik, yeşil yaratıcılık, mavi süreci yönetmedir.",
+"Beyaz veri, siyah risk, sarı güneş gibi iyimser.",
+"Mor şapka yoktur."
+],
+"e_puko": [
+"PUKÖ ve problem çözme",
+"PUKÖ döngüsü planla, uygula, kontrol et, önlem al demektir; amacı sürekli iyileştirmedir. Kontrol aşamasında sonuç planla karşılaştırılır. Beyin fırtınası, balık kılçığı ve altı şapka öteki problem çözme teknikleridir.",
+"Planla, uygula, kontrol et, önlem al.",
+"Kök neden bulunmadan üretilen çözümde sorun geri gelir. Çapraz sorgu problem çözme tekniği değildir."
+],
+"e_kriz": [
+"Zor anda iletişim",
+"Panik içindeki kişiyi en çok rahatlatan şey, işin hemen yapıldığını görmesidir. Kısa ve yönlendirici soru sorulur, bilgi birimlere hızla iletilir, olay yeri kolluk gelene kadar korunur.",
+"Sakin ses, kısa soru, hızlı eylem.",
+""
+],
+"e_johari": [
+"Johari penceresi",
+"Açık alanı hem ben hem başkaları bilir. Gizli alanı yalnız ben bilirim ve saklarım. Kör alanı başkaları görür ben görmem. Bilinmeyen alanı kimse bilmez.",
+"Sakladığım gizli, göremediğim kör.",
+"Cimrilik gibi olumsuz sayılan özellik gizli alana örnektir."
+],
+"e_imaj": [
+"Görevlinin iletişimi kurumu temsil eder",
+"Vatandaş kurumu, kapıda karşılaştığı görevliyle tanır. Güler yüz, düzgün kıyafet ve standart söz kalıpları kurumda işlerin sağlıklı yürüdüğü izlenimini verir. Sosyal medya paylaşımı da kuruma zarar verebilir.",
+"Üniforma üzerindeyken kurum sensin.",
+""
+],
+"i_kbk": [
+"İlk yardımın amacı ve KBK",
+"İlk yardım; olay yerinde, eldeki olanaklarla, ilaçsız yapılır. Amacı yaşamı korumak, durumun kötüleşmesini önlemek ve iyileşmeyi kolaylaştırmaktır. Temel uygulamalar koruma, bildirme, kurtarmadır. Koruma, güvenli bir çevre oluşturmaktır.",
+"KBK: koru, bildir, kurtar.",
+"İlaç vermek, dikiş atmak ve tedavi etmek ilk yardım değildir."
+],
+"i_kisi": [
+"İlk yardımcı nasıl olmalı?",
+"İlk yardımcı sakin ve kendinden emindir, insan vücudunu temel düzeyde bilir, önce kendi güvenliğini sağlar, iyi iletişim kurar ve eldeki malzemeyi kullanır. Yaralının yarasını görmesine izin vermez.",
+"Önce kendin güvende ol, sonra yardım et.",
+"Malzemeyi sürekli yanında taşımak zorunlu değildir."
+],
+"i_112": [
+"112 nasıl aranır?",
+"Sakin ve anlaşılır konuşulur. Yer, olayın türü, yaralı sayısı ve durumu, yapılan ilk yardım bildirilir. Hayat kurtarma zincirinin ilk halkası haber vermektir.",
+"Yer, olay, kişi sayısı, durum.",
+"Telefonu önce 112 görevlisi kapatır."
+],
+"i_deger": [
+"Değerlendirme sırası",
+"Önce çevre güvenliği, sonra bilinç, sonra ABC: hava yolu, solunum, dolaşım. Solunum “bak, dinle, hisset” ile 10 saniye değerlendirilir. Yaşam bulguları bilinç, solunum, dolaşım (nabız), vücut ısısı ve kan basıncıdır.",
+"Güvenlik, bilinç, A, B, C.",
+"Terleme ve boşaltım yaşam bulgusu değildir. Çok yaralıda öncelik bilinci kapalı olandadır."
+],
+"i_sayi": [
+"Normal değerler",
+"Yetişkinde nabız dakikada 60–100, solunum 12–20, vücut ısısı yaklaşık 36,5 °C'dir. Çocuk ve bebekte nabız ve solunum daha hızlıdır.",
+"Nabız 60–100, soluk 12–20.",
+""
+],
+"i_hava": [
+"Hava yolunu açmak",
+"Bilinç kapanınca dil geriye düşer ve soluk yolunu tıkar. Önce ağız içi kontrol edilir, sonra bir el alında bir el çenede olacak şekilde baş geri, çene yukarı pozisyonu verilir.",
+"Önce ağza bak, sonra baş geri çene yukarı.",
+"Omurga yaralanması şüphesinde baş-boyun-gövde ekseni korunur."
+],
+"i_tyd": [
+"Temel yaşam desteği",
+"Her yaşta 30 bası, 2 soluk. Bası göğüs kemiğinin alt yarısına, dakikada 100–120 hızla, göğsü üçte biri kadar çöktürerek yapılır: yetişkin ve çocukta 5 cm, bebekte 4 cm. Yetişkinde iki el, çocukta tek el, bebekte iki parmak kullanılır.",
+"30'a 2; iki el, tek el, iki parmak.",
+"Yalnızsan yetişkinde önce 112, çocuk ve bebekte önce 5 tur temel yaşam desteği."
+],
+"i_oed": [
+"OED (şok cihazı)",
+"Otomatik eksternal defibrilatör, durmuş kalbe elektrik vererek normal ritmine dönmesine yardım eder. Cihaz sesle yol gösterir. Şok verilirken kimse hastaya dokunmaz.",
+"Kuru yer, kuru göğüs, eller uzak.",
+"Yağmur altında ve su birikintisinde kullanılmaz."
+],
+"i_tikan": [
+"Solunum yolu tıkanması",
+"Kısmi tıkanmada kişi konuşur, öksürür, nefes alır: dokunulmaz, öksürmeye özendirilir. Tam tıkanmada konuşamaz, nefes alamaz, morarır, elini boynuna götürür: sırta vuru ve karına bası (Heimlich) uygulanır.",
+"Ses varsa bekle, ses yoksa bas.",
+"Kısmi tıkanmada sırta vurmak cismi daha derine itebilir."
+],
+"i_kan": [
+"Kanama türleri",
+"Atardamar kanaması açık kırmızıdır, kalp atımıyla kesik kesik fışkırır. Toplardamar kanaması koyu renklidir, taşar gibi akar. Kılcal damar kanaması sızıntı şeklindedir ve en sık görülendir.",
+"Fışkıran atar, akan toplar, sızan kılcal.",
+""
+],
+"i_kandur": [
+"Dış kanama nasıl durdurulur?",
+"Önce temiz bezle doğrudan baskı yapılır. Kanama sürerse bez kaldırılmadan üstüne ikincisi konur, bölge kalp seviyesinin üstüne kaldırılır, gerekirse damara baskı uygulanır.",
+"Bas, kaldır, sar.",
+"“Kirli kan aksın” inancı yanlıştır. Baş kanamasında baskı sağlam kemik üzerine yapılır."
+],
+"i_turnike": [
+"Turnike ve uzuv kopması",
+"Turnike; uzuv koptuğunda, çok yaralı varken tek ilk yardımcı varsa veya kanama durmuyorsa uygulanır. Kol ve uyluk gibi tek kemikli bölgeye bağlanır, saati yazılır, 15–20 dakikada bir 5–10 saniye gevşetilir. Kopan parça yıkanmadan temiz beze, sonra su geçirmez torbaya konur ve soğukta taşınır.",
+"Tek kemik, saat yaz, 15–20 dakikada gevşet.",
+"Kopan parça doğrudan buza veya suya konmaz."
+],
+"i_ickan": [
+"İç kanama ve şok",
+"Şokta cilt soğuk, soluk ve nemlidir, nabız hızlı ve zayıftır, bilinç bulanır. Kişi sırtüstü yatırılır, bacakları 30 cm kaldırılır, üstü örtülür. Kardiyojenik, hipovolemik, toksik ve anafilaktik şok türleri vardır.",
+"Sırtüstü, ayak 30 cm yukarı, sıcak tut.",
+"Ağızdan hiçbir şey verilmez. “Artçı şok” depremle ilgilidir."
+],
+"i_poz": [
+"Hangi durumda hangi pozisyon?",
+"Bilinci kapalı ama solunumu olan kişiye koma (yan yatış, yarı yüzükoyun) pozisyonu verilir; dil ve kusmuk soluk yolunu kapatmaz. Göğüs ağrısı ve solunum sıkıntısında yarı oturur, şokta sırtüstü ve bacaklar yukarı pozisyon uygulanır.",
+"Bilinç yok solunum var: yan. Göğüs ağrısı: yarı otur. Şok: ayak yukarı.",
+"Solunum yoksa koma pozisyonu değil, temel yaşam desteği gerekir."
+],
+"i_bilinc": [
+"Bayılma ve koma",
+"Bayılma, beyne giden kanın kısa süre azalmasıyla oluşan geçici bilinç kaybıdır. Koma, dış uyarıya yanıt alınamayan uzun süreli bilinç kaybıdır; kişi uyandırılamaz.",
+"Bayılan ayılır, komadaki uyanmaz.",
+""
+],
+"i_sara": [
+"Sara (epilepsi) nöbeti",
+"Nöbet kendiliğinden biter. Çevredeki sert cisimler kaldırılır, başının altına yumuşak bir şey konur, süre izlenir. Nöbet bitince hava yolu ve yaralanma kontrol edilir.",
+"Çevreyi koru, başını koru, bekle.",
+"Çene zorla açılmaz, kişi tutulmaz, soğan veya kolonya koklatılmaz."
+],
+"i_yanik": [
+"Yanık dereceleri ve ilk yardım",
+"Birinci derecede kızarıklık ve ağrı, ikinci derecede içi su dolu kabarcık, üçüncü derecede beyaz veya kara kuru doku görülür. Yanık, oda sıcaklığındaki suyla en az 20 dakika soğutulur, temiz nemli bezle örtülür.",
+"1 kızarır, 2 kabarır, 3 kömürleşir.",
+"Krem, diş macunu, yoğurt sürülmez. Kabarcık patlatılmaz."
+],
+"i_elekyan": [
+"Elektrik çarpması",
+"Önce akım kesilir. Kesilemiyorsa tahta gibi yalıtkan bir cisimle temas ayrılır. Sonra yaşam bulguları kontrol edilir ve 112 aranır. Elektriğin giriş ve çıkış yarası olabilir.",
+"Önce şalter, sonra yaralı.",
+"Akım varken kişiye dokunmak ve su dökmek öldürücü olabilir."
+],
+"i_sicak": [
+"Sıcak çarpması",
+"Kişi serin yere alınır, giysileri çıkarılır, sırtüstü yatırılıp kol ve bacakları kaldırılır. Bilinci açıksa ve bulantısı yoksa su veya tuzlu sıvı verilir. En çok yaşlılar, küçük çocuklar ve hastalar etkilenir.",
+"Serinlet, soyundur, ayağını kaldır.",
+"Koyu renkli ve kalın giysi giydirilmez."
+],
+"i_donma": [
+"Donma",
+"Kişi ılık ortama alınır, ıslak giysiler çıkarılır, sıcak içecek verilir. Donan bölge kendi kendine, yavaş yavaş ısınmaya bırakılır ve temiz bezle örtülür.",
+"Yavaş ısıt, asla ovma.",
+"Ovmak, masaj ve karla ovuşturmak donmuş dokuyu parçalar."
+],
+"i_zehir": [
+"Zehirlenmeler",
+"En sık yol sindirimdir. Zehirli maddenin adı ve miktarı öğrenilir, 112 ve gerekirse 114 (Zehir Danışma) aranır. Solunum yoluyla olanda ilk iş ortamı havalandırmak ve kişiyi temiz havaya çıkarmaktır.",
+"Kusturma, havalandır, 112'yi ara.",
+"Asit, çamaşır suyu ve bilinmeyen maddede kusturmak yemek borusunu ikinci kez yakar."
+],
+"i_kirik": [
+"Kırık",
+"Kapalı kırıkta deri sağlamdır, açık kırıkta deri bütünlüğü bozulur ve enfeksiyon riski vardır. Kırık bulunduğu biçimde, alt ve üst eklemi içine alacak şekilde sabitlenir. Yüzük ve saat şişmeden önce çıkarılır.",
+"Nasıl bulduysan öyle sabitle.",
+"Ayak bileği kırığında ayakkabı çıkarılmaz, yalnız bağları gevşetilir."
+],
+"i_cikik": [
+"Çıkık ve burkulma",
+"Çıkıkta eklem yüzeyleri kalıcı olarak ayrılır; ağrı, şekil bozukluğu ve hareket kaybı olur. Eklem bulunduğu gibi sabitlenir. Burkulmada bandajla sarılır, soğuk uygulanır, yukarı kaldırılır.",
+"Çıkığı yerine takma, burkulmaya masaj yapma.",
+"Masaj ve sıcak uygulama şişliği artırır."
+],
+"i_batan": [
+"Saplanan cisim ve delici yara",
+"Batan cisim çıkarılmaz, çünkü tampon görevi yapar; oynamayacak biçimde sabitlenir. Delici göğüs yarası hava almayacak şekilde kapatılır. Dışarı çıkan organ içeri sokulmaz, nemli temiz bezle örtülür.",
+"Çıkarma, sokma, sabitle.",
+"Karın ve göğüs yaralanmasında yiyecek ve içecek verilmez."
+],
+"i_omurga": [
+"Kafa ve omurga yaralanması",
+"Kişi hareket ettirilmez, baş-boyun-gövde ekseni korunur, bilinci sürekli izlenir. Yanlış hareket omuriliği zedeleyip felce yol açabilir.",
+"Baş, boyun, gövde tek çizgi.",
+"Yürütmek ve oturtmak yasaktır."
+],
+"i_arac": [
+"Araç içindeki yaralı",
+"Araca yaklaşınca önce kontak kapatılır, el freni çekilir, çevreye uyarı konur. Yangın, patlama veya solunum durması yoksa yaralı araçta bırakılır. Bunlardan biri varsa Rentek manevrasıyla, omurilik korunarak çıkarılır.",
+"Yangın, patlama, solunum yok: Rentek. Başka durumda oynatma.",
+""
+],
+"i_tasima": [
+"Taşıma kuralları",
+"Güçlü olan baş tarafında durur ve komutu baş tarafındaki verir. Ağırlık kalça ve bacak kaslarına verilir, sırt düz tutulur, ani dönüş yapılmaz. Baş-boyun-gövde ekseni bozulmaz.",
+"Baş taraf hem güçlü hem komutan.",
+"Taşırken kişi ayıltılmaya çalışılmaz."
+],
+"i_yontem": [
+"Taşıma yöntemleri",
+"Sürükleme iri ve ağır kişide, dar yerde kullanılır. İtfaiyeci yöntemi (omuzda) bilinci kapalı, omurga yaralanması olmayan kişide uygulanır. Altın beşikte iki ilk yardımcı elleriyle oturak yapar; bilinci açık ve tutunabilen kişi içindir.",
+"Ağırsa sürükle, baygınsa omuzla, ayıksa beşik.",
+""
+],
+"i_isirik": [
+"Hayvan ısırması",
+"Hafif ısırıkta yara en az 5 dakika sabun ve soğuk suyla yıkanır, temiz bezle örtülür. Kuduz şüphesinde yıkama süresi 15 dakikaya uzatılır. Kişi kuduz ve tetanos aşısı için sağlık kuruluşuna gönderilir.",
+"Sabun, su, aşı.",
+"“Yıkanmaz” ifadesi yanlıştır."
+],
+"i_sokma": [
+"Arı, akrep, yılan, deniz canlısı",
+"Arı, akrep ve yılanda soğuk uygulanır, bölge hareketsiz tutulur, yüzük ve saat çıkarılır. Deniz canlısının zehri sıcakta bozulduğu için sıcak su uygulanır.",
+"Karada soğuk, denizde sıcak.",
+"Yara emilmez, kesilmez, turnike bağlanmaz."
+],
+"i_kulak": [
+"Göz, kulak ve buruna cisim kaçması",
+"Kulağa sivri bir şey sokulmaz, su dökülmez, tıbbi yardım istenir. Burundaki cisim için öteki delik kapatılıp kuvvetli nefes verdirilir. Göze batan cisim çıkarılmaz.",
+"Kulağa dokunma, doktora götür.",
+""
+],
+"i_sistem": [
+"Vücut sistemleri",
+"Dolaşım sistemi kalp, damarlar ve kandan oluşur. Solunum sistemi oksijen alıp karbondioksit verir. Sinir sistemi bütün sistemlerin uyumunu yönetir. Hareket sistemi kemik, kas ve eklemlerdir.",
+"Kalp dolaştırır, akciğer hava alır, sinir yönetir.",
+""
+],
+"k_tur": [
+"Kalabalık türleri",
+"Tesadüfi: kaza yerine veya vitrine toplananlar. Seyirci: maç ve konser izleyenler. Anlamlı: cenaze ve anma gibi ortak duyguyla toplananlar. Saldırgan: yağma ve ayaklanma. Organize aktif: gösteri, grev ve yürüyüş.",
+"Rastlayan tesadüfi, izleyen seyirci, paylaşan anlamlı, saldıran saldırgan.",
+"“İlgiye dayanmayan kalabalık” diye bir tür yoktur."
+],
+"k_tip": [
+"Kalabalıktaki kişi tipleri",
+"Lider topluluğu içeriden yönetir ve konuşur. Provokatör söylenti yayar, topluluğu suça iter. Atılgan düşünmeden öne çıkar. İhtiyatlı çekingen ve vicdanlıdır, kanunsuz işe girmez. Tesir altında kalan kolay yönlenir.",
+"Lider yönetir, provokatör kışkırtır, atılgan başlatır.",
+"Karşı gruba sızıp suça iten kişi “ajan provokatör”dür."
+],
+"k_psik": [
+"Kitle psikolojisi",
+"Kalabalıkta kişi kendini anonim hisseder. İrade zayıflar, telkine açıklık ve taklit artar, duygu düşüncenin önüne geçer. Hırs, kin ve şiddet eğilimi yükselir.",
+"Kalabalık düşünmez, hisseder ve taklit eder.",
+"Bilinçli davranış, bireysel denetim ve güçlü irade kalabalıkta artmaz."
+],
+"k_grup": [
+"Grup, kalabalıktan neden farklıdır?",
+"Grupta üyeler birbirini tanır, ortak amaç, kural, rol ve süreklilik vardır. Kalabalık geçicidir, iş bölümü ve sorumluluk yoktur. Aile gibi samimi gruplar birincil, iş ilişkisi gibi resmî gruplar ikincildir.",
+"Grup tanışır ve sürer, kalabalık dağılır.",
+"“Anlık ve geçici ilişki” ifadesi grup şartı değildir."
+],
+"k_asama": [
+"Grup gelişim aşamaları",
+"Oluşum: üyeler tanışır, roller belirsizdir. Fırtına: fikir ayrılığı ve otorite mücadelesi olur. Kurallar: normlar oturur, grup kimliği oluşur. Performans: enerji işe verilir. Dağılma: görev biter.",
+"Tanış, çatış, kural koy, çalış, dağıl.",
+"“Bekleme aşaması” yoktur."
+],
+"k_lider": [
+"Lider grubu nasıl etkiler?",
+"Liderin üç yöntemi vardır: inandırma (ikna), ödüllendirme, zor kullanma ve ceza. Eylemin haklı olduğunu anlatmak iknadır. Dışlama, baskı ve uyarı zor kullanma ve cezadır.",
+"İkna, ödül, ceza.",
+""
+],
+"k_panik": [
+"Panik nasıl önlenir?",
+"Panik, tehlike olduğu ve kaçış yolunun kapanacağı düşüncesinden doğar. Sakin ve net anonsla doğru bilgi verilir, çıkışlar açılır, yön gösterilir, panik yaratan seslere hemen müdahale edilir.",
+"Bilgi ver, çıkışı aç, yön göster.",
+"Çıkışları kapatmak, bağırarak emretmek ve herkesi rastgele dağıtmak paniği büyütür."
+],
+"k_duzen": [
+"Müdahale ve koruma düzenleri",
+"Hat: kalabalığı geri iter, iki grubu ayırır, bina önünü kapatır. Kama (V): kalabalığı böler, yol açar. Çatı: kalkanlar üstte birleşir, atılan taştan korur. Çember: hakem ve kişi korur. Sahne koruma: seyirci ile sahne arasında tampon bölge tutar.",
+"Hat iter, kama yarar, çatı örter, çember sarar.",
+"“Ayırma düzeni” yoktur, ayırma işini hat düzeni yapar."
+],
+"k_cop": [
+"Cop nereye vurulur?",
+"Kol, bacak ve kalça dış kası gibi kalın kaslı bölgelere vurulur. Saldırganın elinde silah varsa öncelik silah tutan el ve koldur. Çeşitleri düz, teleskopik, tonfa (T) ve elektriklidir. Savunma duruşunda vurmadan caydırmak amaçlanır.",
+"Kol, bacak, kalça dışı.",
+"Baş, boyun, göğüs, karın boşluğu ve omurgaya vurulmaz."
+],
+"k_gaz": [
+"Göz yaşartıcı gaz ve sprey",
+"Kullanım iznini il özel güvenlik komisyonu verir. En az 1 metreden, başın bir karış üstü hedeflenip daire çizerek sıkılır. Etkisi temiz havada 15–30 dakikada geçer. Etkilenen kişi rüzgâra döner, gözünü ovmaz, bol suyla yıkar.",
+"1 metre, 1 karış, 15–30 dakika.",
+"Lens hemen çıkarılır. Krem sürülmez, çünkü gazı deriye yapıştırır."
+],
+"k_2911": [
+"2911 sayılı Kanun",
+"Halkı aydınlatmak ve kamuoyu oluşturmak için yapılan toplantı ve yürüyüşler 2911 sayılı Kanun'a bağlıdır. Spor, bilim, ticaret ve ekonomik amaçlı toplantılar, düğün ve cenaze gibi törenler istisnadır.",
+"Kamuoyu için: 2911. Konferans ve maç: istisna.",
+"Topluluğu dağıtma yetkisi genel kolluğundur."
+],
+"k_mudahale": [
+"Topluluğa müdahale ilkeleri",
+"Önce gözlem yapılır ve genel kolluğa bilgi verilir. Diyalog ve ikna denenir, tahrik edilmez, meydan okunmaz. Zor kullanma son çaredir ve orantılıdır.",
+"Gözle, bildir, konuş; zor en son.",
+"Zarar vermeyen tepkiye güç kullanılmaz."
+],
+"k_mesafe": [
+"Güvenli mesafe ve temel duruş",
+"Diyalogda en az 2 metre bırakılır. İki metrenin altı tehlike bölgesidir. Bıçaklı kişide güvenli mesafe 7 metredir, araya ağaç veya araç gibi sütre alınır. Temel duruşta diz hafif bükülür, eller önde, gözler çevrededir.",
+"Konuşurken 2, bıçakta 7 metre.",
+"Dizin belirgin bükülmesi temel duruşta yoktur."
+],
+"k_catisma": [
+"Çatışma ve önleme yolları",
+"Nedenleri kıt kaynak, çıkar farkı, belirsiz görev, iletişim bozukluğu ve birbirine bağımlı işlerdir. Önleme yolları uzlaşma (iki taraf da ödün verir), zorlama (kazanan-kaybeden), yumuşatma, meşgul etme ve sorunu birlikte çözmedir.",
+"Ödün varsa uzlaşma, güç varsa zorlama, iş yüklemek meşgul etme.",
+"Yeterli kaynak ve birbirinden bağımsız iş çatışma doğurmaz. Taraf tutmak çözüm değildir."
+],
+"k_kural": [
+"Toplumsal düzen kuralları",
+"Hukuk, ahlak, din ve görgü kuralları toplumu düzenler. Hukuk kuralını ayıran şey, devlet gücüyle uygulanan yaptırımıdır. Ötekilerin yaptırımı ayıplanma, günah veya vicdandır.",
+"Dört kural: hukuk, ahlak, din, görgü.",
+"Yazım, fizik, aile içi ve bireysel kurallar bu gruptan değildir."
+],
+"k_davranis": [
+"Doğuştan ve öğrenilen davranış",
+"İçgüdü ve refleks doğuştan gelir: gözbebeğinin ışıkta küçülmesi, dize vurulunca ayağın kalkması gibi. Alışkanlık, tutum ve beceri sonradan öğrenilir. Başkalarından etkilenmeye sosyal etki denir.",
+"Refleks öğrenilmez, alışkanlık öğrenilir.",
+""
+],
+"k_bilgi": [
+"Toplum psikolojisi neye yarar?",
+"Topluluğun davranışını önceden tahmin etmeye, doğru mesafe ve dille yaklaşmaya, olayı büyümeden çözmeye yarar. Bu bilgiyi göz ardı eden müdahale olayı büyütür.",
+"Tahmin et, sakinleştir, büyütme.",
+"Bilgi, görevliye adli yetki veya haberleşmeyi denetleme hakkı vermez."
+],
+"k_taktik": [
+"Yasa dışı toplulukların taktikleri",
+"Güvenlik güçlerini şaşırtmak, bölmek, tahrik etmek, taş ve yanıcı madde atmak, barikat kurmak, kaçış yolunu açık tutmak bu taktiklerdendir.",
+"Böl, şaşırt, kaç.",
+"Kuşatılmaya izin vermek, dağılıp gitmek veya derdini anlatmak yasa dışı taktik değildir."
+],
+"k_koruma": [
+"Koruma ve terör kavramları",
+"Koruma kararları Koruma Hizmetleri Yönetmeliği'ne göre alınır; dayanağı 3713 sayılı Terörle Mücadele Kanunu m.20'dir. Öncü istihbarat VIP'in güvenlik planını hazırlar. En yüksek riskte çoklu koruma düzeni uygulanır. Ayrım gözetmeden korku yayan eylem, belirli hedefi olmayan eylemdir.",
+"Yönetmeliğin dayanağı 3713, m.20.",
+""
+],
+"o_kolluk": [
+"Kim hangi kolluk?",
+"Genel kolluk: polis, jandarma, sahil güvenlik. Özel kolluk: belediye zabıtası, orman ve gümrük muhafaza, köy ve kır bekçisi. Özel güvenlik ikisinden de değildir.",
+"PJS: polis, jandarma, sahil güvenlik.",
+"Sahil güvenlik adı yüzünden özel kolluk sanılır, oysa genel kolluktur."
+],
+"o_ortak": [
+"Ortak yetki, yalnız kolluğun yetkisi",
+"Hem kolluk hem özel güvenlik kimlik sorabilir, yakalayabilir, emanete alabilir, zor kullanabilir. Kimlik tespiti, ifade alma, gözaltı, delil inceleme ve soruşturma yalnız genel kolluğundur. Tutuklama hâkimin, yargılama ve kovuşturma mahkemenindir.",
+"Sor evet, tespit et hayır.",
+"“Genel kolluğun bütün yetkilerini kullanır” ifadesi her zaman yanlıştır."
+],
+"o_iliski": [
+"Kolluk ile özel güvenlik ilişkisi",
+"Genel kolluk, özel güvenliğin görev alanında da yetkilidir ve olay yerine gelince yönetim onun amirine geçer. Özel güvenlik yakaladığı kişiyi ve eşyayı teslim eder, olayı en seri araçla bildirir. Görev alanı dışında vatandaş gibi ihbar eder.",
+"Kolluk gelince söz kollukta.",
+""
+],
+"o_mulki": [
+"Vali ve kaymakamın yetkisi",
+"5442 sayılı İl İdaresi Kanunu'na göre vali ve kaymakam ildeki, ilçedeki güvenlikten sorumludur. Özel güvenliği denetler, ek önlem aldırır. Can ve mal güvenliği ciddi tehlikedeyse o yere genel kolluk görevlendirir.",
+"5442: vali ve kaymakam.",
+"Belediye sınırı dışında polis yoksa sorumlu kolluk jandarmadır."
+],
+"o_kaan": [
+"KAAN",
+"KAAN, Genel Kolluk–Özel Güvenlik İş Birliği ve Entegrasyonu projesidir. Görevli, mobil uygulamayla şüpheli kişi, araç ve olayı anında genel kolluğa bildirir.",
+"KAAN: kollukla anında haberleşme.",
+"KAAN görevliye kolluk yetkisi vermez, yalnız bildirim aracıdır."
+],
+"o_ognet": [
+"ÖGNET",
+"ÖGNET, Özel Güvenlik Bilgi Sistemi Otomasyonu'dur. 23 Temmuz 2019'da açıldı. Göreve başlama ve ayrılma bildirimleri buradan yapılır, kimlik kartı başvurusu e-Devlet üzerinden belgesiz tamamlanır.",
+"ÖGNET evrak işi, KAAN haberleşme.",
+"Şirketlerin mali raporunu denetlemez."
+],
+"o_proje": [
+"Projeleri karıştırma",
+"KAAN iş birliği, ÖGNET işlemler, ÖZGE eğitim, PATBİS patlayıcı ve silah takibidir; bunlar özel güvenlik birimlerinin projeleridir. KADES kadına yönelik şiddet, UYUMA uyuşturucu ihbarı, UYAP yargı içindir.",
+"KAAN konuşur, ÖGNET kaydeder, ÖZGE eğitir, PATBİS izler.",
+"KADES, UYUMA ve UYAP Özel Güvenlik Denetleme Başkanlığının projesi değildir."
+],
+"o_baskan": [
+"Özel Güvenlik Denetleme Başkanlığı",
+"Başkanlık Emniyet Genel Müdürlüğü içindedir ve İçişleri Bakanlığına bağlıdır. Şirketleri, eğitim kurumlarını ve birimleri denetler, sınavları düzenler, faaliyet izni işlemlerini yürütür. Denetimi Bakanlık adına yapar.",
+"Denetler, sınav yapar, izin işini yürütür.",
+"Kişi veya tesis korumaz, kart postalamaz. Alarm merkezi belgesini ve kimlik kartını valilik verir."
+],
+"o_sinav": [
+"Hangi sınavları yapar?",
+"Özel güvenlik temel ve yenileme eğitimi sınavları, ateşleyici yeterlilik sınavı ile görev köpeği ve idarecisi sınavı Başkanlıkça yürütülür. Köpek sınavında narkotik ve kriminal birimler de yer alır.",
+"Güvenlikçi, ateşleyici, görev köpeği.",
+"Ehliyet ve bomba imha uzmanlığı sınavı bu listede yoktur."
+],
+"o_denetim": [
+"Özel güvenliği kim denetler?",
+"5188 sayılı Kanun m.22'ye göre denetim yetkisi İçişleri Bakanlığı ve valiliklerindir. İlde işlemleri il emniyet müdürlüğündeki özel güvenlik şube müdürlüğü yürütür.",
+"Merkezde Bakanlık, ilde valilik.",
+"Denetimin amacı kuralı uygulatmaktır, yeni kural koymak değildir."
+],
+"o_emir": [
+"Kanunsuz emir (Anayasa m.137)",
+"Mevzuata aykırı emir amire bildirilir; amir yazılı olarak yinelerse yerine getirilir ve sorumluluk amire geçer. Konusu suç olan emir ise yazılı da olsa hiçbir şekilde yerine getirilmez.",
+"Aykırıysa yazılı iste, suçsa yapma.",
+""
+],
+"o_amac": [
+"5188 sayılı Kanun'un çerçevesi",
+"Amaç, kamu güvenliğini tamamlayıcı özel güvenlik hizmetinin esaslarını belirlemektir. Hizmet yalnız izin verilen yerde sunulur, görevli başka işte çalıştırılmaz, silahla görev yapılamayacak yerler m.8'dedir.",
+"m.1 amaç, m.7 yetki, m.8 silah, m.10 şart, m.16 başka iş yasağı.",
+"Alışveriş merkezi silahlı görevin yasak olduğu yerlerden değildir. Silah büro çekmecesinde saklanmaz."
+],
+"o_onleyici": [
+"Önleyici hizmet, adli görev",
+"Suç işlenmeden önce yapılan gözetleme, kontrol ve caydırma önleyicidir. Aranan kişiyi yakalayıp teslim etmek suçtan sonraki adli görevdir. Üniforma güven verir, caydırır ve görevliyi tanıtır.",
+"Suçtan önce önleyici, sonra adli.",
+""
+],
+"o_sart": [
+"Silahlı görevlinin öğrenim şartı",
+"Silahlı görev için en az lise veya dengi okul, silahsız görev için en az sekiz yıllık ilköğretim veya ortaokul mezunu olmak gerekir.",
+"Silah varsa lise.",
+""
+],
+"v_ilke": [
+"Korumanın temel ilkeleri",
+"Amaç korunan kişinin hayatını, beden bütünlüğünü ve itibarını korumaktır. Yüzde yüz koruma yoktur, risk en aza indirilir. Kişi her ortamda korunur; plan, gizlilik ve sağduyu esastır. Program ve kişisel bilgiler paylaşılmaz.",
+"Plan, gizlilik, sağduyu, süreklilik.",
+"Koruma görevlisi hizmetli değildir. Her isteği yerine getirmek, sosyal medyasını yönetmek görevi olmaz."
+],
+"v_rutin": [
+"Rutinden kaçın",
+"Giriş çıkış saati, yürüyüş yolu ve araç güzergâhı sürekli değiştirilir. Saldırgan plan yapmak için tekrarlanan hareketi arar.",
+"Tekrar eden hareket, saldırgana takvim verir.",
+"“Rutin olmalı” veya “aynı güzergâh” geçen ifade yanlıştır."
+],
+"v_saldiri": [
+"Saldırı anında ne yapılır?",
+"İlk iş korunan kişiyi örtmek ve bölgeden uzaklaştırmaktır. Ekipten az sayıda kişi saldırganla ilgilenir, diğerleri VIP'in yanında kalır. Kalabalıkta insanların ellerine bakılır. Silah son çaredir.",
+"Ört, uzaklaştır, sonra düşün.",
+"Herkesin çatışmaya girmesi VIP'i açıkta bırakır. Öncelik saldırganı yakalamak değildir."
+],
+"v_personel": [
+"Koruma görevlisinin nitelikleri",
+"Dikkatli, disiplinli, sır saklayan, hukuka saygılı ve gerektiğinde inisiyatif kullanan kişidir. İlişki profesyoneldir; önceden tanışıklık veya gönül bağı gerekmez. Sürücü aracından ancak bilgi vererek ayrılır.",
+"Profesyonel yakınlık, kişisel mesafe.",
+"Kesin bir 25–35 yaş şartı yoktur."
+],
+"v_amir": [
+"Koruma amiri",
+"Amir planlı çalışır, öncü istihbarat ister, protokolü bilir, ekibini eğitir. Araçta önde, sürücünün yanında oturur. Beş kişilik düzende gözü yalnız VIP'in üzerindedir.",
+"Amir önde oturur, içeri bakar.",
+"VIP'in yanına oturması ve plansız çalışması yanlıştır."
+],
+"v_halka": [
+"Koruma halkaları",
+"İç çember VIP'in en yakınındaki yakın korumadır. Orta çember, yalnız izinli kişilerin girebildiği alandır. Dış çember ise duvar, çit, polis hattı ve hâkim noktaları kapsar.",
+"İçte insan, dışta engel.",
+"Duvar ve çit iç çemberde değil, dış çemberdedir."
+],
+"v_saat": [
+"Saat yönüyle bildirim",
+"VIP'in veya aracın önü saat 12, sağı 3, arkası 6, solu 9'dur. Böylece tehdit yönü tek sözcükle bildirilir.",
+"12 ön, 3 sağ, 6 arka, 9 sol.",
+""
+],
+"v_yaya": [
+"Yaya koruma düzenleri",
+"Bir kişiyle koruma en zorudur ve yalnız düşük tehditte kullanılır. Beş kişiyle korumada dört görevli 90'ar derecelik alanı tutar, amir VIP'le ilgilenir; “V” biçimi alınabilir. Tehlike yokken çember genişler, kalabalıkta daralır.",
+"4 × 90 derece + 1 amir = 5 kişi.",
+"Tek kişiyle koruma kolay değildir ve yüksek tehdide uygun değildir."
+],
+"v_konvoy": [
+"Konvoy düzeni",
+"Sıra şöyledir: trafik eskortu, öncü koruma, VIP aracı, artçı koruma, ambulans. Karşı müdahale (CAT) aracı saldırıya karşılık veren ekibi taşır. Tek araçlı koruma, VIP aracına ek bir koruma aracı demektir. Üç ve daha fazla araç yüksek tehditte kullanılır.",
+"Eskort, öncü, VIP, artçı, ambulans.",
+"Ambulans VIP aracının önünde gitmez. Canlı yayın aracı konvoyda yoktur."
+],
+"v_arac": [
+"Araca biniş ve makam aracı",
+"Önce VIP güvenle araca alınır, korumalar sonra biner. Araç kapalı, sağlam ve bakımlı olur. Koruma aracı saldırıda siper yapılır, VIP çalışan araca alınıp uzaklaştırılır. Denetimsiz, herkese açık otoparka bırakılmaz.",
+"VIP ilk biner, en güvenli yerde durur.",
+"Açılır tavan güvenlik açığıdır."
+],
+"v_bogma": [
+"Boğma noktası",
+"Konvoyun yavaşlamak, durmak veya tek yoldan geçmek zorunda kaldığı yerdir: köprü, tünel, dar sokak, kavşak, ev ve iş yeri girişi. Saldırıların çoğu buralarda olur.",
+"Yavaşladığın yer riskli yerdir.",
+"Trafiği sakin ücretli otoyol boğma noktası değildir. Suda boğulmayla da ilgisi yoktur."
+],
+"v_eylem": [
+"Suikast ve sabotaj",
+"Suikast, tanınmış bir kişiye siyasi veya ideolojik amaçla yapılan planlı saldırıdır; kargaşa çıkarmayı ve devletin itibarını sarsmayı amaçlar. Sabotaj, tesis, araç, boru hattı veya uçağa gizlice zarar vermektir.",
+"Kişiye suikast, tesise sabotaj.",
+"Bombaya dokunulmaz, uzağa atılmaya çalışılmaz."
+],
+"v_safha": [
+"Terör eyleminin safhaları",
+"Hedef seçimi, bilgi toplama, planlama, saldırı ve kaçış. Yer, zaman ve silahın belirlenmesi planlama safhasıdır. En iyi önleme fırsatı bilgi toplama sırasında, keşif yapanı fark etmektir.",
+"Seç, topla, planla, saldır, kaç.",
+"Yemleme, delil toplama ve delili koruma safha değildir. İntihar saldırganı kaçış planlamaz."
+],
+"v_oncu": [
+"Öncü istihbarat",
+"Ekip, VIP gelmeden önce güzergâhı, programın yapılacağı yeri, hastane ve karakolu, alternatif yolu ve tehditleri inceler. Kişinin kan grubu ve sağlık durumu gibi bilgiler de bilinir.",
+"Önden git, bak, planla.",
+"Eskortluk, şoförlük, lokanta seçimi ve özel hayatı düzenlemek öncü ekibin işi değildir. Program süresini VIP'in kendisi belirler."
+],
+"v_yer": [
+"Ziyaret, toplantı ve konuşma",
+"Ziyaret yeri önceden incelenir, halkın arasına koruma yerleştirilir, hâkim noktalar tutulur, çıkış yolları belirlenir. VIP konuşurken de yalnız bırakılmaz. Kapalı alanda giriş denetlenir ama kaçış yolu sınırlıdır.",
+"Önceden gör, sessizce hazırla.",
+"Ziyareti esnafa ve herkese duyurmak risk yaratır."
+],
+"v_ulasim": [
+"Asansör, kapı, otel, tren",
+"Asansörde yabancı varsa nazikçe araya girilir. Döner kapıdan VIP yalnız geçirilmez. Otelde oda dışarıdan doğrudan aranamaz, çağrılar süzülür. Trende vagon en öne konmaz.",
+"VIP hiçbir geçişte yalnız kalmaz.",
+"“Mutlaka engellenmeli” gibi kesin ifadeler genellikle yanlıştır."
+],
+"v_guven": [
+"Güvenli ve güvensiz yerler",
+"Tehlikede polis merkezi, askerî birlik, hastane ve resmî kurum gibi denetimli yerlere gidilir. Havalimanında giriş denetlendiği için saldırı ihtimali düşüktür. Kuşkulu güzergâhta hemen alternatif yola geçilir.",
+"Denetim varsa güvenli, kalabalıksa riskli.",
+"Pazar yeri ve alışveriş merkezi güvenli yer sayılmaz."
+],
+"v_karar": [
+"Koruma kararları ve makamlar",
+"Koruma Hizmetleri Yönetmeliği'nin dayanağı 3713 sayılı Kanun m.20'dir. Kararı olmayan kişinin çağrısıyla sağlanan geçici koruma “çağrı üzerine koruma”dır. İldeki bütün kolluğun amiri validir; özel güvenlik izni de validen alınır.",
+"Dayanak 3713, amir vali.",
+"“Genel koruma” diye bir karar türü yoktur."
+],
+"v_tehdit": [
+"Tehdit düzeyi neyi belirler?",
+"Görevli ve araç sayısı; tehdidin düzeyine, kişinin konumuna, yere ve programa göre belirlenir. Kişinin görevi veya ekonomik durumu nedeniyle hedef olabilmesi orta tehdittir. Tehlike için kimden, nereden, ne zaman, nasıl diye sorulur.",
+"Sayıyı tehdit belirler.",
+"Hava ve iklim koşulları personel sayısını belirlemez."
+],
+"v_kapsam": [
+"Kişi korumanın kapsamı",
+"Kişinin evi, iş yeri, programı ve yolculuğu 24 saat esasına göre korunur. Duvar, bariyer, kapan ve turnike fiziki güvenlik tedbiridir. Kişi yanında değilse görev alanı, iznin verildiği ildir.",
+"24 saat, her yer, her program.",
+"Günlük programı hazırlamak ve yöneticilik eğitimi vermek korumanın kapsamında değildir."
+],
+"m_sinif": [
+"Narkotik maddelerin üç sınıfı",
+"Merkezi sinir sistemini yavaşlatanlar: afyon, morfin, eroin, barbitürat. Uyaranlar: kokain, amfetamin, metamfetamin, captagon, ecstasy. Bozanlar, yani hayal gösterenler (halüsinojen): LSD ve sınavlardaki sınıflamaya göre esrar.",
+"Eroin uyutur, kokain koşturur, LSD hayal gösterir.",
+"Esrar sorularda uyarıcı ya da yavaşlatıcı değil, hayal gösteren sayılır."
+],
+"m_kaynak": [
+"Hangi madde nereden gelir?",
+"Afyon haşhaş bitkisinden, morfin afyondan elde edilir. Baz morfin asetik anhidritle işlenince eroin olur. Esrar Hint kenevirinden, kokain koka yaprağından gelir. LSD, captagon, ecstasy ve metamfetamin laboratuvarda üretilir, yani sentetiktir.",
+"Haşhaş, afyon, morfin, eroin zinciri.",
+"Kenevir esrar verir, haşhaş afyon verir."
+],
+"m_sokak": [
+"Sokak adları",
+"Esrar: ot, cigara, kubar, papara. Eroin: beyaz, peynir, toz. Metamfetamin: ateş, buz, kristal, met. “Çarşaf”, maddenin sarma kâğıdıyla sigara gibi sarılmasıdır.",
+"Buz ve kristal met, peynir eroin, kubar esrar.",
+""
+],
+"m_belirti": [
+"Kullanım belirtileri",
+"Fiziksel: terleme, titreme, kilo kaybı, göz bebeği değişimi. Davranışsal: okuldan ve aileden uzaklaşma, para isteme, yalan. Psikolojik: açıklanamayan ani kişilik değişikliği, kaygı, şüphe. LSD ve kokain göz bebeğini büyütür, eroin küçültür.",
+"Bedende görünen fiziksel, huyda değişen psikolojik.",
+"Kilo kaybı davranışsal değil fizikseldir."
+],
+"m_tanim": [
+"Bağımlılık ve uyuşturucu ölçütü",
+"Bir maddenin uyuşturucu sayılması için sinir sistemini etkilemesi, bağımlılık yapması ve doz artırma isteği doğurması gibi etkilere bakılır. Maddeyi almayınca kendini kötü hisseden kişi bağımlıdır. Merak, arkadaş baskısı ve sorunlardan kaçış başlama nedenleridir.",
+"Etkisi, bağımlılığı, artan doz.",
+"Fiyat ölçüt değildir. Okul başarısı koruyucudur."
+],
+"m_yardim": [
+"Nereden yardım alınır?",
+"AMATEM yetişkin, ÇEMATEM çocuk ve ergen bağımlılığı tedavi merkezidir. YEDAM Yeşilay'ın danışma merkezidir. ALO 191 danışma hattıdır.",
+"191: uyuşturucuyla mücadele hattı.",
+"KADES kadına yönelik şiddet uygulamasıdır, bağımlılıkla ilgili değildir."
+],
+"y_ucgen": [
+"Yanma üçgeni ve söndürme",
+"Yanma için üç şey gerekir: yanıcı madde, ısı, oksijen. Bunlardan birini kaldırmak söndürmedir. Su ısıyı alır (soğutma), köpük havayı keser (boğma), gazı kesmek yanıcıyı kaldırır.",
+"Yakıt, ısı, hava: birini al, ateş söner.",
+"Havalandırmak yangına oksijen verir, söndürmez, büyütür."
+],
+"y_sinif": [
+"Yangın sınıfları",
+"A katı (odun, kâğıt, kumaş), B sıvı (benzin, tiner, makine yağı), C gaz (LPG, doğalgaz, hidrojen), D hafif metal (alüminyum, magnezyum, titanyum), F pişirme yağları. Türkiye'de beş sınıf vardır.",
+"A katı, B sıvı, C gaz, D metal, F fritöz.",
+"E sınıfı yoktur. Makine yağı B, yemeklik yağ F sınıfıdır."
+],
+"y_su": [
+"Su nerede kullanılır, nerede kullanılmaz?",
+"Su ucuzdur, kolay bulunur, soğutarak söndürür; katı madde ve orman yangını için en uygunudur. Akaryakıtta yanan sıvıyı yayar, metalde tepkimeye girip patlar, elektriği iletir.",
+"A'da su; B, D, F ve elektrikte su yok.",
+"Donması, pas yapması ve elektriği iletmesi suyun sakıncalarıdır."
+],
+"y_kopuk": [
+"Köpük",
+"Köpük su, hava ve deterjan karışımıdır. Yanan sıvının üstünü örter, oksijeni keser, soğutur ve yeniden tutuşmayı önler. Akaryakıt, tiner ve boya gibi sıvı yangınlarında en iyi seçenektir.",
+"Su + hava + deterjan: sıvının battaniyesi.",
+"Köpük su içerir, elektrikli cihazda kullanılmaz."
+],
+"y_gazli": [
+"Gazlı ve tozlu söndürücüler",
+"Bilgi işlem, santral ve sistem odalarında halokarbon ya da karbondioksit gibi gazlı söndürücü kullanılır, çünkü artık bırakmaz. Kuru kimyevi toz A, B ve C sınıfında kullanılır; itici gazı azottur.",
+"Bilgisayara gaz, genele toz.",
+""
+],
+"y_cihaz": [
+"Yangın söndürme cihazı bilgileri",
+"Manometre tüpün basıncını gösterir, ibre yeşilde olmalıdır. Cihaz yerden yaklaşık 90 cm yüksekliğe asılır, yılda bir kontrol edilir, hiç kullanılmasa bile dolgusu 4 yılda bir yenilenir. Tatbikat yılda en az bir yapılır.",
+"90 cm, yılda 1 kontrol, 4 yılda dolum.",
+"Etiketteki A katı, B sıvı, C gaz yangını demektir."
+],
+"y_gaz": [
+"LPG ve doğalgaz farkı",
+"LPG propan ve bütan karışımıdır, havadan ağırdır ve yerde birikir; dedektörü zemine yakın konur. Doğalgaz metandır, havadan hafiftir ve tavanda birikir. Kaçakta vana kapatılır, pencere açılır, dışarıdan 187 aranır.",
+"LPG yerde, doğalgaz tavanda.",
+"Kaçakta düğmeye, sigortaya, fişe dokunulmaz; kıvılcım patlatır."
+],
+"y_asama": [
+"Yangın nasıl büyür?",
+"Oluşum sırası koku, duman, alevdir. Yangının evreleri ise başlangıç, gelişme, tam yanma ve sönmedir. Sönme evresinde yakıt biter, sıcaklık düşer.",
+"Koku, duman, alev.",
+"Alev her zaman son sıradadır. Dumanı dedektör erken yakalar."
+],
+"y_dedek": [
+"Yangını erken haber veren araçlar",
+"Dedektör ani ısı, duman, alev ve gazı algılayan cihazdır. Duman dedektörü yangını başlangıçta haber verir. Yangın dolabı ise binadaki sabit, hortumlu söndürme tesisatıdır.",
+"Dedektör duyar, dolap söndürür.",
+""
+],
+"y_yavas": [
+"Yanma çeşitleri",
+"Yavaş yanmada alev, ışık ve kor yoktur; demirin paslanması böyledir. Kendi kendine yanmada madde oksitlenip ısınarak tutuşur; bezir yağlı bez böyledir. Hızlı yanmada alev ve kor görülür, patlama ise çok hızlı yanmadır.",
+"Pas yavaş, bezir yağı kendi kendine.",
+""
+],
+"y_teh": [
+"Yangın yerindeki tehlikeler",
+"Yüksek sıcaklık, duman ve zehirli gaz, çökme, patlama, elektrik ve panik başlıca tehlikelerdir. Karbonmonoksit renksiz, kokusuzdur; kana oksijenden kolay bağlanıp öldürür. Metan, propan gibi gazlar oksijenin yerini alarak boğar.",
+"Alevden çok duman öldürür.",
+"Donma ve “yangın şiddeti” bu listede yoktur."
+],
+"y_urun": [
+"Yanma ürünleri",
+"Yanma sonunda ısı, ışık, duman, kül ile karbondioksit, karbonmonoksit ve su buharı gibi gazlar çıkar.",
+"Yanınca çıkan üründür, yanan şey yakıttır.",
+"Doğalgaz yakıttır, yanma ürünü değildir. Asit de olağan ürün sayılmaz."
+],
+"y_sebep": [
+"Yangının nedenleri",
+"Başlıca nedenler korunma önlemi almamak, bilgisizlik, ihmal, kaza, sabotaj, sıçrama ve doğa olaylarıdır. Söndürülmeyen mangal ve sigara izmariti ihmaldir. Kaynak çapağının yanıcıya atlaması sıçramadır.",
+"Unutmak ihmal, atlamak sıçrama.",
+"Sigorta ve paratoner yangın nedeni değil, koruyucudur. Yanıcı ile ateşleyici aynı yerde saklanmaz."
+],
+"y_ekip": [
+"Acil durum ekipleri",
+"İş yerinde dört ekip vardır. Söndürme ekibi yangına ilk müdahaleyi yapar. Kurtarma ekibi arama ve kurtarmayı, koruma ekibi güvenliği ve düzeni, ilkyardım ekibi yaralılara ilk müdahaleyi üstlenir.",
+"Söndür, kurtar, koru, ilk yardım.",
+"Elektrik ekibi zorunlu ekiplerden değildir."
+],
+"y_tahliye": [
+"Tahliye",
+"Tahliye, insanların belirli yollardan düzenli biçimde güvenli alana çıkarılmasıdır. Yangında ve depremden sonra yalnız merdiven kullanılır. Kendi başına kurtulamayan kişinin çıkarılması ise kurtarmadır.",
+"Tahliyede yürürsün, kurtarmada çıkarılırsın.",
+"Asansör kesinlikle kullanılmaz: elektrik kesilir, kuyu duman bacası gibi çalışır."
+],
+"y_itfaiye": [
+"İtfaiyenin görevleri ve numaralar",
+"İtfaiye yangın söndürür, kurtarma yapar, su baskınına müdahale eder, eğitim ve denetim yapar. Bütün acil çağrılar 112'dedir, doğalgaz acil hattı 187'dir.",
+"112 her acil, 187 doğalgaz.",
+"Park sulamak, çevre düzenlemek ve imar planı yapmak itfaiyenin işi değildir."
+],
+"y_afet": [
+"Afet kavramları",
+"Afet; fiziksel, ekonomik ve sosyal kayıp doğuran doğa, insan veya teknoloji kaynaklı olaydır. Yamaçtaki kar kütlesinin kayması çığ, suyun kuru yerleri kaplaması seldir. Afet öncesi çalışma hazırlık, sonrası müdahale ve iyileştirmedir.",
+"Önce hazırlık, sonra müdahale, en son iyileştirme.",
+""
+]
+},
+"terim": {
+"smandal": [
+"Şarjör mandalı",
+"Şarjörü yuvasında tutar, basınca şarjör çıkar. Gövdededir."
+],
+"kilit": [
+"Şarjör kapak kilidi",
+"Şarjörün alt kapağını yerinde tutar."
+],
+"yuva": [
+"Şarjör yuvası",
+"Şarjörün girdiği boşluktur. Şarjörde değil, gövdededir (kabzanın içi)."
+],
+"syay": [
+"Şarjör yayı",
+"Gerdeli yukarı iterek fişekleri sıradan yukarı kaldırır."
+],
+"kapak": [
+"Şarjör kapağı",
+"Şarjörün altını kapatır, yayı içeride tutar."
+],
+"tup": [
+"Şarjör gövdesi",
+"Fişeklerin dizildiği metal kutudur."
+],
+"gerdel": [
+"Gerdel",
+"Şarjör yayının ucundaki parçadır. Fişekleri düzgün tutar ve yukarı iter. Son fişekte sürgü tutucuyu kaldırıp sürgüyü geride bırakır."
+],
+"sarjoremn": [
+"Şarjör emniyeti",
+"Şarjör takılı değilken tetiği etkisiz bırakır. Ana emniyettir."
+],
+"kabzaem": [
+"Kabza emniyeti",
+"Kabzanın arkasındadır. Avuç içi basmadıkça tetik çalışmaz. Ana emniyettir."
+],
+"kabzatetik": [
+"Kabza ve tetik tertibatı",
+"MP-5'in tutulan ve ateşlenen grubudur. Seçici mandal da üzerindedir."
+],
+"horozem": [
+"Horoz emniyeti",
+"Horozun iğneye istem dışı vurmasını önler. Yardımcı emniyettir."
+],
+"igneem": [
+"İğne emniyeti",
+"Tetik çekilmedikçe iğneyi kilitler. Yardımcı emniyettir."
+],
+"ikaz": [
+"İkaz pimi",
+"Fişek yatağında fişek olduğunu gösterir. Yardımcı emniyettir."
+],
+"yatakem": [
+"Fişek yatağı emniyeti",
+"Böyle bir emniyet yoktur, uydurma şıktır."
+],
+"emniyet": [
+"Emniyet mandalı",
+"Elle açılıp kapanır, tetiği işlevsiz bırakır. Ana emniyettir."
+],
+"korkuluk": [
+"Tetik korkuluğu",
+"Tetiği çevreleyen halkadır, istem dışı basmayı önler. Gövdededir."
+],
+"manivela": [
+"Tetik manivelası",
+"Tetiğin hareketini horoza ileten çubuktur. Gövdededir."
+],
+"tetik": [
+"Tetik",
+"Ateşleme zincirini başlatır. Gövdededir."
+],
+"igneyay": [
+"İğne yayı",
+"İğneyi geri çeker, vuruşun düzgün olmasını sağlar. Zayıfsa kapsüle vuruş hafif kalır."
+],
+"igne": [
+"İğne",
+"Horozdan aldığı darbeyi kapsüle iletir. Sürgünün içindedir. Kırıksa horoz düşer ama fişek patlamaz."
+],
+"horozors": [
+"Horoz örsü",
+"Horozun çarptığı yüzeydir."
+],
+"horoz": [
+"Horoz",
+"Kurulu konumdan kurtulup iğneye (bazı silahlarda doğrudan kapsüle) vurur. Gövdededir."
+],
+"kovanbos": [
+"Kovan atma boşluğu",
+"Boş kovanın dışarı çıktığı penceredir. Sürgüdedir."
+],
+"yildiz": [
+"Çıkarıcı yıldız",
+"Toplu tabancada boş kovanları topluca iter. Tırnağın işini görür."
+],
+"cikarici": [
+"Çıkarıcı",
+"Tırnağın geri çektiği kovana çarpıp onu dışarı fırlatır. Gövdededir."
+],
+"tirnak": [
+"Tırnak",
+"Boş kovanı fişek yatağından çekip çıkarır. Sürgüdedir. Kırıksa kovan içeride kalır."
+],
+"yay": [
+"Yerine getiren yay (icra yayı)",
+"Geri giden sürgüyü ileri iter, bu sırada yeni fişek yatağa sürülür."
+],
+"tutucu": [
+"Sürgü tutucu",
+"Sürgüyü gövdeye bağlar. Fişek bitince sürgüyü geride tutar."
+],
+"kilitleme": [
+"Kilitleme dişleri",
+"Ateşleme anında namlu ile sürgüyü birbirine kilitler."
+],
+"kurs": [
+"Dirsekli kurs",
+"Namlunun altındadır. Namluyla sürgünün kilitlenip ayrılmasını sağlar, silaha yüksek güç kazandırır."
+],
+"yatak": [
+"Fişek yatağı",
+"Atışa hazır fişeğin durduğu yerdir. Namlunun gerisindedir, yiv ve set bulunmaz."
+],
+"namluyatagi": [
+"Namlu yatağı",
+"Namlunun sürgü içinde oturduğu yerdir."
+],
+"rampa": [
+"Rampa",
+"Fişeğin şarjörden fişek yatağına geçerken tırmandığı eğimdir. Fişek yatağının gerisindedir."
+],
+"gez": [
+"Gez",
+"Göze yakın nişan parçasıdır. Sürgünün arka üstündedir."
+],
+"arpacik": [
+"Arpacık",
+"Hedefe yakın nişan parçasıdır. Uçtadır, göz ona odaklanır."
+],
+"kovan": [
+"Kovan",
+"Çekirdek, barut ve kapsülü bir arada tutar, dış etkilerden korur."
+],
+"dip": [
+"Kovan dip tablası",
+"Kapsülün oturduğu, tırnağın tuttuğu alt kısımdır."
+],
+"kapsul": [
+"Kapsül",
+"Kovanın dibindedir. İğne vurunca alev alır, ilk ateşi verir."
+],
+"barut": [
+"Barut",
+"Kapsülün aleviyle yanar, oluşan gaz çekirdeği iter."
+],
+"cekirdek": [
+"Çekirdek",
+"Namludan çıkıp hedefe giden parçadır."
+],
+"gomlek": [
+"Gömlek",
+"Çekirdeğin dışındaki metal kaplamadır."
+],
+"rayyur": [
+"Rayyür",
+"Setlerin çekirdek üzerinde bıraktığı izdir. Silahın kimliği gibidir."
+],
+"hatve": [
+"Hatve",
+"Çekirdeğin namluda bir tam dönüş yaparken aldığı yoldur. Parça değil, ölçüdür."
+],
+"cap": [
+"Çap (kalibre)",
+"Karşılıklı iki set arasındaki açıklıktır."
+],
+"yivset": [
+"Yiv ve set",
+"Namlu içindeki oyuk ve çıkıntılardır. Çekirdeği döndürür, dengede tutar."
+],
+"yiv": [
+"Yiv",
+"Namlu içindeki helezon oyuktur."
+],
+"set": [
+"Set",
+"Namlu içindeki helezon çıkıntıdır."
+],
+"menzil": [
+"Menzil",
+"Çekirdeğin gidebildiği uzaklıktır. Azami menzil en uzak noktadır."
+],
+"topyuva": [
+"Top yuvaları",
+"Toplu tabancada fişeklerin beklediği yuvalardır, hazne görevini yapar."
+],
+"topkilit": [
+"Top kilidi",
+"Topu atış konumunda sabitler."
+],
+"kurma": [
+"Kurma kolu",
+"MP-5'te namlunun üstündedir. Elle doldurmaya yarar, atışta hareket etmez."
+],
+"dipcik": [
+"Dipçik",
+"Omuza dayanan arka parçadır."
+],
+"elkundak": [
+"El kundağı",
+"Uzun silahlarda öndeki tutma yeridir."
+],
+"mekanizma": [
+"Mekanizma",
+"MP-5'te sürgünün işini yapan, iğneyi taşıyan gruptur."
+],
+"harbi": [
+"Harbi",
+"Namluyu temizleme çubuğudur. Silahın parçası değildir."
+],
+"firca": [
+"Fırça",
+"Harbinin ucuna takılır, kalıntıyı söker."
+],
+"bez": [
+"Temizlik bezi",
+"Kalıntı ve yağı siler."
+],
+"yag": [
+"Koruyucu yağ",
+"Paslanmayı önler, ince sürülür."
+],
+"sarjor": [
+"Şarjör (hazne)",
+"Atış sırası bekleyen fişekleri tutar."
+],
+"kabza": [
+"Kabza",
+"Tabancanın elle tutulan yeridir. Gövdenin parçasıdır."
+],
+"surgu": [
+"Sürgü (kapak takımı)",
+"Gövdenin üstünde ileri geri kayar. Gez, arpacık, iğne, tırnak ve kovan atma boşluğu üzerindedir."
+],
+"govde": [
+"Gövde (çerçeve)",
+"Bütün parçaları taşır. Tetik, horoz, kabza, çıkarıcı ve şarjör yuvası üzerindedir."
+],
+"namlu": [
+"Namlu",
+"Çekirdeğe hız ve yön verir."
+],
+"suser": [
+"Süngü",
+"Tüfeğin ucuna takılan bıçaktır, tabancada yoktur."
+],
+"secici": [
+"Atış seçici mandal",
+"MP-5'te üst konum emniyet, orta konum tek tek atış, alt konum seri atıştır."
+],
+"kizak": [
+"Kızak",
+"Sürgünün gövde üzerinde kaydığı yoldur."
+]
+}
+}
