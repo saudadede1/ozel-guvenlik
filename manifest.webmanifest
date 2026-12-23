@@ -1,0 +1,31 @@
+{
+ "id": "./",
+ "name": "Özel güvenlik sınavı",
+ "short_name": "Güvenlik",
+ "description": "Çıkmış sorular, açıklamalar, deneme ve konu çalışması",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#b01e68",
+ "theme_color": "#b01e68",
+ "lang": "tr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-m512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
