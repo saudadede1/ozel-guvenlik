@@ -6785,6 +6785,1228 @@
 "Göz bebeği küçülür",
 "Eroin"
 ]
+],
+"e_dinle": [
+[
+"İyi dinleyici",
+"Kötü dinleyici"
+],
+[
+"Göz teması kurar",
+"Yüzünü çevirir"
+],
+[
+"Soru sorar, özetler",
+"Sözü keser"
+],
+[
+"Not alır, onaylar",
+"Yüzeysel dinler"
+],
+[
+"Empati kurar",
+"Yargılar, akıl okur"
+],
+[
+"Geri bildirim verir",
+"Yalnız işine geleni seçer"
+]
+],
+"e_motiv": [
+[
+"Motivasyonu artırır",
+"Düşürür"
+],
+[
+"Açık bilgi vermek",
+"Belirsizlik"
+],
+[
+"Takdir, ödül",
+"Dedikodu, suçlama"
+],
+[
+"Ortak amaç, takım ruhu",
+"Arkadaşını dışlama"
+],
+[
+"Başarı duygusu",
+"Mobbing, rol çatışması"
+]
+],
+"e_empati": [
+[
+"Özellik",
+"Empati",
+"Sempati"
+],
+[
+"Ne yapar?",
+"Anlar",
+"Ortak olur, yandaş olur"
+],
+[
+"Aynı fikirde mi?",
+"Gerekmez",
+"Evet"
+],
+[
+"Aşamaları",
+"Yerine koy, anla, ilet",
+"—"
+],
+[
+"Örnek söz",
+"Zor olmalı, anlıyorum",
+"Haklısın, ben de kızdım"
+],
+[
+"Bozan şey",
+"Yargılamak, öğüt vermek",
+"—"
+]
+],
+"e_sozsuz": [
+[
+"Sözsüz (beden dili)",
+"Sözlü"
+],
+[
+"Jest: el, kol hareketi",
+"Kelimeler"
+],
+[
+"Mimik: yüz hareketi",
+"Açıklama yapmak"
+],
+[
+"Göz teması, duruş",
+"Soru sormak"
+],
+[
+"Kıyafet, mesafe",
+"—"
+],
+[
+"Ses tonu (söz değil, ses özelliği)",
+"—"
+]
+],
+"e_elestiri": [
+[
+"Doğru",
+"Yanlış"
+],
+[
+"Davranışı eleştir",
+"Kişiliği eleştirmek"
+],
+[
+"Hemen söyle",
+"Haftalar sonra söylemek"
+],
+[
+"Baş başa söyle",
+"Herkesin önünde söylemek"
+],
+[
+"Yalnız bu olayı konuş",
+"Eski hataları açmak"
+],
+[
+"Gerekçeyi açıkla, rica et",
+"Emir, tehdit, azar"
+]
+],
+"e_surec": [
+[
+"Sıra",
+"Öge",
+"Örnek (telsiz)"
+],
+[
+"1",
+"Kaynak: gönderir",
+"Anons yapan"
+],
+[
+"2",
+"Mesaj: içerik",
+"Şüpheli paket var"
+],
+[
+"3",
+"Kanal: taşır",
+"Telsiz"
+],
+[
+"4",
+"Alıcı: çözer",
+"Dinleyen görevli"
+],
+[
+"5",
+"Geri bildirim: tepki",
+"Anlaşıldı, tamam"
+]
+],
+"e_yazili": [
+[
+"Özellik",
+"Yazılı",
+"Sözlü"
+],
+[
+"Tepki",
+"Geç gelir",
+"Anında gelir"
+],
+[
+"Kalıcılık",
+"Saklanır",
+"Uçar gider"
+],
+[
+"Kanıt",
+"Olur",
+"Zordur"
+],
+[
+"Gürültü",
+"Etkilenmez",
+"Etkilenir"
+],
+[
+"E-posta",
+"Konu, hitap, imza, resmî dil",
+"—"
+]
+],
+"e_ozellik": [
+[
+"İletişim",
+"Yanlış ifade"
+],
+[
+"Çift yönlüdür",
+"“Tek yönlüdür”"
+],
+[
+"Bilinçli veya bilinçsizdir",
+"“Her zaman bilinçlidir”"
+],
+[
+"Söz ve beden diliyle olur",
+"“Sadece sözle olur”"
+],
+[
+"Ortamdan etkilenir",
+"“Ortamdan bağımsızdır”"
+],
+[
+"Bir amacı vardır",
+"“Amacı yoktur”"
+]
+],
+"e_ben": [
+[
+"Özellik",
+"Ben dili",
+"Sen dili"
+],
+[
+"Neye yönelir?",
+"Davranışa, duyguma",
+"Kişiliğe"
+],
+[
+"Örnek",
+"Geç kalınca kaygılanıyorum",
+"Hep geç kalıyorsun"
+],
+[
+"Sonuç",
+"İş birliği, empati",
+"Savunma, kavga"
+],
+[
+"Suçlama",
+"Yok",
+"Var"
+]
+],
+"e_mesafe": [
+[
+"Alan",
+"Ölçü",
+"Kimler?"
+],
+[
+"Mahrem",
+"0-40 cm",
+"Aile, çok yakınlar"
+],
+[
+"Kişisel",
+"40-80 cm",
+"Arkadaşlar"
+],
+[
+"Sosyal",
+"80-200 cm",
+"İş arkadaşı, satıcı, resmî iş"
+],
+[
+"Ortak (kamusal)",
+"200 cm'den fazla",
+"Topluluk, konuşma"
+]
+],
+"e_dinletur": [
+[
+"Tür",
+"İpucu"
+],
+[
+"Yüzeysel",
+"Ayrıntıyı atlar, genelle yetinir"
+],
+[
+"Görünüşte (sahte)",
+"Dinliyor gibi yapar"
+],
+[
+"Seçerek",
+"Yalnız işine geleni alır"
+],
+[
+"Savunucu",
+"Her sözü saldırı sayar"
+],
+[
+"Tuzak kurucu",
+"Açık arar"
+],
+[
+"Saplanmış",
+"Tek konuya takılır"
+]
+],
+"e_mobbing": [
+[
+"Mobbingdir",
+"Değildir"
+],
+[
+"Sürekli baskı",
+"Bir kerelik tartışma"
+],
+[
+"Dışlama, yıldırma",
+"İş için uyarı"
+],
+[
+"İş yerinde olur",
+"Arkadaş şakası"
+],
+[
+"Psikolojik şiddettir",
+"Stres (baskının sonucu)"
+]
+],
+"e_neden": [
+[
+"İletişim kurarız",
+"Kurmayız"
+],
+[
+"Paylaşmak, haberleşmek",
+"Üzülmek"
+],
+[
+"Sevilmek, kabul görmek",
+"Umursanmamak"
+],
+[
+"Kendini ifade etmek",
+"Yalnız kalmak (izolasyon)"
+],
+[
+"Etkilemek, yönlendirmek (güvenlik)",
+"—"
+],
+[
+"Hayır diyememe",
+"Güvensizlik, üzme korkusu"
+]
+],
+"e_engel": [
+[
+"Engel",
+"İpucu"
+],
+[
+"Alınganlık",
+"Her sözü üstüne alır"
+],
+[
+"Kararsızlık",
+"“Yani, bilmem ki, olabilir”"
+],
+[
+"Ön kabul",
+"“Ben ne zaman başardım ki?”"
+],
+[
+"Ben merkezcilik",
+"Yalnız kendini düşünür"
+],
+[
+"Duyarsızlık",
+"Umursamaz"
+],
+[
+"Engel değil",
+"Dinleme, güven, açıklık, ortak dil"
+]
+],
+"e_sempati": [
+[
+"Özellik",
+"Sempati",
+"Empati"
+],
+[
+"Duygu",
+"Paylaşır, ortak olur",
+"Anlar"
+],
+[
+"Örnek",
+"Senin için çok üzülüyorum",
+"Bunu yaşamak zor olmalı"
+],
+[
+"Taraf",
+"Tutar",
+"Tutmaz"
+],
+[
+"Riski",
+"Taraflılık, tükenme",
+"—"
+],
+[
+"Anahtar söz",
+"Onun gibi olmak",
+"Onun gözünden bakmak"
+]
+],
+"e_catisma": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Sakin kal, dinle",
+"Sert tavır alma"
+],
+[
+"Haklı eleştiriyi kabul et",
+"Sorumluluğu başkasına atma"
+],
+[
+"Tarafsız dur",
+"Bir gruba uyma"
+],
+[
+"Kalıcı çözüm ara",
+"Tarafı susturma"
+],
+[
+"Görev sınırında konuş",
+"Kavgaya dönüştürme"
+]
+],
+"e_johari": [
+[
+"Alan",
+"Ben",
+"Başkaları"
+],
+[
+"Açık",
+"Bilirim",
+"Bilir"
+],
+[
+"Gizli",
+"Bilirim, saklarım",
+"Bilmez"
+],
+[
+"Kör",
+"Bilmem",
+"Görür"
+],
+[
+"Bilinmeyen",
+"Bilmem",
+"Bilmez"
+]
+],
+"e_kriz": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Hemen anons geç",
+"Önce form doldurma"
+],
+[
+"Çevre güvenliğini al",
+"Olay yerini terk etme"
+],
+[
+"Kısa, yönlendirici soru sor",
+"Kendiliğinden anlatmasını bekleme"
+],
+[
+"Olay yerini koru",
+"Tedbirsiz müdahale etme"
+],
+[
+"Not al, sakinleştir",
+"Bağırıp paniğe kapılma"
+]
+],
+"e_imaj": [
+[
+"Konu",
+"Doğru davranış"
+],
+[
+"Söz kalıbı",
+"Herkes aynı standart sözü kullanır"
+],
+[
+"İzlenim",
+"İşler sağlıklı yürüyor"
+],
+[
+"Sosyal medya",
+"Kuruma zarar verebilir, dikkat"
+],
+[
+"Kanaat önderi",
+"Güvenle etkiler, baskı yapmaz"
+]
+],
+"e_geri": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Nedir?",
+"Alıcının mesaja tepkisi"
+],
+[
+"Örnek",
+"Baş sallama, “anladım”, soru sorma"
+],
+[
+"Ne işe yarar?",
+"Anlaşıldı mı, gösterir"
+],
+[
+"Yoksa?",
+"Tek yönlü olur, yanlış anlama artar"
+],
+[
+"İyi geri bildirim",
+"Açık, zamanında, yapıcı"
+]
+],
+"e_stres": [
+[
+"Azaltır",
+"Artırır"
+],
+[
+"Egzersiz, yürüyüş",
+"Yalnız kalmak"
+],
+[
+"Düzenli uyku, beslenme",
+"Duyguyu bastırmak"
+],
+[
+"Nedenini tanımak",
+"Maddi sıkıntı, iş değişikliği"
+],
+[
+"Belirti (duygu)",
+"Kaygı, öfke"
+],
+[
+"Belirti (beden)",
+"Baş ağrısı, uyku bozukluğu"
+],
+[
+"Belirti (zihin)",
+"Unutkanlık"
+]
+],
+"e_tur": [
+[
+"Tür",
+"Örnek"
+],
+[
+"Kişi içi",
+"Kendi kendine düşünmek"
+],
+[
+"Kişiler arası",
+"İki kişinin konuşması"
+],
+[
+"Örgüt içi, dikey",
+"Görevli ile amir"
+],
+[
+"Örgüt içi, yatay",
+"Görevli ile görevli"
+],
+[
+"Kitle",
+"Televizyon, gazete, radyo"
+],
+[
+"Koda göre",
+"Sözlü, sözsüz, yazılı"
+]
+],
+"e_gurultu": [
+[
+"Gürültü türü",
+"Örnek"
+],
+[
+"Fiziksel",
+"Mikrofon cızırtısı, trafik sesi"
+],
+[
+"Psikolojik",
+"Kaygı, ön yargı"
+],
+[
+"Anlamsal",
+"Bilinmeyen sözcük"
+],
+[
+"Ortak yanı",
+"Mesajı bozar"
+]
+],
+"e_sapka": [
+[
+"Şapka",
+"Temsil ettiği"
+],
+[
+"Beyaz",
+"Tarafsız bilgi"
+],
+[
+"Kırmızı",
+"Duygu"
+],
+[
+"Siyah",
+"Risk, olumsuz yan"
+],
+[
+"Sarı",
+"Yarar, iyimserlik"
+],
+[
+"Yeşil",
+"Yaratıcılık"
+],
+[
+"Mavi",
+"Süreci yönetme"
+]
+],
+"e_puko": [
+[
+"Harf veya teknik",
+"Anlamı"
+],
+[
+"P",
+"Planla"
+],
+[
+"U",
+"Uygula"
+],
+[
+"K",
+"Kontrol et: sonucu planla karşılaştır"
+],
+[
+"Ö",
+"Önlem al"
+],
+[
+"Amacı",
+"Sürekli iyileştirme"
+],
+[
+"Öteki teknikler",
+"Beyin fırtınası, balık kılçığı, Pareto, 5N1K"
+]
+],
+"v_rutin": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Saati değiştir",
+"Her gün aynı saatte çıkma"
+],
+[
+"Yolu değiştir",
+"Hep aynı güzergâhı kullanma"
+],
+[
+"360 derece gözle",
+"Tek yöne bakma"
+],
+[
+"Elleri boş tut",
+"Çanta taşıma"
+],
+[
+"Kalabalıkta çemberi daralt",
+"Rutine güvenme"
+]
+],
+"v_safha": [
+[
+"Sıra",
+"Safha",
+"Ne yapılır?"
+],
+[
+"1",
+"Hedef seçimi",
+"Kime?"
+],
+[
+"2",
+"Bilgi toplama",
+"Keşif, izleme"
+],
+[
+"3",
+"Planlama",
+"Nerede, ne zaman, hangi silahla?"
+],
+[
+"4",
+"Saldırı",
+"Eylem yapılır"
+],
+[
+"5",
+"Kaçış",
+"Olay yerinden uzaklaşır"
+]
+],
+"v_karar": [
+[
+"Konu",
+"Cevap"
+],
+[
+"Yönetmeliğin dayanağı",
+"3713 sayılı Kanun m.20"
+],
+[
+"Koruma kararı türleri",
+"Yakın, konut, iş yeri, çağrı üzerine"
+],
+[
+"İldeki kolluğun amiri",
+"Vali"
+],
+[
+"Özel güvenlik izni",
+"Vali (komisyon kararıyla)"
+],
+[
+"Kararı olmayan ararsa",
+"Çağrı üzerine koruma"
+]
+],
+"v_oncu": [
+[
+"Öncü ekibin işi",
+"Değildir"
+],
+[
+"Güzergâh, boğma noktası keşfi",
+"Şoförlük, eskortluk"
+],
+[
+"Hastane, karakol adresleri",
+"Lokanta adresi"
+],
+[
+"Görüşülecek kişilerin bilgisi",
+"Herkesin kan grubu"
+],
+[
+"Alternatif yol",
+"Program süresini belirlemek"
+],
+[
+"Yetkililerle koordinasyon",
+"Özel hayatı düzenlemek"
+]
+],
+"v_ilke": [
+[
+"İlkedir",
+"Yanlıştır"
+],
+[
+"Her ortamda korunur",
+"“Tam koruma mümkündür”"
+],
+[
+"Amaç VIP'i uzaklaştırmak",
+"“Amaç saldırganı yakalamak”"
+],
+[
+"Silah son çaredir",
+"“Her isteği yerine getirilir”"
+],
+[
+"Hareketi kısıtlanmaz",
+"“Sırları paylaşılır”"
+],
+[
+"Hayatı, bedeni, itibarı korunur",
+"“Hakaret önemsenmez”"
+]
+],
+"v_konvoy": [
+[
+"Sıra",
+"Araç",
+"İşi"
+],
+[
+"1",
+"Trafik eskortu",
+"Yolu açar"
+],
+[
+"2",
+"Öncü koruma",
+"Önü korur"
+],
+[
+"3",
+"VIP aracı",
+"Korunan kişi"
+],
+[
+"4",
+"Artçı koruma",
+"Arkayı korur"
+],
+[
+"5",
+"Ambulans",
+"Sağlık"
+],
+[
+"Ek",
+"CAT aracı",
+"Saldırıya karşılık verir"
+]
+],
+"v_yaya": [
+[
+"Düzen",
+"Özelliği"
+],
+[
+"1 kişi",
+"En zor, yalnız düşük tehdit"
+],
+[
+"Yürüdüğü yer",
+"VIP'in bir adım arkası"
+],
+[
+"5 kişi",
+"4 görevli 90'ar derece, amir VIP'e bakar"
+],
+[
+"Biçimi",
+"Karo, V veya ters V"
+],
+[
+"Tehlike yoksa",
+"Çember genişler"
+],
+[
+"Kalabalıkta",
+"Çember daralır"
+]
+],
+"v_kapsam": [
+[
+"Konu",
+"Bilgi"
+],
+[
+"Kişi koruma",
+"Ev, iş, yol, program: 24 saat"
+],
+[
+"Yakın koruma",
+"Yalnız kişinin yanı"
+],
+[
+"Fiziki tedbir",
+"Duvar, bariyer, kapan, turnike"
+],
+[
+"VIP yanında değilse",
+"Görev alanı iznin verildiği il"
+],
+[
+"Koruma işi değil",
+"Günlük program, yöneticilik eğitimi"
+]
+],
+"v_arac": [
+[
+"Konu",
+"Kural"
+],
+[
+"Biniş sırası",
+"Önce VIP, sonra korumalar"
+],
+[
+"Araç",
+"Çalışır, kapıya yakın, tam karşıda"
+],
+[
+"Aranan",
+"Zırh, güçlü motor, takviyeli tampon"
+],
+[
+"Aranmayan",
+"Açılır tavan"
+],
+[
+"Araç bozulursa",
+"Koruma aracıyla siper al, VIP'i ona al"
+],
+[
+"Park",
+"Güvenlikli yer, herkese açık yer değil"
+]
+],
+"v_personel": [
+[
+"Aranır",
+"Aranmaz"
+],
+[
+"Disiplin, sır saklama",
+"Önceden tanışıklık"
+],
+[
+"Atış ve ilkyardım bilgisi",
+"Gönül bağı"
+],
+[
+"Gerekirse inisiyatif",
+"Kesin yaş sınırı"
+],
+[
+"Hukuka saygı",
+"“Hiç inisiyatif kullanmaz”"
+],
+[
+"Sürücü",
+"Araçtan haber vermeden ayrılmaz"
+]
+],
+"v_eylem": [
+[
+"Eylem",
+"Hedefi"
+],
+[
+"Suikast",
+"Tanınmış kişi"
+],
+[
+"Sabotaj",
+"Tesis, uçak, boru hattı"
+],
+[
+"Suikastın nedeni",
+"Siyasi, dinî, kişisel"
+],
+[
+"Suikastın amacı",
+"Kargaşa, ikilik, itibar sarsmak"
+],
+[
+"Bomba görürsen",
+"Dokunma, uyar, uzaklaş, yat"
+]
+],
+"v_ulasim": [
+[
+"Yer",
+"Kural"
+],
+[
+"Asansör",
+"Koruma kapı tarafında, VIP duvarda"
+],
+[
+"Asansörde yabancı",
+"Engellenmez, araya girilir"
+],
+[
+"Döner kapı",
+"VIP yalnız gönderilmez"
+],
+[
+"Otel odası",
+"Dışarıdan doğrudan aranamaz"
+],
+[
+"Tren",
+"Vagon en önde olmaz"
+],
+[
+"Merdiven",
+"Önce koruma çıkar"
+]
+],
+"v_bogma": [
+[
+"Boğma noktasıdır",
+"Değildir"
+],
+[
+"Köprü, tünel, geçit",
+"Sakin ücretli otoyol"
+],
+[
+"Kırmızı ışık, kavşak",
+"Denizde derin yer"
+],
+[
+"Araca iniş ve biniş",
+"Soluk borusu"
+],
+[
+"Yol çalışması, dar sokak",
+"—"
+],
+[
+"Asansör, merdiven, koridor",
+"—"
+]
+],
+"v_amir": [
+[
+"Amir",
+"Bilgi"
+],
+[
+"Araçta",
+"Önde, sürücünün yanında"
+],
+[
+"Yaya",
+"VIP'in bir adım arkasında"
+],
+[
+"5 kişilik düzende",
+"Yalnız VIP'e bakar"
+],
+[
+"Çalışması",
+"Planlı, öncü bilgiyle"
+],
+[
+"Bilir",
+"Protokol, en az bir yabancı dil"
+]
+],
+"v_saldiri": [
+[
+"Yap",
+"Yapma"
+],
+[
+"VIP'i ört ve uzaklaştır",
+"Hep birlikte çatışmaya girme"
+],
+[
+"Bağırarak yön bildir",
+"Çatışma yerinde kalma"
+],
+[
+"Az kişi saldırganla ilgilenir",
+"En çok kişiyle saldırgana gitme"
+],
+[
+"Ellere bak",
+"Yalnız yüze bakma"
+],
+[
+"Silah son çare",
+"Havaya ateş etme"
+]
+],
+"v_guven": [
+[
+"Güvenli",
+"Güvensiz"
+],
+[
+"Polis, jandarma binası",
+"Pazar yeri"
+],
+[
+"Hastane",
+"Alışveriş merkezi"
+],
+[
+"Valilik, belediye",
+"Benzin istasyonu"
+],
+[
+"Havalimanı (denetimli)",
+"Kırmızı ışık, ev girişi"
+],
+[
+"Şüphe varsa",
+"Yolu değiştir"
+]
+],
+"v_halka": [
+[
+"Halka",
+"Kim, ne var?"
+],
+[
+"İç çember",
+"Yakın koruma, en kısıtlı alan"
+],
+[
+"Orta çember",
+"Yerel kolluk, sabit görevliler, izinliler"
+],
+[
+"Dış çember",
+"Duvar, çit, polis hattı, keskin nişancı"
+]
+],
+"v_yer": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Yeri önceden incele",
+"Ziyareti esnafa duyurma"
+],
+[
+"Halkın arasına görevli koy",
+"VIP'i kalabalığın içine sokma"
+],
+[
+"Kürsüye zırh koy",
+"Ahşap kürsüye güvenme"
+],
+[
+"Hediye ve ikramı denetle",
+"Açık su bırakma"
+],
+[
+"Yüksek noktaları tut",
+"Konuşurken yalnız bırakma"
+]
+],
+"v_tehdit": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Sayıyı ne artırır?",
+"Tehdit düzeyi, VIP'in konumu, itibar, ülke ekonomisi"
+],
+[
+"Sayıyı ne etkilemez?",
+"Hava ve iklim"
+],
+[
+"Tehlike için sorulur",
+"Ne, kim, nereden, nasıl?"
+],
+[
+"Orta tehdit",
+"Görevi veya fikri yüzünden hedef olabilir"
+],
+[
+"Yüksek, yakın tehdit",
+"Somut saldırı bilgisi var"
+]
+],
+"v_saat": [
+[
+"Saat",
+"Yön"
+],
+[
+"12",
+"Ön (gidiş yönü)"
+],
+[
+"3",
+"Sağ"
+],
+[
+"6",
+"Arka"
+],
+[
+"9",
+"Sol"
+]
 ]
 }
 }
