@@ -81,6 +81,7 @@ small,.sm{font-size:14.5px;color:var(--mut);line-height:1.4}
 .op:disabled{cursor:default}
 .ac{margin-top:20px}.ac h3{margin:18px 0 5px}.ac h3:first-child{margin-top:0}.ac .g{color:var(--ok)}.ac .r{color:var(--no)}
 .ac dl{margin:0}.ac dl div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding-block:3px}.ac dt{font-weight:700;color:var(--no)}.ac dd{margin:0}
+.krr{margin-top:20px;border-radius:14px;padding:16px 18px;background:var(--okb);border:1.5px solid var(--ok)}.krr h2{margin:0 0 6px;color:var(--ok);font-size:28px}.krr p{margin:4px 0 0}.krr .pu{font-size:44px}.krr.n{background:var(--nob);border-color:var(--no)}.krr.n h2{color:var(--no)}
 .nt{background:var(--not);padding:10px 14px;border-radius:12px;margin-top:16px}
 figure{margin:20px 0 0}figure h3{margin-bottom:8px!important}figcaption{margin-top:8px;font-size:15px;color:var(--mut)}
 .im{display:block;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:6px;overflow:hidden}.im img{display:block;width:100%;height:auto}
@@ -169,7 +170,21 @@ function vDeneme(){
   <div class="w">${kurulu()?'':`<div class="kr"><p>Telefonuna ekle, uygulama gibi aç. İnternetsiz de çalışır.</p><button class="btn" data-x="ekle">Telefona ekle</button></div>`}<section class="sec"><h2>Çıkmış sınavlar</h2><div class="grid">${SN.slice().reverse().map(e=>{const s=say(QL.filter(q=>q.e===e));return `<button class="ex" data-x="kur" data-e="${e}"><b>${e}</b>${mini(e)}<small>${s.d+s.y?`${s.d} doğru, ${s.y} yanlış, ${s.k} çözülmedi`:'125 soru, henüz çözülmedi'}${son[e]?` · Son deneme: ${puanKisa(son[e])}`:''}</small></button>`}).join('')}</div></section>
   ${rs.length?`<section class="sec"><h2>Geçmiş denemeler</h2>${rs.slice(0,20).map(([k,r])=>`<button class="tp" data-x="sonuc" data-r="${esc(k)}"><span>${esc(r.ad)}<br><small>${new Date(r.t).toLocaleDateString('tr-TR',{day:'numeric',month:'long'})}, ${sure(r.ge)}</small></span><span>${puanKisa(r)}</span></button>`).join('')}</section>`:''}</div>`;
 }
-const puanKisa=r=>[r.g[1]?`genel ${Math.round(r.g[0]/r.g[1]*100)}/100`:'',r.s[1]?`silah ${Math.round(r.s[0]/r.s[1]*50)}/50`:''].filter(Boolean).join(', ');
+// Geçme kuralı: uygulama yönetmeliği m.39 (RG 4/7/2025 ve 17/7/2025). Her kısım 100 üzerinden, baraj her birinde 60.
+// Silahlı sınav puanı = genelin %50'si + silahın %25'i + atışın %25'i. Atış 5 fişek, her isabet 20 puan sayılır.
+const BARAJ=60,yuz=x=>x[1]?x[0]*100/x[1]:null,sayi=x=>x.toLocaleString('tr-TR',{maximumFractionDigits:2}),eksik=x=>Math.ceil(x[1]*BARAJ/100)-x[0];
+function karar(r){
+  const g=yuz(r.g),s=yuz(r.s),gk=g!=null&&g<BARAJ,sk=s!=null&&s<BARAJ,ek=x=>`${eksik(x)} doğru daha gerekiyordu`;
+  if(s==null)return gk?{ok:0,b:'Kaldın',m:`Silahsız sınavda baraj 60 puan. ${ek(r.g)}.`}:{ok:1,b:'Geçtin',m:'Silahsız sınavın 60 puanlık barajını aştın.'};
+  if(g==null)return sk?{ok:0,b:'Silah bilgisinden kaldın',m:`Baraj 60 puan. ${ek(r.s)}.`}:{ok:1,b:'Silah bilgisini geçtin',m:'Silahlı sınav için genel bölümden ve atıştan da en az 60 puan gerekir.'};
+  if(gk&&sk)return{ok:0,b:'Kaldın',m:`İki bölüm de 60 puanın altında. Genel bölümde ${eksik(r.g)}, silah bilgisinde ${ek(r.s)}.`};
+  if(gk)return{ok:0,b:'Kaldın',m:`Genel bölümde ${ek(r.g)}. Silah puanı bu eksiği kapatmaz.`};
+  if(sk)return{ok:0,b:'Silahlı sınavdan kaldın',m:`Silah bilgisinde ${ek(r.s)}. Genel puanın silahsız sınav için yeterli.`};
+  const p=a=>g/2+s/4+a*5;
+  if(r.at==null)return{ok:1,b:'Yazılı sınavı geçtin',atis:1,m:`Silahlı sınavın kesin sonucu için atış da gerekir. Atışta 3 isabetle sınav puanın ${sayi(p(3))}, 5 isabetle ${sayi(p(5))} olur.`};
+  return r.at<3?{ok:0,b:'Atıştan kaldın',atis:1,p:p(r.at),m:`Atış puanın ${r.at*20}, baraj 60. En az 3 isabet gerekir. Yazılı bölümleri geçtin.`}:{ok:1,b:'Geçtin',atis:1,p:p(r.at),m:'Genel, silah bilgisi ve atış barajlarının üçünü de aştın.'};
+}
+const puanKisa=r=>[r.g[1]?`genel ${sayi(yuz(r.g))}`:'',r.s[1]?`silah ${sayi(yuz(r.s))}`:''].filter(Boolean).join(', ')+' · '+karar(r).b;
 const tekil=t=>QL.filter(q=>q.t===t&&!q.s);
 function vKonular(){
   const T=say(QL.filter(q=>!q.s));
@@ -229,11 +244,13 @@ const sureYaz=()=>R.lim?sure(Math.max(0,R.lim-R.ge)):sure(R.ge);
 function vSonuc(){
   const r=S.r[sonucId];if(!r){tab='deneme';return vDeneme()}
   const T={};for(const id of r.ids){const t=T[Q[id].t]=T[Q[id].t]||[0,0,0];t[2]++;const c=r.cev[id];if(c!=null)c===Q[id].a?t[0]++:t[1]++}
-  const g=r.g,s=r.s,gp=Math.round(g[0]/g[1]*100),sp=Math.round(s[0]/s[1]*50),bos=r.ids.length-Object.keys(r.cev).length,d=g[0]+s[0];
-  return `<header class="top"><div class="w"><div class="row"><button class="ic" data-go="deneme" aria-label="Denemelere dön">${ic('geri')}</button><h1 style="flex:1">${esc(r.ad)}</h1></div><div class="pt">${g[1]?`<p><span class="pu">${gp}</span> / 100<br>Genel: ${g[0]} doğru, ${g[1]} soru</p>`:''}${s[1]?`<p><span class="pu">${sp}</span> / 50<br>Silah bilgisi: ${s[0]} doğru, ${s[1]} soru</p>`:''}</div><p style="margin-top:12px">${d} doğru, ${r.ids.length-bos-d} yanlış, ${bos} boş. Süre ${sure(r.ge)}.</p>
+  const g=r.g,s=r.s,gp=yuz(g),sp=yuz(s),K=karar(r),bos=r.ids.length-Object.keys(r.cev).length,d=g[0]+s[0];
+  return `<header class="top"><div class="w"><div class="row"><button class="ic" data-go="deneme" aria-label="Denemelere dön">${ic('geri')}</button><h1 style="flex:1">${esc(r.ad)}</h1></div><div class="pt">${g[1]?`<p><span class="pu">${sayi(gp||0)}</span> / 100<br>Genel: ${g[0]} doğru, ${g[1]} soru</p>`:''}${s[1]?`<p><span class="pu">${sayi(sp||0)}</span> / 100<br>Silah bilgisi: ${s[0]} doğru, ${s[1]} soru</p>`:''}</div><p style="margin-top:12px">${d} doğru, ${r.ids.length-bos-d} yanlış, ${bos} boş. Süre ${sure(r.ge)}.</p>
   <div class="row" style="margin-top:14px"><button class="btn" data-x="incele" data-v="y">Yanlış ve boşları incele</button><button class="btn b2" data-x="incele" data-v="h">Hepsini incele</button></div></div></header>
-  <div class="w"><section class="sec"><h2>Konulara göre</h2><div class="cols">${Object.entries(KONU).filter(([t])=>T[t]).map(([t,a])=>`<button class="tp" data-go="konu-${t}"><span>${a}</span><small>${T[t][0]} / ${T[t][2]}</small><span class="bar"><i style="width:${T[t][0]/T[t][2]*100}%"></i><i style="width:${T[t][1]/T[t][2]*100}%"></i></span></button>`).join('')}</div></section>
-  <section class="sec"><h2>Geçmek için</h2><p>Silahsız görev için genel bölümden en az 60 puan gerekir.</p><p style="margin-top:8px">Silahlı görevde silah puanı 100 üzerindendir: 50 puanı bu 25 sorudan, 50 puanı atıştan gelir. İki bölümün her biri en az 50, ortalaması en az 60 olmalıdır.</p><p class="sm" style="margin-top:8px">Kaynak: 5188 sayılı Kanunun uygulama yönetmeliği, madde 39. Sınavdan önce güncel metni kontrol et.</p></section></div>`;
+  <div class="w"><section class="krr ${K.ok?'':'n'}" role="status"><h2>${K.b}</h2>${K.p!=null?`<p><b class="pu">${sayi(K.p)}</b> sınav puanı</p>`:''}<p>${K.m}</p></section>
+  ${K.atis?`<section class="sec"><h3>Atışta 5 fişekten kaçı isabet etti?</h3><div class="seg">${[0,1,2,3,4,5].map(n=>`<button data-x="atis" data-v="${n}" aria-pressed="${r.at===n}">${n}</button>`).join('')}</div><p class="sm" style="margin-top:8px">Tahmini isabetini seç, sınav puanın hesaplansın.</p></section>`:''}
+  <section class="sec"><h2>Konulara göre</h2><div class="cols">${Object.entries(KONU).filter(([t])=>T[t]).map(([t,a])=>`<button class="tp" data-go="konu-${t}"><span>${a}</span><small>${T[t][0]} / ${T[t][2]}</small><span class="bar"><i style="width:${T[t][0]/T[t][2]*100}%"></i><i style="width:${T[t][1]/T[t][2]*100}%"></i></span></button>`).join('')}</div></section>
+  <section class="sec"><h2>Puan nasıl hesaplanır?</h2><p><b>Silahsız sınav:</b> Yalnız genel bölüme bakılır. En az 60 puan gerekir, yani 100 soruda 60 doğru.</p><p style="margin-top:8px"><b>Silahlı sınav:</b> Genel bölüm, silah bilgisi ve atış ayrı ayrı 100 puan üzerinden değerlendirilir. Üçünün her birinden en az 60 gerekir: 60 doğru, 25 silah sorusunda 15 doğru, 5 fişekte 3 isabet. Bir bölümün yüksek puanı ötekinin eksiğini kapatmaz.</p><p style="margin-top:8px"><b>Sınav puanı:</b> Genel puanın yarısı, silah puanının dörtte biri ve atış puanının dörtte biri toplanır.</p><p class="sm" style="margin-top:8px">Kaynak: 5188 sayılı Kanunun uygulama yönetmeliği, madde 39 (Temmuz 2025 değişikliği). Hesapta soruların eşit puanlı olduğu ve her isabetin 20 puan ettiği varsayılır.</p></section></div>`;
 }
 function ciz(ust){
   $('nav').hidden=!!R;
@@ -304,6 +321,7 @@ const X={
   ac(b){const i=+b.dataset.i;if(tab==='konu')calis(sec(tekil(konu),filtre).map(q=>q.i),i,KONU[konu],{acik});else calis(bul().map(q=>q.i),i,'Arama: '+ara.trim())},
   liste(b){const f=b.dataset.f;calis(sec(QL.filter(q=>!q.s),f).map(q=>q.i),0,f==='yer'?'İşaretlediklerim':'Yanlışlarım')},
   daha(){araN+=30;if(tab==='tekrar')$('arl').innerHTML=araHtml();else{const y=scrollY;ciz();scrollTo(0,y)}},
+  atis(b){const r=S.r[sonucId],v=+b.dataset.v;if(r.at===v)delete r.at;else r.at=v;kirli(sonucId);const y=scrollY;ciz();scrollTo(0,y)},
   sonuc(b){sonucId=b.dataset.r;tab='sonuc';ciz(true)},
   incele(b){const r=S.r[sonucId],L=b.dataset.v==='h'?r.ids:r.ids.filter(i=>r.cev[i]!==Q[i].a);if(!L.length)return;calis(L,0,r.ad+' inceleme',{cev:{...r.cev},acik:true})},
   buyut(b){const f=FG[b.dataset.k];$('buyuk').firstElementChild.innerHTML=`<img src="g/${esc(b.dataset.k)}.png" alt="${esc(f.t)}">`;$('buyuk').showModal()}
