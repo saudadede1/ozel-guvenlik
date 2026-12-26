@@ -8007,6 +8007,900 @@
 "9",
 "Sol"
 ]
+],
+"k_kural": [
+[
+"Kural",
+"Uymazsan ne olur?"
+],
+[
+"Hukuk",
+"Devlet cezalandırır"
+],
+[
+"Ahlak",
+"Vicdanın rahatsız olur, ayıplanırsın"
+],
+[
+"Din",
+"Günah sayılır"
+],
+[
+"Görgü",
+"Ayıplanırsın"
+],
+[
+"Toplum kuralı değil",
+"Yazım, fizik, bireysel kural, aile içi kural"
+]
+],
+"k_gaz": [
+[
+"Konu",
+"Kural"
+],
+[
+"İzin veren",
+"İl özel güvenlik komisyonu"
+],
+[
+"Uzaklık",
+"En az 1 metre"
+],
+[
+"Hedef",
+"Başın bir karış üstü"
+],
+[
+"Hareket",
+"Daire çizerek"
+],
+[
+"Etki süresi",
+"15-30 dakika"
+],
+[
+"İlkyardım",
+"Açık hava, ovma, suyla yıka, lensi çıkar"
+]
+],
+"k_tur": [
+[
+"Tür",
+"Örnek"
+],
+[
+"Tesadüfi",
+"Vitrine, kazaya bakanlar, pazar"
+],
+[
+"Seyirci",
+"Maç, konser, tiyatro izleyenler"
+],
+[
+"İlgiye dayanan",
+"Dans etmek, şarkı söylemek"
+],
+[
+"Anlamlı",
+"Cenaze, anma, konferans"
+],
+[
+"Saldırgan",
+"Yağma, ayaklanma"
+],
+[
+"Organize aktif",
+"Gösteri, yürüyüş, grev"
+]
+],
+"k_mudahale": [
+[
+"Sıra",
+"Ne yaparsın?"
+],
+[
+"1",
+"Gözle"
+],
+[
+"2",
+"Amire ve kolluğa bildir"
+],
+[
+"3",
+"Konuş, ikna et"
+],
+[
+"4",
+"Dağılma yolunu aç, anonsla uyar"
+],
+[
+"5",
+"Son çare: orantılı güç"
+],
+[
+"Asla",
+"Tahrik etme, meydan okuma"
+]
+],
+"k_cop": [
+[
+"Vurulur",
+"Vurulmaz"
+],
+[
+"Kol, bacak",
+"Kafa, boyun"
+],
+[
+"Kalça dış kası",
+"Omurga"
+],
+[
+"Baldır",
+"Karın, göğüs"
+],
+[
+"Silah tutan el ve kol",
+"Kasık"
+],
+[
+"Çeşitleri",
+"Düz, teleskopik, tonfa (T), elektrikli"
+],
+[
+"Savunma duruşu",
+"Vurmadan caydırır"
+]
+],
+"k_panik": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Kısa ve sakin anons yap",
+"Bağırarak emretme"
+],
+[
+"Çıkışları aç",
+"Kapıları kapatma"
+],
+[
+"Doğru bilgi ver",
+"Söylentiye izin verme"
+],
+[
+"En çok senin sesin duyulsun",
+"Rastgele dağılmaya izin verme"
+],
+[
+"Panik nedeni",
+"Tehlike düşüncesi, kapalı çıkış, bilgisizlik"
+]
+],
+"k_lider": [
+[
+"Yöntem",
+"Nasıl anlarsın?"
+],
+[
+"İnandırma (ikna)",
+"“Haklıyız” der, heyecan verir"
+],
+[
+"Ödüllendirme",
+"Karşılık veya övgü verir"
+],
+[
+"Zor kullanma, ceza",
+"Dışlar, uyarır, baskı yapar"
+],
+[
+"Ortak amaç",
+"Grubu etkilemek, yönlendirmek"
+]
+],
+"k_davranis": [
+[
+"Doğuştan",
+"Sonradan"
+],
+[
+"İçgüdü",
+"Alışkanlık"
+],
+[
+"Refleks: göz bebeği küçülür",
+"Beceri: bisiklet, çalgı"
+],
+[
+"Diz refleksi: ayak kalkar",
+"Bilgi: evin yolu"
+],
+[
+"Mizaç, yetenek",
+"Tutum"
+],
+[
+"Sosyal etki",
+"Başkasından etkilenmek"
+]
+],
+"k_tip": [
+[
+"Tip",
+"Onu ne ele verir?"
+],
+[
+"Lider",
+"İçeriden yönetir, konuşur"
+],
+[
+"Provokatör",
+"Gizlidir, söylenti yayar, suça iter"
+],
+[
+"Atılgan",
+"Kural tanımaz, hemen öne çıkar"
+],
+[
+"İhtiyatlı",
+"Titiz, çekingen, vicdanlı"
+],
+[
+"Tesir altında kalan",
+"Kararsız, kolay kandırılır"
+],
+[
+"Destekleyici",
+"Geriden destek verir"
+]
+],
+"k_duzen": [
+[
+"Düzen",
+"Ne zaman?"
+],
+[
+"Hat",
+"Geri it, ayır, binayı koru"
+],
+[
+"Kama (V)",
+"Böl, yol aç, lideri yakala"
+],
+[
+"Çatı",
+"Taş ve şişe atılıyorsa"
+],
+[
+"Çember",
+"Hakem veya kişi korunuyorsa"
+],
+[
+"Sahne koruma",
+"Seyirci ile sahne arasında tampon"
+],
+[
+"Yoktur",
+"Ayırma düzeni"
+]
+],
+"k_2911": [
+[
+"2911'e bağlı",
+"Bağlı değil (istisna)"
+],
+[
+"Halkı etkileyen toplantı",
+"Spor"
+],
+[
+"Miting",
+"Bilimsel konferans"
+],
+[
+"Gösteri yürüyüşü",
+"Ticari, ekonomik toplantı"
+],
+[
+"Parti mitingi",
+"Düğün, tören, karşılama"
+],
+[
+"Aykırı olan",
+"Yasa dışı amblem, suç sayılan slogan"
+]
+],
+"k_catisma": [
+[
+"Çatışmanın nedeni",
+"Önleme yolu"
+],
+[
+"Kaynak azlığı",
+"Kaynağı artırma"
+],
+[
+"İletişim eksikliği",
+"İletişimi artırma"
+],
+[
+"Çıkar ve amaç farkı",
+"Uzlaşma, hakem, kura"
+],
+[
+"Belirsiz görev",
+"Yapısal değişiklik"
+],
+[
+"İşlerin birbirine bağlı olması",
+"Zorlama, meşgul etme"
+],
+[
+"Kişilik, statü farkı",
+"Politik yaklaşım"
+]
+],
+"k_psik": [
+[
+"Kalabalıkta artar",
+"Azalır"
+],
+[
+"Taklit, özenti",
+"İrade"
+],
+[
+"Telkine açıklık",
+"Bilinçli davranış"
+],
+[
+"Duygu, öfke, kin",
+"Bireysel denetim"
+],
+[
+"Eylem birliği",
+"Sorumluluk duygusu"
+],
+[
+"Bastırılmış duyguların çıkması",
+"Bireysel inisiyatif"
+]
+],
+"k_bilgi": [
+[
+"Kazandırır",
+"Kazandırmaz"
+],
+[
+"Davranışı tahmin etme",
+"Adli yetki"
+],
+[
+"Etkili iletişim",
+"Haberleşmeyi denetleme"
+],
+[
+"Olayı büyümeden önleme",
+"Yasal sınırı genişletme"
+],
+[
+"Güvenlik planı yapma",
+"Kişisel veriye ulaşma"
+]
+],
+"k_taktik": [
+[
+"Taktiktir",
+"Değildir"
+],
+[
+"Dağılmış gibi yapıp toplanmak",
+"Olay yerinden ayrılmak"
+],
+[
+"Dikkati başka yöne çekmek",
+"Kuşatılmaya izin vermek"
+],
+[
+"Yaşlı ve çocukları öne dizmek",
+"Konuşup anlaşmaya çalışmak"
+],
+[
+"Kutsal simge, marş",
+"—"
+],
+[
+"Güvenlik gücünü kuşatmak",
+"—"
+]
+],
+"k_koruma": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Koruma kararını düzenleyen",
+"Koruma Hizmetleri Yönetmeliği"
+],
+[
+"Dayanağı",
+"3713 sayılı Kanun m.20"
+],
+[
+"Öncü istihbaratın amacı",
+"VIP'in güvenlik planı"
+],
+[
+"En yüksek riskte düzen",
+"Çoklu koruma"
+],
+[
+"Ayrım yapmadan korku yaymak",
+"Belirli hedefi olmayan eylem"
+]
+],
+"k_grup": [
+[
+"Özellik",
+"Grup",
+"Kalabalık"
+],
+[
+"Tanışıklık",
+"Vardır",
+"Yoktur"
+],
+[
+"Süre",
+"Uzun",
+"Kısa, geçici"
+],
+[
+"Amaç, kural",
+"Ortaktır",
+"Yoktur"
+],
+[
+"İş bölümü",
+"Vardır",
+"Yoktur"
+],
+[
+"Örnek",
+"Aile (birincil), iş yeri (ikincil)",
+"Pazar yeri"
+]
+],
+"k_mesafe": [
+[
+"Konu",
+"Ölçü"
+],
+[
+"Konuşurken en az",
+"2 metre (tepki bölgesi)"
+],
+[
+"2 metrenin altı",
+"Tehlike bölgesi"
+],
+[
+"Bıçak veya silah varsa",
+"7 metre ve sütre"
+],
+[
+"Duruş açısı",
+"45 derece"
+],
+[
+"Diz",
+"Hafif bükülü"
+],
+[
+"Eller, gözler",
+"Serbest, çevreyi tarar"
+]
+],
+"k_asama": [
+[
+"Sıra",
+"Aşama",
+"Belirtisi"
+],
+[
+"1",
+"Oluşum",
+"Yeni tanışma, belirsiz rol"
+],
+[
+"2",
+"Fırtına",
+"Tartışma, liderlik kavgası"
+],
+[
+"3",
+"Kurallar",
+"Kural oturur, “biz” duygusu"
+],
+[
+"4",
+"Performans",
+"Hızlı ve verimli iş"
+],
+[
+"5",
+"Dağılma",
+"İş biter, grup ayrılır"
+]
+],
+"o_iliski": [
+[
+"Durum",
+"Ne yaparsın?"
+],
+[
+"Zor kullandın veya yakaladın",
+"En seri araçla genel kolluğa bildir"
+],
+[
+"Suçluyu tuttun",
+"Yetkili genel kolluğa teslim et"
+],
+[
+"Kolluk geldi",
+"Yönetim kolluk amirinde"
+],
+[
+"Kamu düzeni bozuldu",
+"Derhal kolluğa bildir"
+],
+[
+"Görev dışındasın",
+"Vatandaş gibi ihbar et"
+]
+],
+"o_kolluk": [
+[
+"Grup",
+"Kimler?"
+],
+[
+"Genel kolluk",
+"Polis, jandarma, sahil güvenlik"
+],
+[
+"Bağlı olduğu yer",
+"İçişleri Bakanlığı"
+],
+[
+"Özel kolluk",
+"Zabıta, gümrük ve orman muhafaza, köy ve kır bekçisi"
+],
+[
+"Kolluk değil",
+"Özel güvenlik görevlisi"
+]
+],
+"o_ortak": [
+[
+"Yetki",
+"Kimin?"
+],
+[
+"Kimlik sorma, yakalama",
+"Kolluk ve özel güvenlik"
+],
+[
+"Emanete alma, zor kullanma",
+"Kolluk ve özel güvenlik"
+],
+[
+"Kimlik tespiti, ifade, parmak izi",
+"Yalnız genel kolluk"
+],
+[
+"Gözaltı",
+"Savcı kararıyla kolluk"
+],
+[
+"Tutuklama",
+"Hâkim"
+],
+[
+"Kovuşturma, yargılama",
+"Mahkeme"
+]
+],
+"o_baskan": [
+[
+"Başkanlığın işi",
+"İşi değil"
+],
+[
+"Şirket, okul, birim denetimi",
+"Kişi veya tesis korumak"
+],
+[
+"Faaliyet izin belgesi",
+"Alarm merkezi belgesi (valilik)"
+],
+[
+"Sınavlar",
+"Kimlik kartını adrese yollamak"
+],
+[
+"Rapor biçimlerini belirlemek",
+"Suç soruşturmak"
+],
+[
+"Bağlı olduğu yer",
+"EGM, o da İçişleri Bakanlığı"
+]
+],
+"o_kaan": [
+[
+"Soru",
+"Cevap"
+],
+[
+"KAAN nedir?",
+"Kolluk ile özel güvenlik iş birliği"
+],
+[
+"Kim kullanır?",
+"Görevdeki özel güvenlik"
+],
+[
+"Ne bildirilir?",
+"Şüpheli kişi, araç, olay"
+],
+[
+"Nasıl?",
+"Telefondan, fotoğraf da eklenir"
+],
+[
+"Ne yapmaz?",
+"Yetkini artırmaz, maaşa karışmaz"
+]
+],
+"o_sinav": [
+[
+"Başkanlık yapar",
+"Yapmaz"
+],
+[
+"Temel ve yenileme eğitimi sınavı",
+"Ehliyet sınavı"
+],
+[
+"Ateşleyici yeterlilik sınavı",
+"Bomba imha uzmanı sınavı"
+],
+[
+"Silah tamir yeri açma sınavı",
+"Görev atı sınavı"
+],
+[
+"Görev köpeği ve idarecisi sınavı",
+"—"
+],
+[
+"Sınav talimatını yayımlar",
+"—"
+]
+],
+"o_onleyici": [
+[
+"Önleyici (suçtan önce)",
+"Adli (suçtan sonra)"
+],
+[
+"Devriye, kamera izleme",
+"Aranan kişiyi yakalamak"
+],
+[
+"Dedektör, X-Ray kontrolü",
+"Teslim tutanağı"
+],
+[
+"Üniformayla caydırmak",
+"Olay yerini korumak"
+]
+],
+"o_mulki": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Mülki amir kimdir?",
+"Vali (il), kaymakam (ilçe)"
+],
+[
+"Yetkinin kaynağı",
+"5442 sayılı İl İdaresi Kanunu"
+],
+[
+"Ne yaparlar?",
+"Denetler, ek önlem aldırır"
+],
+[
+"Ne zaman kolluk yollar?",
+"Can ve mal ciddi tehlikedeyse"
+],
+[
+"Polis olmayan yerde",
+"Jandarma sorumlu"
+]
+],
+"o_ognet": [
+[
+"Soru",
+"Cevap"
+],
+[
+"ÖGNET nedir?",
+"Özel Güvenlik Bilgi Sistemi Otomasyonu"
+],
+[
+"Ne zaman açıldı?",
+"23 Temmuz 2019"
+],
+[
+"Şirket ne yapar?",
+"İşe başlama ve ayrılmayı bildirir"
+],
+[
+"Sen ne yaparsın?",
+"Kimlik kartına e-Devlet'ten başvurursun"
+],
+[
+"Ne yapmaz?",
+"Şirketlerin mali analizini"
+]
+],
+"o_proje": [
+[
+"Ad",
+"Ne için?"
+],
+[
+"KAAN",
+"Kollukla iş birliği"
+],
+[
+"ÖGNET",
+"İşlem ve başvuru"
+],
+[
+"ÖZGE",
+"Eğitim"
+],
+[
+"PATBİS",
+"Patlayıcı ve silah takibi"
+],
+[
+"KADES (başkasının)",
+"Kadına şiddet ihbarı"
+],
+[
+"UYUMA (başkasının)",
+"Uyuşturucu ihbarı"
+],
+[
+"UYAP (başkasının)",
+"Mahkemeler"
+]
+],
+"o_denetim": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Denetim yetkisi kimde?",
+"İçişleri Bakanlığı ve valilikler (m.22)"
+],
+[
+"Müfettiş kimin adına?",
+"İçişleri Bakanlığı"
+],
+[
+"İlde nereye başvurulur?",
+"İl emniyet, özel güvenlik şubesi"
+],
+[
+"Kolluk ne yapamaz?",
+"Görevliyi işten çıkaramaz"
+],
+[
+"Denetimin amacı",
+"Rehberlik, usulsüzlüğü önleme"
+]
+],
+"o_amac": [
+[
+"Konu",
+"5188 sayılı Kanun"
+],
+[
+"Amacı (m.1)",
+"Kamu güvenliğini tamamlamak"
+],
+[
+"Silahlı görev yasağı (m.8)",
+"Okul, sağlık tesisi, talih oyunu, içkili yer"
+],
+[
+"Silahlı olabilir",
+"Alışveriş merkezi"
+],
+[
+"Başka iş (m.16)",
+"Koruma dışında çalıştırılamaz"
+],
+[
+"Silahın yeri",
+"Kasa, özel oda, kilitli dolap"
+]
+],
+"o_emir": [
+[
+"Emir",
+"Ne yaparsın?"
+],
+[
+"Mevzuata aykırı",
+"Bildir, yazılı iste"
+],
+[
+"Yazılı yinelendi",
+"Yaparsın, sorumlu amirdir"
+],
+[
+"Konusu suç",
+"Yazılı da olsa yapma"
+],
+[
+"Suçu yaparsan",
+"Emri veren de yapan da sorumlu"
+],
+[
+"Acil durum",
+"Sözlü emir yeter"
+]
+],
+"o_sart": [
+[
+"Şart",
+"Ölçü"
+],
+[
+"Vatandaşlık",
+"Türkiye Cumhuriyeti"
+],
+[
+"Yaş",
+"18'ini doldurmuş"
+],
+[
+"Silahlı görev",
+"En az lise"
+],
+[
+"Silahsız görev",
+"En az sekiz yıllık okul"
+],
+[
+"Ayrıca",
+"Olumlu güvenlik soruşturması, engel hastalık yok"
+]
 ]
 }
 }
