@@ -134,7 +134,11 @@ input[type=search]{width:100%;height:50px;font-size:17px;border-radius:25px;bord
 .sg li>b{font:700 27px/40px "Barlow Semi Condensed",Barlow,sans-serif;color:var(--opt);white-space:nowrap}.sg li>b.u{font-size:22px}.sd li>b{color:var(--ok)}.sy li>b{color:var(--no)}
 .sa ol{grid-template-columns:minmax(0,1fr);gap:0;counter-reset:s}.sa li{flex-direction:row;text-align:start;gap:12px;padding-block:7px;position:relative;counter-increment:s}.sa li+li::before{content:"";position:absolute;inset-inline-start:19px;top:-5px;height:10px;border-inline-start:2px solid var(--opt)}.sa li>svg,.sa li>b{flex:none}.sa li>b{min-width:40px;text-align:center}.sa li>span{flex:1}.sa li::after{content:counter(s);font-weight:700;color:var(--mut)}
 @media(min-width:560px){.sg ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.ac dl .sen{background:var(--pale);border-radius:12px;padding:12px;border-inline-start:4px solid var(--no)}.sen dd b{display:block;color:var(--no)}.bnz{width:100%;margin-top:20px}
+.nd{border-inline-start:5px solid var(--ok);padding:2px 0 2px 14px;margin:4px 0 20px}.nd h3{color:var(--ok);margin:0}.nds{font-weight:700;margin:4px 0 6px}
+.sk h3{color:var(--no);margin:0 0 4px}.ters h3{color:var(--opt)}.sk ul{list-style:none;margin:0;padding:0}.sk li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.sk li>b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--no);color:var(--no);font-size:15px}.ters li>b{border-color:var(--opt);color:var(--opt)}
+.sk .ot{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:15px;line-height:1.35}.sk li p{margin:3px 0 0}.sk em{font-style:normal;font-weight:700;color:var(--no);display:block;font-size:15px}.sk .sen{background:var(--pale);border-radius:12px;padding:12px;border-color:transparent}.sk .sen>b{background:var(--no);color:var(--bg);border-color:var(--no)}
+.kt{background:var(--bg);border-radius:12px;padding:4px 12px;margin:14px 0}.kb .kt tr:last-child td{border-bottom:0}
+.bnz{width:100%;margin-top:20px}
 /* ateşleme döngüsü */
 .dgy{min-height:4.4em;margin:8px 0 10px}.dgy strong{display:block;color:var(--opt)}.dgb{display:grid;grid-template-columns:auto 1fr auto;gap:10px}.dgi svg{transform:scaleX(-1)}
 .dg g{transition:transform .7s ease,opacity .3s}.d-ho{transform-origin:338px 127px;transform:rotate(42deg)}.d-te{transform-origin:206px 142px}.d-ya{transform-origin:198px 114px}.d-al,.d-pa{opacity:0}
@@ -165,7 +169,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const KONU={hukuk:'Özel güvenlik hukuku',guv:'Güvenlik tedbirleri',cihaz:'Güvenlik sistemleri ve cihazlar',ilk:'İlk yardım',yan:'Yangın ve doğal afetler',madde:'Uyuşturucu madde bilgisi',ilet:'Etkili iletişim',kal:'Kalabalık yönetimi',kor:'Kişi koruma',kol:'Genel kolluk ile ilişkiler',silah:'Silah bilgisi'};
 const H='ABCDE',IK={geri:'<path d="M15 5l-7 7 7 7"/>',nav:'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',yer:'<path d="M6 3h12v18l-6-4.500L6 21z"/>'};
 const ic=(n,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${IK[n]}</svg>`;
-let NT={},TR={},SM={},QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
+let NT={},TR={},SM={},TB={},QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
 // ---- kayıt: a yanıtlar {anahtar:[şık,doğru,zaman]}, f işaretler {anahtar:[1/0,zaman]}, r denemeler
 const LS='ogs1';let S={a:{},f:{},r:{},o:null};
 const oku=()=>{try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.a)S={a:v.a,f:v.f||{},r:v.r||{},o:v.o||null}}catch(e){}};
@@ -241,7 +245,7 @@ function vTekrar(){
 function gorsel(k){
   const f=FG[k];if(!f)return'';let x;
   if(f.b)x=`<div class="bx">${f.b.map(([t,h,l])=>`<div class="${t}"><b>${esc(h)}</b><ul>${l.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
-  else if(f.r){const [h,...r]=f.r;x=`<table class="${h.length>2?'t3':''}"><thead><tr>${h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${r.map(z=>`<tr>${z.map((c,i)=>`<td data-l="${esc(h[i])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`}
+  else if(f.r)x=tablo(f.r);
   else if(f.j)x=RESIM[k];
   else x=`<button class="im" data-x="buyut" data-k="${esc(k)}" aria-label="Görseli büyüt: ${esc(f.t)}"><img src="g/${esc(k)}.png" width="${f.w}" height="${f.h}" alt="${esc(f.t)}"></button><small>Büyütmek için görsele dokun.</small>`;
   return `<figure><h3>${esc(f.t)}</h3>${x}${f.c?`<figcaption>${esc(f.c)}</figcaption>`:''}</figure>`;
@@ -254,7 +258,7 @@ function parcalar(q){
 }
 function bilgi(q){
   const n=NT[q.k],m=!q.f&&!q.v&&SM[q.k];if(!n)return'';
-  return `<section class="kb"><h3>${esc(n[0])}</h3>${m?sema(m):''}<p>${esc(n[1])}</p><p><strong>Aklında kalsın</strong>${esc(n[2])}</p>${n[3]?`<p><strong>Dikkat</strong>${esc(n[3])}</p>`:''}</section>`;
+  return `<section class="kb"><h3>${esc(n[0])}</h3>${m?sema(m):''}<p>${esc(n[1])}</p><p><strong>Aklında kalsın</strong>${esc(n[2])}</p>${TB[q.k]&&!(FG[q.f]&&FG[q.f].r)?`<div class="kt">${tablo(TB[q.k])}</div>`:''}${n[3]?`<p><strong>Dikkat</strong>${esc(n[3])}</p>`:''}</section>`;
 }
 function kok(q){let s='',p=0;for(const [a,b] of q.u||[]){s+=esc(q.q.slice(p,a))+'<u>'+esc(q.q.slice(a,b))+'</u>';p=b}return s+esc(q.q.slice(p))}
 // silah sorularında adım adım oynatılan ateşleme döngüsü
@@ -265,6 +269,10 @@ let dgz=0;const dgDur=()=>{clearInterval(dgz);dgz=0;for(const b of document.quer
 // aynı bilgi kartına bağlı öteki sorular: önce çözülmeyenler, sonra yanlışlar
 const benzer=q=>{const p=x=>{const a=A(x.i);return a?a[1]?2:1:0};return QL.filter(x=>x.k===q.k&&!x.s&&x.i!==key(q.i)).sort((a,b)=>p(a)-p(b)).slice(0,10)};
 const benzerD=q=>{const n=benzer(q).length;return n&&!R.geri?`<button class="btn b2 bnz" data-x="benzer">Benzer ${n} soru çöz</button>`:''};
+const neden=q=>`<section class="nd"><h3>${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p class="nds">${esc(q.o[q.a])}</p><p>${esc(q.w)}</p></section>`;
+// yanlış şıkların tablosu: her şık kendi satırında, metni ve gerekçesiyle
+const siklar=(q,c)=>`<section class="sk ${q.u?'ters':''}"><h3>${q.u?'Öteki şıklar neden cevap değil?':'Öteki şıklar neden yanlış?'}</h3><ul>${q.o.map((o,i)=>{if(i===q.a)return'';const g=q.g.find(x=>x[0].includes(H[i]));return `<li class="${c===i?'sen':''}"><b>${H[i]}</b><div>${c===i?'<em>Senin cevabın</em>':''}<span class="ot">${esc(o)}</span>${g?`<p>${esc(g[1])}</p>`:''}</div></li>`}).join('')}</ul></section>`;
+const tablo=f=>{const [h,...r]=f;return `<table class="${h.length>2?'t3':''}"><thead><tr>${h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${r.map(z=>`<tr>${z.map((c,i)=>`<td data-l="${esc(h[i])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`};
 // Cevap işaretlenince hemen gösterilsin mi? (yalnız 'Sınav bitince' seçilen denemede hayır)
 const gorur=()=>!R.sinav||R.an;
 const puanS=()=>{let d=0,y=0;for(const id in R.cev)R.cev[id]===Q[id].a?d++:y++;return `${d} doğru, ${y} yanlış`};
@@ -273,7 +281,7 @@ function vSoru(){
   return `<div class="sx"><div class="w"><button class="ic" data-x="cik" aria-label="Çık">${ic('geri')}</button><div class="m">${R.p+1} / ${n}<small>${gorur()&&!R.acik&&Object.keys(R.cev).length?puanS():esc(R.ad)}</small></div>${R.sinav?`<span class="tm" id="tm">${sureYaz()}</span>`:''}<button class="ic" data-x="yer" aria-pressed="${F(q.i)}" aria-label="Soruyu işaretle" style="color:var(--opt)">${ic('yer',F(q.i))}</button><button class="ic" data-x="gez" aria-label="Bütün sorular">${ic('nav')}</button></div><div class="pb"><i style="width:${(R.p+1)/n*100}%"></i></div></div>
   <article class="w q"><small>${ad(q.i)} · ${KONU[q.t]}</small><p class="st">${kok(q)}</p>
   <div>${q.o.map((o,i)=>{let k='',e='';if(goster){if(i===q.a){k='ok';e=c===i?'Doğru bildin':'Doğru cevap'}else if(c===i){k='no';e='Senin cevabın'}}else if(c===i)k='sec';return `<button class="op ${k}" data-x="sik" data-c="${i}" ${goster?'disabled':''} aria-pressed="${c===i}"><b>${H[i]}</b><span>${e?`<em>${e}</em>`:''}${esc(o)}</span></button>`}).join('')}</div>
-  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}<h3 class="g">${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p>${esc(q.w)}</p><h3 class="r">${q.u?'Diğerleri neden cevap değil?':'Diğerleri neden yanlış?'}</h3><dl>${q.g.slice().sort((a,b)=>b[0].includes(H[c]||'-')-a[0].includes(H[c]||'-')).map(([a,t])=>`<div class="${c!==q.a&&a.includes(H[c]||'-')?'sen':''}"><dt>${[...a].join(', ')}</dt><dd>${c!==q.a&&a.includes(H[c]||'-')?'<b>Senin cevabın</b>':''}${esc(t)}</dd></div>`).join('')}</dl>${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${parcalar(q)}${dongu(q)}${bilgi(q)}${q.f?gorsel(q.f):''}${benzerD(q)}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
+  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}${neden(q)}${siklar(q,c)}${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${parcalar(q)}${dongu(q)}${bilgi(q)}${q.f?gorsel(q.f):''}${benzerD(q)}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
   <div class="alt"><div class="w"><button class="btn b2" data-x="on" ${R.p?'':'disabled'} aria-label="Önceki soru">${ic('geri').replace('<svg','<svg width="22"')}</button>${R.sinav?`<button class="btn b2" data-x="bitir">Bitir</button>`:goster||c!=null?`<button class="btn b2" data-x="cik">${R.geri?'Soruma dön':'Listeye dön'}</button>`:`<button class="btn b2" data-x="goster">Cevabı gör</button>`}<button class="btn" data-x="${R.p<n-1?'son':R.sinav?'bitir':'cik'}">${R.p<n-1?c!=null||R.acik?'Sonraki':'Boş geç':R.sinav?'Sınavı bitir':R.geri?'Soruma dön':'Bitti'}</button></div></div>`;
 }
 const sureYaz=()=>R.lim?sure(Math.max(0,R.lim-R.ge)):sure(R.ge);
@@ -396,7 +404,7 @@ async function yukle(){
   const r=await fetch('sorular.json');if(!r.ok)throw 0;let m='';
   if(r.body){const o=r.body.getReader(),d=new TextDecoder;let n=0;for(;;){const {done,value}=await o.read();if(done)break;n+=value.length;m+=d.decode(value,{stream:true});$('yp').value=n/1024;$('yd').textContent=`Sorular yükleniyor: ${Math.round(n/1024)} KB`}m+=d.decode()}else m=await r.text();
   const g=await(await fetch('gorseller.json')).json();for(const f of g)FG[f.k]=f;
-  const n=await(await fetch('notlar.json')).json();NT=n.not_;TR=n.terim;SM=n.sema;
+  const n=await(await fetch('notlar.json')).json();NT=n.not_;TR=n.terim;SM=n.sema;TB=n.tablo;
   QL=JSON.parse(m);for(const q of QL){Q[q.i]=q;q.e=q.i.split('-')[0];q.z=kucuk(q.q+' '+q.o[q.a])}SN=[...new Set(QL.map(q=>q.e))];
 }
 async function start(){

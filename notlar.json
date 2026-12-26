@@ -2071,5 +2071,1085 @@
 "y_tahliye": "+Tahliye~merdiven:Merdiveni kullan;ok:Belirli yoldan git;grup:Toplanma alanına çık//-Kullanma~asansor:Asansör",
 "y_itfaiye": "+İtfaiye yapar~ates:Yangın söndürme;yukari:Kurtarma;su:Su baskını;#112:Çağrı numarası//-Yapmaz~agac:Park sulama, imar planı",
 "y_afet": "1Afet çalışması~belge:Önce: hazırlık;anons:Sonra: müdahale;yenile:En son: iyileştirme//Kavramlar~dag:Çığ: kar kayması;su:Sel: su baskını"
+},
+"tablo": {
+"olcu": [
+[
+"Terim",
+"Ne demek?",
+"Nerede?"
+],
+[
+"Yiv",
+"Helezon oyuk",
+"Namlu içi"
+],
+[
+"Set",
+"Yivler arası çıkıntı",
+"Namlu içi"
+],
+[
+"Çap (kalibre)",
+"Karşılıklı iki set arası",
+"Namlu içi"
+],
+[
+"Hatve",
+"Bir tam dönüşte alınan yol",
+"Namlu boyunca"
+],
+[
+"Rayyür",
+"Setlerin bıraktığı iz",
+"Çekirdeğin üzerinde"
+]
+],
+"toplu": [
+[
+"Özellik",
+"Toplu tabanca",
+"Yarı otomatik"
+],
+[
+"Fişekler nerede?",
+"Topun yuvalarında",
+"Şarjörde"
+],
+[
+"Kovanı çıkaran",
+"Çıkarıcı yıldız",
+"Tırnak ve çıkarıcı"
+],
+[
+"Sürgü",
+"Yok",
+"Var"
+],
+[
+"Yerine getiren yay",
+"Yok",
+"Var"
+],
+[
+"Horoz ve tetik",
+"Var",
+"Var (horozlu modelde)"
+]
+],
+"nisan": [
+[
+"Sıra",
+"Öge",
+"Akılda kalsın"
+],
+[
+"1",
+"Göz",
+"Arpacığa odaklanır"
+],
+[
+"2",
+"Gez",
+"Geride, göze yakın"
+],
+[
+"3",
+"Arpacık",
+"Uçta, en hareketli"
+],
+[
+"4",
+"Hedef",
+"Hafif bulanık görünür"
+]
+],
+"harbi": [
+[
+"Sıra",
+"Ne yapılır?",
+"Neyle?"
+],
+[
+"1",
+"Barut ve metal artığı sökülür",
+"Harbi + fırça"
+],
+[
+"2",
+"Namlu içi silinir",
+"Harbi + bez"
+],
+[
+"3",
+"İnce kat yağ sürülür",
+"Koruyucu yağ"
+],
+[
+"Asla",
+"Aşındırılmaz",
+"Zımpara"
+]
+],
+"atesleme": [
+[
+"Sıra",
+"Parça",
+"Ne yapar?"
+],
+[
+"1",
+"Tetik",
+"Parmakla ezilir"
+],
+[
+"2",
+"Tetik manivelası",
+"Hareketi horoza iletir"
+],
+[
+"3",
+"Horoz",
+"İğneye çarpar"
+],
+[
+"4",
+"İğne",
+"Kapsüle vurur"
+],
+[
+"5",
+"Kapsül",
+"Alev alır, barutu yakar"
+]
+],
+"kimbiyo": [
+[
+"Özellik",
+"Kimyasal silah",
+"Biyolojik silah"
+],
+[
+"Etken",
+"Cansız madde",
+"Canlı: bakteri, virüs"
+],
+[
+"Etkisi",
+"Yakar, zehirler, bayıltır",
+"Hastalık yapar"
+],
+[
+"Bulaşır mı?",
+"Hayır",
+"Evet, çoğalır"
+]
+],
+"surgu": [
+[
+"Sürgüde (üstte, kayar)",
+"Gövdede (altta, sabit)"
+],
+[
+"Gez ve arpacık",
+"Tetik ve korkuluğu"
+],
+[
+"İğne ve yayı",
+"Tetik manivelası, horoz"
+],
+[
+"Tırnak",
+"Çıkarıcı"
+],
+[
+"Kovan atma boşluğu",
+"Kabza, şarjör yuvası"
+],
+[
+"Yerine getiren yay yuvası",
+"Şarjör ve emniyet mandalı"
+]
+],
+"hazne": [
+[
+"Yer",
+"Kaç fişek?",
+"Fişek ne durumda?"
+],
+[
+"Fişek yatağı",
+"1",
+"Atışa hazır"
+],
+[
+"Hazne (şarjör)",
+"Birden çok",
+"Sıra bekliyor"
+],
+[
+"Hazne (top yuvaları)",
+"Birden çok",
+"Toplu tabancada sıra bekliyor"
+]
+],
+"yivset": [
+[
+"Yiv ve set sağlamsa",
+"Aşınmışsa"
+],
+[
+"Çekirdek dönerek gider",
+"Çekirdek yalpalar"
+],
+[
+"Ucuyla vurur",
+"Yan veya ters vurabilir"
+],
+[
+"Menzil uzar",
+"Menzil kısalır"
+],
+[
+"Delme gücü artar",
+"Hız ve güç düşer"
+],
+[
+"İsabet yüksektir",
+"Nişan noktasından sapar"
+]
+],
+"sarjor": [
+[
+"Parça",
+"Görevi"
+],
+[
+"Gövde (tüp)",
+"Hepsini içinde taşır"
+],
+[
+"Şarjör yayı",
+"Gerdeli yukarı iter"
+],
+[
+"Gerdel",
+"Fişekleri düzgün kaldırır"
+],
+[
+"Kapak",
+"Altı kapatır"
+],
+[
+"Kapak kilidi",
+"Kapağı tutar"
+]
+],
+"gerdel": [
+[
+"Fişek bitti, sürgü",
+"Ne demek?"
+],
+[
+"Geride kaldı",
+"Her şey yolunda, şarjör boş"
+],
+[
+"İleri kapandı",
+"Gerdel veya sürgü tutucu arızalı"
+]
+],
+"namluboy": [
+[
+"Kısa namlulu",
+"Uzun namlulu"
+],
+[
+"Tek atışlı tabanca",
+"Av tüfeği"
+],
+[
+"Toplu tabanca",
+"Piyade tüfeği"
+],
+[
+"Otomatik (şarjörlü) tabanca",
+"Keskin nişancı tüfeği"
+],
+[
+"Makineli tabanca (MP-5)",
+"Makineli tüfek"
+]
+],
+"sinif": [
+[
+"Sınıf",
+"Nasıl etki eder?",
+"Örnek"
+],
+[
+"Ateşli",
+"Barut gazıyla mermi atar",
+"Tabanca"
+],
+[
+"Ateşsiz",
+"Keser, deler, bereler",
+"Bıçak"
+],
+[
+"Kimyasal",
+"Zehirler, yakar",
+"Sinir gazı"
+],
+[
+"Biyolojik",
+"Hastalık bulaştırır",
+"Şarbon"
+],
+[
+"Nükleer",
+"Çekirdek enerjisi",
+"Atom bombası"
+],
+[
+"Patlayıcı",
+"Ani gaz ve ısı",
+"Dinamit"
+]
+],
+"hareket": [
+[
+"Tür",
+"Horozu kim kurar?",
+"Tetik ne yapar?"
+],
+[
+"Tek hareketli",
+"Atıcı elle ya da sürgü",
+"Yalnız düşürür"
+],
+[
+"Çift hareketli",
+"Tetik",
+"Hem kurar hem düşürür"
+]
+],
+"tutukluk": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Namluyu hedefte tut",
+"Namlunun içine bakma"
+],
+[
+"En az 15 saniye bekle",
+"Hemen yeniden tetiğe basma"
+],
+[
+"Elini kaldır",
+"Arkana dönme"
+],
+[
+"Nezaretçinin komutunu bekle",
+"Arızayı kendin giderme"
+]
+],
+"fisek": [
+[
+"Bölüm",
+"Görevi",
+"Atıştan sonra"
+],
+[
+"Kovan",
+"Hepsini bir arada tutar",
+"Dışarı atılır"
+],
+[
+"Kapsül",
+"İlk alevi verir",
+"Kovanda kalır"
+],
+[
+"Barut",
+"Yanıp gaz çıkarır",
+"Yanar biter"
+],
+[
+"Çekirdek",
+"Hedefe gider",
+"Namludan çıkar"
+]
+],
+"emniyet": [
+[
+"Ana emniyet",
+"Yardımcı emniyet"
+],
+[
+"Emniyet mandalı",
+"Horoz emniyeti"
+],
+[
+"Kabza emniyeti",
+"İğne emniyeti"
+],
+[
+"Şarjör emniyeti",
+"İkaz pimi"
+]
+],
+"rampa": [
+[
+"Şarjör",
+"Rampa",
+"Fişek yatağı"
+],
+[
+"Fişek bekler",
+"Fişek kayarak tırmanır",
+"Fişek ateşlenir"
+]
+],
+"namlu": [
+[
+"Namlunun ömrünü uzatır",
+"Namlunun ömrünü kısaltır"
+],
+[
+"Her atıştan sonra temizlik",
+"Kalıntıyı içeride bırakmak"
+],
+[
+"Fabrika üretimi fişek",
+"El dolgusu fişek"
+],
+[
+"Kuru saklama",
+"Rutubetli fişek"
+]
+],
+"adli": [
+[
+"Bilim dalı",
+"Neyi inceler?"
+],
+[
+"Balistik",
+"Merminin hareketini"
+],
+[
+"Adli balistik",
+"Silahlı olayların bulgularını"
+],
+[
+"Kriminalistik",
+"Her tür delili laboratuvarda"
+],
+[
+"Kriminoloji",
+"Suçun nedenlerini"
+],
+[
+"Grafoloji",
+"El yazısını"
+]
+],
+"balistik": [
+[
+"İç balistik",
+"Dış balistik",
+"Hedef balistiği"
+],
+[
+"Namlunun içi",
+"Havadaki uçuş",
+"Çarpma anı"
+],
+[
+"Barut, basınç",
+"Rüzgâr, hava yoğunluğu",
+"Vuruş hızı"
+],
+[
+"Kirlenme, imalat hatası",
+"Isı, tabii yan",
+"Vuruş açısı"
+],
+[
+"Çekirdek ağırlığı",
+"Çekirdek ağırlığı ve şekli",
+"Çekirdek biçimi ve cinsi"
+]
+],
+"tertibat": [
+[
+"Tertibat",
+"Parçaları",
+"Görevi"
+],
+[
+"Fişek verme",
+"Şarjör, gerdel, rampa",
+"Yatağa fişek sürer"
+],
+[
+"Ateşleme",
+"Tetik, horoz, iğne",
+"Fişeği patlatır"
+],
+[
+"Kovan atma",
+"Tırnak, çıkarıcı",
+"Kovanı atar"
+],
+[
+"Emniyet",
+"Mandal, kabza, şarjör",
+"Kazayı önler"
+],
+[
+"Nişan",
+"Gez, arpacık",
+"Hedefi buldurur"
+]
+],
+"tanim": [
+[
+"Tanımda aranacak",
+"Örnek"
+],
+[
+"Uzak ve yakın",
+"Tüfek, bıçak"
+],
+[
+"Canlı ve cansız",
+"İnsan, bina"
+],
+[
+"Öldürme, yaralama, hasta etme",
+"Mermi, mikrop"
+],
+[
+"Parçalama, yok etme",
+"Bomba"
+]
+],
+"sokme": [
+[
+"Sıra",
+"Sökme",
+"Takma"
+],
+[
+"1",
+"Şarjör",
+"Namlu"
+],
+[
+"2",
+"Yatağı kontrol et",
+"Yerine getiren yay"
+],
+[
+"3",
+"Sürgü",
+"Sürgü"
+],
+[
+"4",
+"Yerine getiren yay",
+"Sürgü tutucu"
+],
+[
+"5",
+"Namlu",
+"Şarjör"
+]
+],
+"secici": [
+[
+"Mandal",
+"Harf",
+"Ne yapar?"
+],
+[
+"Üstte",
+"E",
+"Emniyet"
+],
+[
+"Ortada",
+"T",
+"Tek tek atış"
+],
+[
+"Altta",
+"S",
+"Seri atış"
+]
+],
+"gorevsilah": [
+[
+"Kural",
+"Neden?"
+],
+[
+"Silah kurumundur",
+"Görevli adına ruhsat istenmez"
+],
+[
+"Belge üzerinde taşınır",
+"Özel güvenlik silah taşıma/bulundurma belgesi"
+],
+[
+"Eve götürülmez",
+"Yetki görev alanıyla sınırlı"
+],
+[
+"Deftere yazılır",
+"Teslim alan ve veren belli olur"
+]
+],
+"bakim": [
+[
+"Bakım",
+"Ne yapılır?"
+],
+[
+"Atış öncesi",
+"Toz, nem ve yağ alınır"
+],
+[
+"Atış sonrası",
+"Barut artığı temizlenir"
+],
+[
+"Haftalık",
+"Atış olmasa da silinir, yağlanır"
+],
+[
+"Yıllık",
+"Genel kontrol"
+],
+[
+"Değişik iklim",
+"Soğuk, nem, toza göre"
+],
+[
+"Kapsamlı",
+"Teknisyen parça değiştirir"
+]
+],
+"bosalt": [
+[
+"Sıra",
+"İşlem",
+"Neden?"
+],
+[
+"1",
+"Ölü noktaya çevir",
+"Kaza olursa kimse yaralanmaz"
+],
+[
+"2",
+"Şarjörü çıkar",
+"Yeni fişek gelmez"
+],
+[
+"3",
+"Sürgüyü çek, yatağa bak",
+"Kalan fişek çıkar"
+],
+[
+"4",
+"Ölü noktaya tetik düşür",
+"Horoz iner"
+]
+],
+"tirnak": [
+[
+"Sıra",
+"Parça",
+"Ne yapar?"
+],
+[
+"1",
+"Tırnak",
+"Kovanı yataktan çeker"
+],
+[
+"2",
+"Çıkarıcı",
+"Kovana çarpıp fırlatır"
+],
+[
+"3",
+"Kovan atma boşluğu",
+"Kovan buradan çıkar"
+]
+],
+"kurs": [
+[
+"Silah",
+"Kilidi sağlayan parça"
+],
+[
+"Yarı otomatik tabanca",
+"Dirsekli kurs, kilitleme dişleri"
+],
+[
+"MP-5",
+"Kilitleme makaraları"
+]
+],
+"atis": [
+[
+"Teknik",
+"Doğrusu",
+"Hatası"
+],
+[
+"Duruş",
+"Dengeli, rahat",
+"Geriye yaslanmak"
+],
+[
+"Kavrama",
+"Sıkı ama titremeden",
+"Fazla sıkmak"
+],
+[
+"Nişan",
+"Arpacık net, hedef flu",
+"Hedefe odaklanmak"
+],
+[
+"Nefes",
+"Ezerken tut",
+"Nefes alırken atmak"
+],
+[
+"Tetik",
+"Yavaş yavaş ez",
+"Birden çekmek"
+]
+],
+"mp5": [
+[
+"Parça",
+"Bilgi"
+],
+[
+"Fişek",
+"9x19 mm"
+],
+[
+"Atış",
+"Tek tek ve seri"
+],
+[
+"Kurma kolu",
+"Namlunun üstünde, atışta sabit"
+],
+[
+"Kilit",
+"Kilitleme makaraları"
+],
+[
+"Ana parçalar",
+"Gövde, mekanizma-yay, kabza-tetik, dipçik, el kundağı, şarjör"
+]
+],
+"guvenlik": [
+[
+"Dört kural",
+"Hatırlatıcı"
+],
+[
+"Her silah doludur",
+"Boş sanılan silah öldürür"
+],
+[
+"Namlu güvenli yönde",
+"Vurmak istemediğine çevirme"
+],
+[
+"Parmak dışarıda",
+"Karar verince içeri"
+],
+[
+"Hedefini ve arkasını bil",
+"Mermi delip geçer"
+]
+],
+"tur": [
+[
+"Silah",
+"Kim doldurur?",
+"Tetiğe basınca"
+],
+[
+"Tek atışlı",
+"Her seferinde atıcı",
+"1 fişek"
+],
+[
+"Toplu",
+"Fişekler topta hazır",
+"1 fişek"
+],
+[
+"Yarı otomatik",
+"İlkini atıcı, sonra silah",
+"1 fişek"
+],
+[
+"Tam otomatik",
+"İlkini atıcı, sonra silah",
+"Bırakana kadar atar"
+]
+],
+"yay": [
+[
+"Sıra",
+"Olay"
+],
+[
+"1",
+"Gaz sürgüyü geri iter"
+],
+[
+"2",
+"Yay sıkışır"
+],
+[
+"3",
+"Yay açılır, sürgüyü ileri iter"
+],
+[
+"4",
+"Sürgü yeni fişeği yatağa sürer"
+]
+],
+"poligon": [
+[
+"Bölge",
+"Kural"
+],
+[
+"Hazırlık hattı",
+"Silah boş, dolduruş yok"
+],
+[
+"Atış hattı",
+"Yalnız komutla doldur, at, boşalt"
+],
+[
+"Atış alanı",
+"Komutsuz girilmez"
+],
+[
+"Hedef arkası",
+"Kimse bulunmaz"
+]
+],
+"dolmaz": [
+[
+"Yatağa fişek girmez",
+"Yatağa girer ama patlamaz"
+],
+[
+"Şarjör tam oturmamış",
+"İğne kırık"
+],
+[
+"Gerdel veya şarjör yayı bozuk",
+"İğne yayı zayıf"
+],
+[
+"Yerine getiren yay kırık",
+"Barut nemli"
+],
+[
+"Fişek yanlış çapta",
+"Kapsül bozuk"
+]
+],
+"belge": [
+[
+"Belge",
+"Ne izni verir?"
+],
+[
+"Taşıma ruhsatı",
+"Silahı üzerinde taşıma"
+],
+[
+"Bulundurma ruhsatı",
+"Yalnız evde veya iş yerinde tutma"
+],
+[
+"Silah nakil belgesi",
+"Bir kez bir yerden ötekine götürme"
+]
+],
+"ana": [
+[
+"Ana parça",
+"Üzerindeki küçük parçalar"
+],
+[
+"Sürgü",
+"Gez, arpacık, iğne, tırnak"
+],
+[
+"Gövde",
+"Tetik, horoz, kabza, çıkarıcı"
+],
+[
+"Namlu",
+"Fişek yatağı, yiv ve set"
+],
+[
+"Yerine getiren yay ve mili",
+"—"
+],
+[
+"Şarjör",
+"Gerdel, yay, kapak"
+]
+],
+"mp5sok": [
+[
+"Sıra",
+"Çıkarılan"
+],
+[
+"1",
+"Şarjör"
+],
+[
+"2",
+"Dipçik"
+],
+[
+"3",
+"Yay ve mekanizma"
+],
+[
+"4",
+"Kabza ve tetik grubu"
+],
+[
+"5",
+"El kundağı"
+]
+],
+"atici": [
+[
+"İyi atıcı",
+"Kötü atıcı"
+],
+[
+"Hedefini tanır, sonra atar",
+"Gördüğünü vurur"
+],
+[
+"Silahını kimseye vermez",
+"Herkesle paylaşır"
+],
+[
+"Bakımını yapar",
+"Kirli bırakır"
+],
+[
+"Kanuna uyar",
+"Yetkisiz kullanır"
+]
+],
+"giris": [
+[
+"Silahla girilmez",
+"Listede sayılmaz"
+],
+[
+"Mahkeme salonu",
+"Alışveriş merkezi"
+],
+[
+"Ceza ve tutukevi",
+"Banka, sinema"
+],
+[
+"Toplantı ve yürüyüş",
+"Metro, otogar"
+],
+[
+"Spor karşılaşması",
+"Park, fuar"
+],
+[
+"Eğitim kurumu, sendika",
+"Aile sağlığı merkezi"
+]
+],
+"kanun": [
+[
+"Kanun",
+"Konusu"
+],
+[
+"5188",
+"Özel güvenlik"
+],
+[
+"6136",
+"Ateşli silahlar ve bıçaklar"
+],
+[
+"2521",
+"Yivsiz av tüfekleri"
+],
+[
+"5442",
+"İl idaresi (vali, kaymakam)"
+],
+[
+"3201",
+"Emniyet teşkilatı"
+]
+],
+"cesit": [
+[
+"Fişek",
+"Özelliği"
+],
+[
+"Muharebe",
+"Gerçek çekirdekli"
+],
+[
+"Manevra",
+"Çekirdeksiz, yalnız ses"
+],
+[
+"Eğitim",
+"Doldur-boşalt çalışması"
+],
+[
+"9x19 Parabellum",
+"En yaygın tabanca fişeği"
+],
+[
+"5,56 mm",
+"Tüfek fişeği"
+]
+]
 }
 }
