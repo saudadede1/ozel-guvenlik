@@ -2504,14 +2504,20 @@
 ],
 "rampa": [
 [
-"Şarjör",
-"Rampa",
-"Fişek yatağı"
+"Parça",
+"Görevi"
 ],
 [
-"Fişek bekler",
-"Fişek kayarak tırmanır",
-"Fişek ateşlenir"
+"Şarjör",
+"Fişekleri sırayla bekletir"
+],
+[
+"Rampa",
+"Fişeği eğimle yatağa kaydırır"
+],
+[
+"Fişek yatağı",
+"Fişeğin ateşlendiği yer"
 ]
 ],
 "namlu": [
@@ -2560,29 +2566,20 @@
 ],
 "balistik": [
 [
+"Konu",
+"Ne incelenir?"
+],
+[
 "İç balistik",
+"Namlunun içi: barut, basınç, kirlenme"
+],
+[
 "Dış balistik",
-"Hedef balistiği"
+"Havadaki uçuş: rüzgâr, ısı, hava yoğunluğu"
 ],
 [
-"Namlunun içi",
-"Havadaki uçuş",
-"Çarpma anı"
-],
-[
-"Barut, basınç",
-"Rüzgâr, hava yoğunluğu",
-"Vuruş hızı"
-],
-[
-"Kirlenme, imalat hatası",
-"Isı, tabii yan",
-"Vuruş açısı"
-],
-[
-"Çekirdek ağırlığı",
-"Çekirdek ağırlığı ve şekli",
-"Çekirdek biçimi ve cinsi"
+"Hedef balistiği",
+"Çarpma anı: vuruş hızı, açısı, çekirdek biçimi"
 ]
 ],
 "tertibat": [
@@ -3446,29 +3443,20 @@
 ],
 "h_kolluk": [
 [
+"Grup",
+"Kimler?"
+],
+[
 "Genel kolluk",
+"Polis, jandarma, sahil güvenlik"
+],
+[
 "Özel kolluk",
-"Kolluk değil"
+"Zabıta, orman ve gümrük muhafaza, köy bekçisi"
 ],
 [
-"Polis",
-"Belediye zabıtası",
-"Özel güvenlik"
-],
-[
-"Jandarma",
-"Orman muhafaza",
-"MİT"
-],
-[
-"Sahil güvenlik",
-"Gümrük muhafaza",
-"—"
-],
-[
-"—",
-"Köy ve kır bekçisi",
-"—"
+"Kolluk değil",
+"Özel güvenlik, MİT"
 ]
 ],
 "h_tarih": [
@@ -4012,29 +4000,24 @@
 ],
 "h_hak": [
 [
+"Grup",
+"Örnek haklar"
+],
+[
 "Kişi hakları",
-"Sosyal ve ekonomik haklar",
-"Siyasi haklar"
+"Kişi dokunulmazlığı, özel hayat, haberleşme, düşünce"
 ],
 [
-"Kişi dokunulmazlığı",
-"Çalışma ve sözleşme",
-"Dilekçe"
+"Sosyal ve ekonomik",
+"Çalışma ve sözleşme, eğitim, sendika, sağlık"
 ],
 [
-"Özel hayatın gizliliği",
-"Eğitim",
-"Seçme, seçilme"
+"Siyasi",
+"Seçme ve seçilme, dilekçe, siyasi parti"
 ],
 [
-"Haberleşme",
-"Sendika",
-"Kamu hizmetine girme"
-],
-[
-"Kişi özgürlüğü (m.19)",
-"Sağlık",
-"Siyasi parti"
+"Ortak özellik",
+"Evrensel, devredilemez, herkese eşit"
 ]
 ],
 "h_kontrol": [
@@ -4057,6 +4040,1287 @@
 [
 "Yapılmaz",
 "Elle arama, çantayı zorla açma"
+]
+],
+"g_ifade": [
+[
+"Sen yaparsın",
+"Kolluk veya savcı yapar"
+],
+[
+"Yakalama",
+"İfade alma, sorgu"
+],
+[
+"Kimlik sorma",
+"Kimlik tespiti, parmak izi"
+],
+[
+"Olay yerini koruma",
+"Delil inceleme"
+],
+[
+"Teslim etme",
+"Gözaltı kararı"
+],
+[
+"Tutanak yazma",
+"Soruşturma"
+]
+],
+"g_silahgel": [
+[
+"Gelen",
+"Ne yaparsın?"
+],
+[
+"Ruhsatlı silahlı kişi",
+"Silahı emanete alma"
+],
+[
+"Ruhsatı yanında yok",
+"Yakala, silahı al, kolluğu çağır"
+],
+[
+"Ruhsatsız silah",
+"Yakala, silahı al, kolluğu çağır"
+],
+[
+"Üniformalı polis",
+"Kart ver, eşlik et"
+]
+],
+"g_paket": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Çevreyi boşalt",
+"Dokunma"
+],
+[
+"Şerit çek",
+"Açma"
+],
+[
+"Yolu kapat",
+"Taşıma"
+],
+[
+"Kolluğa haber ver",
+"Emanete alma"
+],
+[
+"İkinci bombayı düşün",
+"Basını şeride alma"
+]
+],
+"g_tutanak": [
+[
+"Sıra",
+"Bölüm",
+"İçinde ne var?"
+],
+[
+"1",
+"Başlık",
+"Tutanağın türü"
+],
+[
+"2",
+"Giriş",
+"Yer, tarih, saat"
+],
+[
+"3",
+"Metin",
+"Olay, 5N 1K ile"
+],
+[
+"4",
+"Sonuç",
+"Okundu, imza altına alındı"
+],
+[
+"5",
+"Tarih ve imza",
+"Önce tarih, sonra imza"
+]
+],
+"g_plan": [
+[
+"Ölçüt",
+"Ne demek?"
+],
+[
+"Dinamik",
+"Artar, azalır, gelişir"
+],
+[
+"Caydırıcı",
+"Suçluyu vazgeçirir"
+],
+[
+"Fayda-maliyet",
+"Paranın karşılığı alınır"
+],
+[
+"Özgürlük-güvenlik",
+"İnsanı gereksiz sıkmaz"
+],
+[
+"Ölçüt değil",
+"Pahalılık, kısıtlama, görevlinin rahatı"
+]
+],
+"g_devhaz": [
+[
+"Hazırlık",
+"Ne yapılır?"
+],
+[
+"Psikolojik",
+"Göreve ruhen hazır olunur"
+],
+[
+"Zihinsel",
+"Güzergâh, riskler öğrenilir"
+],
+[
+"Fiziksel",
+"Kıyafet, zindelik"
+],
+[
+"Alınacaklar",
+"Telsiz, fener, kelepçe, cop, defter, kalem, düdük"
+],
+[
+"Alınmaz",
+"Dergi, cep telefonu"
+]
+],
+"g_kanun": [
+[
+"Kanun",
+"Konusu"
+],
+[
+"5188",
+"Özel güvenlik"
+],
+[
+"6222",
+"Sporda şiddet"
+],
+[
+"6284",
+"Kadına şiddet, aileyi koruma"
+],
+[
+"5442",
+"İl idaresi (vali, kaymakam)"
+],
+[
+"6136",
+"Ateşli silahlar, bıçaklar"
+],
+[
+"2559",
+"Polisin görev ve yetkileri"
+]
+],
+"g_elle": [
+[
+"Yer",
+"Elle arama"
+],
+[
+"AVM, okul, konser, kurum",
+"Yok, yalnız cihaz"
+],
+[
+"Spor alanı (6222)",
+"Var, kolluk gözetiminde"
+],
+[
+"Havalimanı",
+"Var, özel mevzuatla kolluk gözetiminde"
+],
+[
+"Çantada şüphe",
+"Sahibi açar, sen bakarsın"
+]
+],
+"g_kamera": [
+[
+"Kural",
+"Ayrıntı"
+],
+[
+"Oda",
+"Yalnız yetkili girer"
+],
+[
+"Olay olunca",
+"Bildir ve deftere yaz"
+],
+[
+"Kayıt süresi",
+"En az 30 gün"
+],
+[
+"Nöbet",
+"Yerine gelen olmadan ayrılma"
+],
+[
+"Evlere yakınlaştırma",
+"Yasak, özel hayat"
+]
+],
+"g_spor": [
+[
+"Görevidir",
+"Görevi değildir"
+],
+[
+"Biletsiz girişi önleme",
+"Stat dışındaki satıcı"
+],
+[
+"Yasak maddeyi engelleme",
+"Biletsize yer bulma"
+],
+[
+"Taraftar geçişini engelleme",
+"Gözaltına alma"
+],
+[
+"Olayı kolluğa bildirme",
+"Zabıtaya, savcıya bildirme"
+],
+[
+"Alan boşalana kadar kalma",
+"Maç başlayınca ayrılma"
+]
+],
+"g_kont": [
+[
+"Durum",
+"Doğrusu"
+],
+[
+"Kapıdan geçmeyi reddeden",
+"İçeri alınmaz"
+],
+[
+"Girmekten vazgeçen",
+"Serbestçe gider"
+],
+[
+"Sık gelen ve personel",
+"O da kontrol edilir"
+],
+[
+"Nokta sayısı",
+"Az, sabit, görünür"
+],
+[
+"Televizyon",
+"Bulunmaz, dikkat dağıtır"
+],
+[
+"Çantadaki evrak",
+"Okunmaz"
+]
+],
+"g_zor": [
+[
+"Şart",
+"Anlamı"
+],
+[
+"Kanuni",
+"Kanun izin verir"
+],
+[
+"Zorunlu",
+"Başka çare kalmamıştır"
+],
+[
+"Orantılı",
+"Tehlike kadar güç"
+],
+[
+"Kademeli",
+"Beden, maddi güç, silah"
+],
+[
+"Olmaz",
+"Cezalandırma, baştan sert müdahale"
+]
+],
+"g_telsiz": [
+[
+"Konu",
+"Kural"
+],
+[
+"Uzaklık",
+"Dudaktan 5-10 cm"
+],
+[
+"Süre",
+"15-20 saniye"
+],
+[
+"Dil",
+"Kısa, açık, Türkçe"
+],
+[
+"Adres",
+"Kod kullan, isim söyleme"
+],
+[
+"Yasak",
+"Gizli ve özel konuşma"
+],
+[
+"Ses",
+"Kısık"
+]
+],
+"g_dev": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Görünür ve üniformalı gez",
+"Gizlenme, sivil gezme"
+],
+[
+"Saat ve yolu değiştir",
+"Hep aynı yoldan gitme"
+],
+[
+"Durup çevreye bak",
+"Yalnız yürüyüp geçme"
+],
+[
+"Öteki devriyeyle haberleş",
+"İrtibatı kesme"
+],
+[
+"Bölgende kal",
+"İzinsiz ayrılma, yemek yeme"
+]
+],
+"g_gorev": [
+[
+"Görev",
+"Örnek"
+],
+[
+"Önleyici",
+"Gözlem, girişte arama, caydırma"
+],
+[
+"Koruyucu",
+"Bulunan eşyayı emanete alma"
+],
+[
+"Adli",
+"Yakalama, delili koruma"
+],
+[
+"Yardım",
+"Yaşlıya, yangında kalana yardım"
+],
+[
+"Yok",
+"İdari, siyasi, dış, takip görevi"
+]
+],
+"g_devyon": [
+[
+"Yöntem",
+"Nasıl gezilir?"
+],
+[
+"Rutin (olağan)",
+"Plansız, gelişigüzel"
+],
+[
+"Planlı",
+"Yeri ve saati belli"
+],
+[
+"Geri dönüşlü",
+"Bakılan yere aniden dönülür"
+],
+[
+"Dairesel",
+"İçten dışa, dıştan içe halka"
+],
+[
+"Yok",
+"Sınırlı, doğrusal, bölgesel, kombine"
+]
+],
+"g_delil": [
+[
+"Tür",
+"Örnek"
+],
+[
+"Fiziksel",
+"Silah, kovan, bıçak, mektup"
+],
+[
+"Biyolojik",
+"Kan, kıl, tükürük, ter"
+],
+[
+"Kimyasal",
+"Atış artığı, uyuşturucu, zehir"
+],
+[
+"İz",
+"Parmak izi, ayak izi"
+],
+[
+"Beyan",
+"Tanık ve mağdur sözü"
+]
+],
+"g_parmak": [
+[
+"Parmak izi",
+"Evet mi, hayır mı?"
+],
+[
+"Değişir mi?",
+"Hayır, ömür boyu aynı"
+],
+[
+"Başkasına benzer mi?",
+"Hayır"
+],
+[
+"Sınıflandırılır mı?",
+"Evet"
+],
+[
+"Arşivlenir mi?",
+"Evet"
+],
+[
+"Her yüzeyde bulunur mu?",
+"Evet, yağlı ve ıslakta da"
+],
+[
+"Türü",
+"İz bulgu, biyolojik değil"
+]
+],
+"g_arama": [
+[
+"Aranması özel kurala bağlı",
+"Özel kural yok"
+],
+[
+"Hâkim, savcı",
+"Kurum amiri"
+],
+[
+"Avukat, noter",
+"Bürokrat"
+],
+[
+"Milletvekili",
+"—"
+],
+[
+"Vali, kaymakam",
+"—"
+]
+],
+"g_eskal": [
+[
+"Eşkale girer",
+"Girmez"
+],
+[
+"Cinsiyet, yaş",
+"Karakter"
+],
+[
+"Boy, kilo",
+"Mizaç"
+],
+[
+"Saç, göz, ten",
+"Korku, üzüntü"
+],
+[
+"Giysi",
+"Düşünce"
+],
+[
+"Yara izi, dövme",
+"Meslek"
+]
+],
+"g_tuttur": [
+[
+"Özel güvenlik tutar",
+"Kolluk tutar"
+],
+[
+"Olay, görgü tespit",
+"İfade alma"
+],
+[
+"Yakalama, suçüstü",
+"Teşhis"
+],
+[
+"Emanete alma",
+"Yer gösterme"
+],
+[
+"Teslim-tesellüm",
+"Gözaltı"
+]
+],
+"g_konut": [
+[
+"Durum",
+"Konuta girilir mi?"
+],
+[
+"Yangın, deprem, sel",
+"Evet"
+],
+[
+"Gaz patlaması",
+"Evet"
+],
+[
+"“İmdat” sesi",
+"Evet"
+],
+[
+"Gürültü",
+"Hayır, kolluğa bildir"
+],
+[
+"Nerede?",
+"Yalnız görev alanında"
+]
+],
+"g_yakala": [
+[
+"Sıra",
+"Yapılacak"
+],
+[
+"1",
+"Olayı durdur"
+],
+[
+"2",
+"Şüpheliyi yakala"
+],
+[
+"3",
+"Kolluğu hemen ara"
+],
+[
+"4",
+"Yerinde tut, delili koru"
+],
+[
+"5",
+"Tutanakla teslim et"
+]
+],
+"g_rapor": [
+[
+"Özellik",
+"Tutanak",
+"Rapor"
+],
+[
+"Amacı",
+"Olayı tespit eder",
+"Amire bilgi verir"
+],
+[
+"Görüş, öneri",
+"Yazılmaz",
+"Yazılabilir"
+],
+[
+"İmza",
+"Olaya katılanlar",
+"Hazırlayan"
+],
+[
+"Verimi ölçen",
+"Yok",
+"Değerlendirme raporu"
+]
+],
+"g_olay": [
+[
+"Girebilir",
+"Giremez"
+],
+[
+"Cumhuriyet savcısı",
+"Basın"
+],
+[
+"Olay yeri inceleme",
+"Meraklı kalabalık"
+],
+[
+"İlk yardım ekibi",
+"Mağdur yakını"
+],
+[
+"Soruşturma ekibi",
+"Fırsatçılar"
+],
+[
+"Yap: şerit çek",
+"Yapma: toplama, yıkanma, yeme içme"
+]
+],
+"g_halka": [
+[
+"Halka",
+"Neresi?",
+"Ne olur?"
+],
+[
+"En dış",
+"Uzak çevre",
+"Gözetleme"
+],
+[
+"Dış",
+"Ana giriş",
+"İlk savunma, araç kontrolü"
+],
+[
+"Orta",
+"Bina girişi",
+"Kişi ve eşya kontrolü"
+],
+[
+"İç",
+"Kritik alan",
+"Yalnız izinliler girer"
+]
+],
+"g_yetki": [
+[
+"Yetkisi var",
+"Yetkisi yok"
+],
+[
+"Cihazla kontrol",
+"Elle arama"
+],
+[
+"Kimlik sorma",
+"Kimlik tespiti"
+],
+[
+"Yakalama",
+"Gözaltı, ifade"
+],
+[
+"Emanete alma",
+"El koyma"
+],
+[
+"Afette konuta girme",
+"Ev araması"
+]
+],
+"g_durdur": [
+[
+"Sıra",
+"Yapılacak"
+],
+[
+"1",
+"Haklı neden bul"
+],
+[
+"2",
+"Kendini tanıt"
+],
+[
+"3",
+"Nedenini söyle"
+],
+[
+"4",
+"Direnirse yetkini hatırlat"
+],
+[
+"Hep",
+"Sakin ve nazik kal"
+],
+[
+"Yapma",
+"Herkesin kimliğini kaydetme"
+]
+],
+"g_risk": [
+[
+"Kavram",
+"Anlamı"
+],
+[
+"Tehlike",
+"Zarar verebilecek durum"
+],
+[
+"Risk",
+"Zararın gerçekleşme ihtimali"
+],
+[
+"Güvenlik",
+"Düzen sürer, insanlar korkmaz"
+],
+[
+"Sıra",
+"Belirle, değerlendir, kontrol altına al"
+]
+],
+"g_suphe": [
+[
+"Şüphelidir",
+"Şüpheli değildir"
+],
+[
+"Plakasız, hasarlı araç",
+"Eski veya yeni model araç"
+],
+[
+"Aynı yerden sık geçen araç",
+"Sürücüsü bilinen araç"
+],
+[
+"Kablo sarkan, terk edilmiş araç",
+"—"
+],
+[
+"Mevsime uymayan giysi",
+"Mevsime uygun giysi"
+],
+[
+"Paketi bırakıp kaçan",
+"Paketi ilgilisine veren"
+]
+],
+"g_kontgor": [
+[
+"Görevli",
+"İşi"
+],
+[
+"Nokta sorumlusu",
+"Ekibi yönetir"
+],
+[
+"Yönlendirme",
+"Gelene yol gösterir"
+],
+[
+"Kontrol",
+"Cihazdan geçirir, emanete alır"
+],
+[
+"Koruma",
+"Noktayı korur"
+],
+[
+"Yok",
+"Danışma, inceleme, kimlik tespit, izleme"
+]
+],
+"g_kimlik": [
+[
+"Sorulur",
+"Sorulmaz"
+],
+[
+"Konser, toplantı, sahne",
+"Fabrika"
+],
+[
+"Spor müsabakası",
+"Hastane"
+],
+[
+"Düğün, cenaze",
+"Alışveriş merkezi"
+],
+[
+"Terminal, liman, havalimanı",
+"Park, bahçe"
+]
+],
+"g_nokta": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Çevreyi gözle",
+"Oyalayıcı işle uğraşma"
+],
+[
+"Gerekirse kabinden çık",
+"Hep kabinde kalma"
+],
+[
+"Uzaktan cevap ver",
+"Kişiyi yanına yaklaştırma"
+],
+[
+"Nöbeti deftere yazıp devret",
+"İzinsiz ayrılma"
+],
+[
+"Molada ye, iç",
+"Noktada yeme"
+]
+],
+"g_guzer": [
+[
+"Yol boyunca görevli",
+"Görevli değil"
+],
+[
+"Para, değerli eşya nakli",
+"İşe giderken"
+],
+[
+"Cenaze töreni",
+"Eve dönerken"
+],
+[
+"Kişi koruma",
+"—"
+],
+[
+"Suçluyu takip",
+"—"
+]
+],
+"g_arac": [
+[
+"Bölüm",
+"Ne yapılır?"
+],
+[
+"Araç gelince",
+"Bariyerle durdur"
+],
+[
+"Araç altı",
+"Ayna veya kamerayla bak"
+],
+[
+"Araç ve sürücü bilgisi",
+"Önceden bilinir"
+],
+[
+"Bagaj, torpido",
+"Arama, kolluğu çağır"
+],
+[
+"Yayalar",
+"Araç kapısından geçmez"
+]
+],
+"c_renk": [
+[
+"Renk",
+"Madde",
+"Örnek"
+],
+[
+"Turuncu",
+"Organik",
+"Patlayıcı, uyuşturucu, yiyecek"
+],
+[
+"Mavi",
+"İnorganik, metal",
+"Silah, bıçak"
+],
+[
+"Yeşil",
+"Karışık",
+"Kalın plastik, alaşım"
+],
+[
+"Siyah",
+"Işını geçirmeyen",
+"Kurşun"
+],
+[
+"Beyaz",
+"Madde yok",
+"Boş alan"
+]
+],
+"c_biyo": [
+[
+"Biyometriktir",
+"Değildir"
+],
+[
+"Parmak izi, el geometrisi",
+"Kart"
+],
+[
+"İris, retina",
+"Göz rengi"
+],
+[
+"Yüz geometrisi",
+"Boy, saç rengi"
+],
+[
+"Ses",
+"İmza"
+],
+[
+"Damar yapısı",
+"Ayak numarası"
+]
+],
+"c_fiz": [
+[
+"Fiziki",
+"Elektronik"
+],
+[
+"Duvar, çit, tel örgü",
+"Kamera (CCTV)"
+],
+[
+"Bariyer, kapan, yol kesici",
+"Kartlı geçiş"
+],
+[
+"Kilit",
+"X-ray, dedektör"
+],
+[
+"Koruyucu aydınlatma",
+"Alarm, yangın algılama"
+],
+[
+"Elektrikli tel örgü",
+"Biyometrik sistem"
+]
+],
+"c_metal": [
+[
+"Özellik",
+"El tipi",
+"Kapı tipi"
+],
+[
+"Kullanımı",
+"Vücuda 2,5-7,5 cm",
+"İçinden geçilir"
+],
+[
+"Bulduğu",
+"Yalnız metal",
+"Yalnız metal"
+],
+[
+"İlkesi",
+"Manyetik alan",
+"Manyetik alan"
+],
+[
+"Bulamadığı",
+"Plastik, C-4, maya",
+"Plastik, C-4, maya"
+]
+],
+"c_gecis": [
+[
+"Sistem",
+"Ne işe yarar?"
+],
+[
+"Kartlı geçiş",
+"Yalnız yetkiliyi geçirir, kaydeder"
+],
+[
+"Parçaları",
+"Kart, okuyucu, sunucu, manyetik kilit"
+],
+[
+"Tam boy turnike",
+"İnsanın kaçak geçişini önler"
+],
+[
+"Araç kapanı",
+"Aracı durdurur"
+],
+[
+"X-ray, metal dedektörü",
+"Eşyayı ve metali denetler"
+]
+],
+"c_iz": [
+[
+"Konu",
+"Bilgi"
+],
+[
+"İz dedektörü",
+"Patlayıcı ve narkotik kalıntısı bulur"
+],
+[
+"Miktar",
+"Nanogram, gözle görülmez"
+],
+[
+"Trap",
+"İzi toplayan özel kâğıt"
+],
+[
+"Nasıl?",
+"Yüzeye sür, cihaza koy"
+]
+],
+"c_xray": [
+[
+"Parça veya kural",
+"Bilgi"
+],
+[
+"Konveyör bant",
+"Eşyayı taşır (FWD: ileri)"
+],
+[
+"Kurşun vinil perde",
+"Işını içeride tutar"
+],
+[
+"Işın tüpü",
+"X ışınını üretir"
+],
+[
+"Dozimetre",
+"Parça değil, radyasyon ölçer"
+],
+[
+"Canlı",
+"Asla geçirilmez"
+],
+[
+"Çalışırken",
+"İçine bakım yapılmaz"
+]
+],
+"c_cctv": [
+[
+"Konu",
+"Bilgi"
+],
+[
+"CCTV",
+"Kapalı devre kamera: izle, kaydet"
+],
+[
+"Kayıt süresi",
+"En az 30 gün"
+],
+[
+"Kör nokta",
+"Doğru açıyla önlenir"
+],
+[
+"Kayıt kime verilir?",
+"Yalnız yetkili makama"
+],
+[
+"Kaydedilmez",
+"Tuvalet, bebek odası"
+],
+[
+"Göstermez",
+"Çantanın içini"
+]
+],
+"c_eds": [
+[
+"Soru",
+"Cevap"
+],
+[
+"EDS ne demek?",
+"Patlayıcı tespit sistemi"
+],
+[
+"Nerede?",
+"Yalnız havalimanı"
+],
+[
+"Neyi tarar?",
+"Uçağın altına verilen bagajı"
+],
+[
+"Karıştırma",
+"İz dedektörü kalıntı arar"
+]
+],
+"c_kam": [
+[
+"Kamera",
+"Özelliği"
+],
+[
+"PTZ",
+"Döner, eğilir, yakınlaştırır"
+],
+[
+"Pan / tilt / zoom",
+"Yatay / dikey / yakınlaştırma"
+],
+[
+"Termal",
+"Isıyı görür, ışık istemez"
+],
+[
+"Dome, sabit, IP, analog",
+"Öteki kamera türleri"
+],
+[
+"Lens, DVR",
+"Kamera değil: mercek, kayıt cihazı"
+],
+[
+"Araç altı sistemi",
+"Eski görüntüyle karşılaştırır"
+]
+],
+"c_sivi": [
+[
+"Özellik",
+"Bilgi"
+],
+[
+"Neyi bulur?",
+"Yanıcı ve patlayıcı sıvı"
+],
+[
+"Nasıl?",
+"Kabı açmadan, dokunmadan"
+],
+[
+"Kap",
+"Cam veya plastik, metal olmaz"
+],
+[
+"En fazla kalınlık",
+"9 mm"
+],
+[
+"Yeşil ışık",
+"Tehlike yok"
+]
+],
+"c_yetki": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Cihaz yetkisi nereden?",
+"5188 m.7"
+],
+[
+"Radyasyonu kim denetler?",
+"Nükleer Düzenleme Kurumu"
+],
+[
+"Kapı dedektörü standardı",
+"TSA"
+],
+[
+"Kişisel teçhizat",
+"Cop, kelepçe, silah"
+],
+[
+"Teknik cihaz",
+"Metal dedektörü"
+]
+],
+"c_pir": [
+[
+"Algılayıcı",
+"Neyi fark eder?"
+],
+[
+"PIR (kızılötesi)",
+"İnsanın ısısı ve hareketi"
+],
+[
+"Metal dedektörü",
+"Metal"
+],
+[
+"Gaz dedektörü",
+"Gaz"
+],
+[
+"İz dedektörü",
+"Patlayıcı ve narkotik kalıntısı"
+],
+[
+"Sensör",
+"Hepsinin ortak adı"
+]
+],
+"c_yangin": [
+[
+"Yangın dedektörü",
+"Yangınla ilgisi yok"
+],
+[
+"Duman",
+"İz dedektörü"
+],
+[
+"Isı",
+"Metal dedektörü"
+],
+[
+"Alev",
+"X-ray"
+],
+[
+"Gaz",
+"Kart okuyucu"
 ]
 ]
 }
