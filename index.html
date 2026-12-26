@@ -92,7 +92,7 @@ figure{margin:20px 0 0}figure h3{margin-bottom:8px!important}figcaption{margin-t
 .bx div{border-radius:12px;padding:12px 14px;background:var(--pale)}.bx .g{background:var(--okb);color:var(--ink)}.bx .r{background:var(--nob);color:var(--ink)}
 .bx b{font-size:17px}.bx ul{margin:4px 0 0;padding-inline-start:18px}.bx li{padding-block:2px;line-height:1.35}
 table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35}th,td{text-align:start;vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--opt)}
-@media(max-width:600px){.t3 thead{display:none}.t3 tr{display:block;padding-block:8px;border-bottom:1px solid var(--line)}.t3 td{display:block;border:0;padding:1px 0}.t3 td:first-child{font-weight:700;font-size:16px}.t3 td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--opt);font-weight:600}}
+@media(max-width:600px){.t3 thead{display:none}.t3 tr{display:block;padding-block:8px;border-bottom:1px solid var(--line)}.t3 td{display:block;border:0;padding:1px 0}.t3 td:first-child{font-weight:700;font-size:16px}.t3 td:not(:first-child)::before{content:attr(data-l) " ";color:var(--opt);font-weight:600}}
 .alt{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px));z-index:5}
 .alt .w{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.4fr);gap:8px;max-width:752px}
 .alt .btn{padding-inline:10px}
@@ -272,7 +272,7 @@ const benzerD=q=>{const n=benzer(q).length;return n&&!R.geri?`<button class="btn
 const neden=q=>`<section class="nd"><h3>${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p class="nds">${esc(q.o[q.a])}</p><p>${esc(q.w)}</p></section>`;
 // yanlış şıkların tablosu: her şık kendi satırında, metni ve gerekçesiyle
 const siklar=(q,c)=>`<section class="sk ${q.u?'ters':''}"><h3>${q.u?'Öteki şıklar neden cevap değil?':'Öteki şıklar neden yanlış?'}</h3><ul>${q.o.map((o,i)=>{if(i===q.a)return'';const g=q.g.find(x=>x[0].includes(H[i]));return `<li class="${c===i?'sen':''}"><b>${H[i]}</b><div>${c===i?'<em>Senin cevabın</em>':''}<span class="ot">${esc(o)}</span>${g?`<p>${esc(g[1])}</p>`:''}</div></li>`}).join('')}</ul></section>`;
-const tablo=f=>{const [h,...r]=f;return `<table class="${h.length>2?'t3':''}"><thead><tr>${h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${r.map(z=>`<tr>${z.map((c,i)=>`<td data-l="${esc(h[i])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`};
+const tablo=f=>{const [h,...r]=f;return `<table class="${h.length>2?'t3':''}"><thead><tr>${h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${r.map(z=>`<tr>${z.map((c,i)=>`<td data-l="${esc(h[i])}${/\?$/.test(h[i])?'':':'}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`};
 // Cevap işaretlenince hemen gösterilsin mi? (yalnız 'Sınav bitince' seçilen denemede hayır)
 const gorur=()=>!R.sinav||R.an;
 const puanS=()=>{let d=0,y=0;for(const id in R.cev)R.cev[id]===Q[id].a?d++:y++;return `${d} doğru, ${y} yanlış`};

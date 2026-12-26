@@ -5322,6 +5322,1469 @@
 "Gaz",
 "Kart okuyucu"
 ]
+],
+"i_kbk": [
+[
+"İlk yardımdır",
+"Değildir"
+],
+[
+"Koruma: güvenli çevre",
+"İlaç vermek"
+],
+[
+"Bildirme: 112",
+"Dikiş atmak"
+],
+[
+"Kurtarma: müdahale",
+"Kemiği yerine oturtmak"
+],
+[
+"Kanamaya baskı",
+"Alçıya almak"
+],
+[
+"Eldeki olanakla yapılır",
+"Hastanede yapılır"
+]
+],
+"i_batan": [
+[
+"Durum",
+"Yapılır",
+"Yapılmaz"
+],
+[
+"Batan cisim",
+"Sabitlenir",
+"Çıkarılmaz"
+],
+[
+"Delici göğüs",
+"Hava almayacak şekilde kapatılır, yarı oturtulur",
+"Su verilmez"
+],
+[
+"Delici karın",
+"Nemli bezle örtülür, sırtüstü yatırılır",
+"Organ içeri sokulmaz"
+],
+[
+"Hepsinde",
+"112, yaşam bulgusu izlenir",
+"Ağızdan bir şey verilmez"
+]
+],
+"i_isirik": [
+[
+"Durum",
+"Yapılacak"
+],
+[
+"Hafif ısırık",
+"5 dakika sabun ve soğuk su"
+],
+[
+"Kuduz şüphesi",
+"15 dakika bol sabunlu su"
+],
+[
+"Sonra",
+"Temiz bezle ört"
+],
+[
+"Aşı",
+"Kuduz ve tetanos için hastane"
+],
+[
+"Yapma",
+"Kesme, sıcak su, turnike"
+]
+],
+"i_tyd": [
+[
+"Özellik",
+"Yetişkin",
+"Çocuk",
+"Bebek"
+],
+[
+"Nasıl basılır?",
+"İki el",
+"Tek el",
+"İki parmak"
+],
+[
+"Derinlik",
+"5 cm",
+"5 cm",
+"4 cm"
+],
+[
+"Göğsün ne kadarı?",
+"1/3",
+"1/3",
+"1/3"
+],
+[
+"Bası / soluk",
+"30 / 2",
+"30 / 2",
+"30 / 2"
+],
+[
+"Hız (dakikada)",
+"100-120",
+"100-120",
+"100-120"
+],
+[
+"Yalnızsan 112",
+"Hemen ara",
+"5 turdan sonra",
+"5 turdan sonra"
+]
+],
+"i_kisi": [
+[
+"İlk yardımcı",
+"Açıklama"
+],
+[
+"Sakindir",
+"Panik hata yaptırır"
+],
+[
+"Önce kendini korur",
+"Yaralanırsan yardım edemezsin"
+],
+[
+"Eldekini kullanır",
+"Çanta taşımak şart değil"
+],
+[
+"İnsanları yönlendirir",
+"Biri 112'yi arar"
+],
+[
+"Yarayı göstermez",
+"Yaralı paniğe kapılır"
+]
+],
+"i_arac": [
+[
+"Durum",
+"Yaralı çıkarılır mı?"
+],
+[
+"Tehlike yok",
+"Hayır, yerinde bekler"
+],
+[
+"Kırık veya az kanama var",
+"Hayır"
+],
+[
+"Solunum yok",
+"Evet, Rentek"
+],
+[
+"Yangın, patlama tehlikesi",
+"Evet, Rentek"
+],
+[
+"İlk iş",
+"Kontağı kapat, el frenini çek"
+]
+],
+"i_ickan": [
+[
+"Şok belirtisi",
+"Yapılacak"
+],
+[
+"Soluk, soğuk, nemli cilt",
+"Üstünü ört"
+],
+[
+"Hızlı ve zayıf nabız",
+"Bacakları 30 cm kaldır"
+],
+[
+"Yüzeysel solunum",
+"Hava yolunu aç"
+],
+[
+"Bilinç bulanması",
+"112'yi ara"
+],
+[
+"Susuzluk",
+"Su verme"
+]
+],
+"i_hava": [
+[
+"Sıra",
+"Yapılacak"
+],
+[
+"1",
+"Bilinci kontrol et"
+],
+[
+"2",
+"Ağız içine bak, cismi çıkar"
+],
+[
+"3",
+"Baş geri, çene yukarı"
+],
+[
+"4",
+"Bak, dinle, hisset"
+],
+[
+"Neden?",
+"Dil geriye kaçıp yolu tıkar"
+]
+],
+"i_yanik": [
+[
+"Derece",
+"Görünüş",
+"İyileşme"
+],
+[
+"1. derece",
+"Kızarık, şiş, ağrılı",
+"Birkaç gün"
+],
+[
+"2. derece",
+"İçi su dolu kabarcık",
+"Haftalar"
+],
+[
+"3. derece",
+"Beyaz veya kara, kuru",
+"Hastanede tedavi"
+],
+[
+"Yapılır",
+"En az 20 dakika su, temiz bez",
+"112"
+],
+[
+"Yapılmaz",
+"Krem, patlatma",
+"—"
+]
+],
+"i_112": [
+[
+"Söyle",
+"Nasıl?"
+],
+[
+"Nerede?",
+"Açık adres, belirgin yer"
+],
+[
+"Ne oldu?",
+"Olayın türü"
+],
+[
+"Kaç kişi?",
+"Sayı ve durum"
+],
+[
+"Ne yaptın?",
+"Yapılan ilk yardım"
+],
+[
+"Kapatma",
+"Görevli “kapatın” diyene kadar bekle"
+]
+],
+"i_zehir": [
+[
+"Yol",
+"İlk iş"
+],
+[
+"Sindirim (en sık)",
+"Kusturma, ağzını çalkala"
+],
+[
+"Solunum (gaz)",
+"Havalandır, dışarı çıkar"
+],
+[
+"Deri",
+"Giysiyi çıkar, bol suyla yıka"
+],
+[
+"Hepsinde",
+"112, gerekirse 114"
+],
+[
+"Gazda",
+"Elektrik düğmesine dokunma"
+]
+],
+"i_kirik": [
+[
+"Konu",
+"Bilgi"
+],
+[
+"Kapalı kırık",
+"Deri sağlam"
+],
+[
+"Açık kırık",
+"Deri açık, mikrop tehlikesi"
+],
+[
+"Tespit",
+"Alt ve üst eklemle birlikte"
+],
+[
+"Yüzük, saat",
+"Hemen çıkar"
+],
+[
+"Ayakkabı",
+"Çıkarma, bağını çöz"
+],
+[
+"Yapma",
+"Düzeltme, çekme, masaj"
+]
+],
+"i_tasima": [
+[
+"Kural",
+"Neden?"
+],
+[
+"Güçlü kişi başta",
+"Ağırlık baş taraftadır"
+],
+[
+"Komutu baştaki verir",
+"Herkes aynı anda kalkar"
+],
+[
+"Dizleri bük, sırt düz",
+"Belin zedelenmez"
+],
+[
+"Ani dönme",
+"Denge bozulur"
+],
+[
+"Eksen düz",
+"Omurilik korunur"
+]
+],
+"i_omurga": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Hareketsiz tut",
+"Kaldırma, yürütme"
+],
+[
+"Baş-boyun-gövde aynı çizgide",
+"Başı çevirme"
+],
+[
+"Tehlikede düz sürükle",
+"Kucaklayıp taşıma"
+],
+[
+"Yanında kal",
+"Yalnız bırakma"
+]
+],
+"i_poz": [
+[
+"Durum",
+"Pozisyon"
+],
+[
+"Bilinç yok, soluk var",
+"Koma (yan yatış)"
+],
+[
+"Göğüs ağrısı, soluk darlığı",
+"Yarı oturur"
+],
+[
+"Şok, bayılma",
+"Sırtüstü, bacaklar 30 cm yukarı"
+],
+[
+"Soluk yok",
+"Sırtüstü, kalp masajı"
+]
+],
+"i_sicak": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Serin yere al",
+"Sıcakta bırakma"
+],
+[
+"Giysiyi çıkar",
+"Koyu veya kalın giydirme"
+],
+[
+"Kol ve bacakları kaldır",
+"Üstünü örtme"
+],
+[
+"Bilinci açıksa tuzlu sıvı ver",
+"Kusturma"
+],
+[
+"En çok etkilenen",
+"Yaşlı, küçük çocuk, hasta"
+]
+],
+"i_sara": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Sert eşyaları uzaklaştır",
+"Tutup bağlama"
+],
+[
+"Başının altına yumuşak şey koy",
+"Çenesini açma"
+],
+[
+"Süreyi izle, bekle",
+"Kolonya, soğan koklatma"
+],
+[
+"Kusarsa yan çevir",
+"Ağzına kaşık sokma"
+]
+],
+"i_donma": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Ilık yere al",
+"Sobaya yaklaştırma"
+],
+[
+"Islak giysiyi değiştir",
+"Karla ovma"
+],
+[
+"Sıcak içecek ver",
+"Masaj yapma"
+],
+[
+"Yavaş ısıt",
+"Kabarcığı patlatma"
+]
+],
+"i_kan": [
+[
+"Damar",
+"Renk",
+"Akış"
+],
+[
+"Atardamar",
+"Açık kırmızı",
+"Kesik kesik fışkırır"
+],
+[
+"Toplardamar",
+"Koyu kırmızı",
+"Taşar gibi, sürekli akar"
+],
+[
+"Kılcal damar",
+"Kırmızı",
+"Sızar, küçük kabarcıklar"
+]
+],
+"i_deger": [
+[
+"Sıra",
+"Yapılacak"
+],
+[
+"1",
+"Güvenlik: kendin ve çevre"
+],
+[
+"2",
+"Bilinç: dokun ve seslen"
+],
+[
+"3",
+"Sert zemin, hava yolunu aç"
+],
+[
+"4",
+"Solunum: bak, dinle, hisset (10 sn)"
+],
+[
+"5",
+"Dolaşım: soluk yoksa kalp masajı"
+],
+[
+"Yaşam bulguları",
+"Bilinç, solunum, dolaşım, ısı, kan basıncı"
+]
+],
+"i_kandur": [
+[
+"Sıra",
+"Yapılacak"
+],
+[
+"1",
+"Temiz bezle doğrudan bastır"
+],
+[
+"2",
+"Durmazsa ikinci bezi üstüne koy"
+],
+[
+"3",
+"Kalp seviyesinin üstüne kaldır"
+],
+[
+"4",
+"Üstteki damara bastır"
+],
+[
+"Son çare",
+"Turnike"
+],
+[
+"Yapma",
+"Kirli kan aksın deme, ilk bezi kaldırma"
+]
+],
+"i_tikan": [
+[
+"Özellik",
+"Kısmi tıkanma",
+"Tam tıkanma"
+],
+[
+"Konuşma",
+"Konuşur",
+"Konuşamaz"
+],
+[
+"Öksürük",
+"Öksürür",
+"Öksüremez"
+],
+[
+"Soluk",
+"Alır",
+"Alamaz, morarır"
+],
+[
+"Yapılacak",
+"Dokunma, öksürt",
+"Sırta vur, karına bas (Heimlich)"
+]
+],
+"i_yontem": [
+[
+"Yöntem",
+"Kime?"
+],
+[
+"Sürükleme",
+"İri, ağır kişi, dar yer"
+],
+[
+"İtfaiyeci (omuzda)",
+"Bilinci kapalı, omurgası sağlam"
+],
+[
+"Altın beşik",
+"Bilinci açık, 2 ilk yardımcı"
+],
+[
+"Önde beşik (kucak)",
+"Çocuk, hafif kişi"
+],
+[
+"Rentek",
+"Araçtaki yaralı"
+],
+[
+"Köprü",
+"En az 3-4 ilk yardımcı"
+]
+],
+"i_elekyan": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Önce akımı kes",
+"Akım varken dokunma"
+],
+[
+"Kuru tahtayla ayır",
+"Metal veya ıslak şey kullanma"
+],
+[
+"Yarayı temiz bezle ört",
+"Su dökme, kabarcık patlatma"
+],
+[
+"Yaşam bulgusuna bak, 112",
+"Yalnız bırakma"
+]
+],
+"i_bilinc": [
+[
+"Durum",
+"Ne demek?"
+],
+[
+"Bayılma",
+"Kısa süreli, beyne az kan gider"
+],
+[
+"Koma",
+"Uzun süreli, uyandırılamaz"
+],
+[
+"Sara",
+"Kasılmalı nöbet"
+],
+[
+"Havale",
+"Kasılma, çocukta çoğunlukla ateşten"
+],
+[
+"Şok",
+"Dolaşım yetmezliği"
+],
+[
+"İnme",
+"Beyin damarı tıkanır veya kanar"
+]
+],
+"i_sistem": [
+[
+"Sistem",
+"Görevi",
+"Parçaları"
+],
+[
+"Sinir",
+"Hepsini yönetir",
+"Beyin, omurilik"
+],
+[
+"Dolaşım",
+"Kanı taşır",
+"Kalp, damar, kan"
+],
+[
+"Solunum",
+"Oksijen alır",
+"Akciğer, soluk borusu"
+],
+[
+"Hareket",
+"Hareket ettirir",
+"Kemik, kas, eklem"
+],
+[
+"Sindirim",
+"Besini parçalar",
+"Mide, bağırsak"
+],
+[
+"Boşaltım",
+"Atığı atar",
+"Böbrek"
+]
+],
+"i_turnike": [
+[
+"Konu",
+"Kural"
+],
+[
+"Ne zaman?",
+"Uzuv kopması, çok yaralı, durmayan kanama"
+],
+[
+"Nereye?",
+"Kol ve uyluk (tek kemik)"
+],
+[
+"Saat",
+"Mutlaka yazılır"
+],
+[
+"Gevşetme",
+"15-20 dakikada bir, 5-10 saniye"
+],
+[
+"Üstü",
+"Örtülmez, görünür kalır"
+],
+[
+"Kopan parça",
+"Yıkanmaz, temiz bez, torba, soğuk"
+]
+],
+"i_cikik": [
+[
+"Özellik",
+"Çıkık",
+"Burkulma"
+],
+[
+"Ne olur?",
+"Eklem ayrılır, ayrı kalır",
+"Bağlar zorlanır"
+],
+[
+"Belirti",
+"Şekil bozuk, hareket yok",
+"Ağrı, şişlik, morarma"
+],
+[
+"Yapılacak",
+"Bulunduğu gibi sabitle",
+"Sar, soğuk koy, yukarı kaldır"
+],
+[
+"Yapılmaz",
+"Yerine oturtma",
+"Masaj, sıcak"
+]
+],
+"i_sokma": [
+[
+"Canlı",
+"Uygulama"
+],
+[
+"Arı, akrep, yılan",
+"Soğuk"
+],
+[
+"Deniz canlısı",
+"Sıcak su"
+],
+[
+"Hepsinde",
+"Hareketsiz tut, yüzük ve saati çıkar"
+],
+[
+"Yapma",
+"Kesme, emme"
+]
+],
+"i_sayi": [
+[
+"Bulgu",
+"Yetişkin normali"
+],
+[
+"Nabız",
+"60-100 (dakikada)"
+],
+[
+"Solunum",
+"12-20 (dakikada)"
+],
+[
+"Vücut ısısı",
+"Yaklaşık 36,5 °C"
+],
+[
+"Çocuk ve bebek",
+"Nabız ve solunum daha hızlı"
+]
+],
+"i_kulak": [
+[
+"Yer",
+"Yapılacak",
+"Yapılmaz"
+],
+[
+"Kulak",
+"Dokunma, tıbbi yardım",
+"Sivri şey, çöp, su"
+],
+[
+"Burun",
+"Öteki deliği kapat, kuvvetli üfle",
+"Kurcalama"
+],
+[
+"Göz (batan)",
+"Gözü kapat, hastane",
+"Çıkarma, ovma"
+]
+],
+"i_oed": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Kuru, düz zeminde kullan",
+"Yağmurda, suda kullanma"
+],
+[
+"Sesli yönergeye uy",
+"Şok anında dokunma"
+],
+[
+"Göğsü kurula",
+"Islak deriye yapıştırma"
+],
+[
+"Şoktan sonra masaja dön",
+"Cihazı bekleyip durma"
+]
+],
+"y_dedek": [
+[
+"Araç",
+"İşi"
+],
+[
+"Dedektör",
+"Isı, duman, alevi algılar"
+],
+[
+"Buton",
+"Elle basılır, alarm verir"
+],
+[
+"Siren",
+"Sesle uyarır"
+],
+[
+"Sprinkler",
+"Tavandan su püskürtür"
+],
+[
+"Yangın dolabı",
+"Sabit, hortumlu söndürme"
+],
+[
+"Yangın tüpü",
+"Taşınabilir söndürme"
+]
+],
+"y_teh": [
+[
+"Tehlike",
+"Neden?"
+],
+[
+"Yüksek sıcaklık",
+"Yakar, soluk yolunu kavurur"
+],
+[
+"Duman, zehirli gaz",
+"En çok öldüren budur"
+],
+[
+"Çökme",
+"Isınan taşıyıcı zayıflar"
+],
+[
+"Patlama",
+"Tüp ve gaz birikimi"
+],
+[
+"Elektrik",
+"Açıkta kalan kablo, su"
+],
+[
+"Tehlike sayılmaz",
+"Donma, kırılma, taşma, genleşme"
+]
+],
+"y_yavas": [
+[
+"Yanma",
+"Örnek ve ipucu"
+],
+[
+"Yavaş",
+"Paslanma: alev, ışık, kor yok"
+],
+[
+"Kendi kendine",
+"Bezir yağlı bez: ısınıp tutuşur"
+],
+[
+"Hızlı",
+"Odun, kömür: alev ve kor"
+],
+[
+"Parlama",
+"Benzin buharı"
+],
+[
+"Patlama",
+"Sıkışan gaz"
+]
+],
+"y_itfaiye": [
+[
+"İtfaiyenin işi",
+"Değildir"
+],
+[
+"Yangın söndürmek",
+"Çevre düzenlemek"
+],
+[
+"Kurtarma, su baskını",
+"Park sulamak"
+],
+[
+"Orman yangınına destek",
+"Depo yeri belirlemek (imar)"
+],
+[
+"Yanıcı depoları denetlemek",
+"—"
+],
+[
+"Numaralar",
+"112 acil, 187 doğalgaz, 186 elektrik"
+]
+],
+"y_ekip": [
+[
+"Ekip",
+"Görevi"
+],
+[
+"Söndürme",
+"Yangına ilk müdahale"
+],
+[
+"Kurtarma",
+"Arama ve kurtarma"
+],
+[
+"Koruma",
+"Eşyayı ve düzeni korur"
+],
+[
+"İlkyardım",
+"Yaralıya ilk müdahale"
+],
+[
+"Böyle ekip yok",
+"Onarım, bakım, elektrik, teknik"
+]
+],
+"y_su": [
+[
+"Yangın",
+"Su kullanılır mı?"
+],
+[
+"Katı, orman (A)",
+"Evet, en iyisi"
+],
+[
+"Akaryakıt (B)",
+"Hayır, yangını yayar"
+],
+[
+"Metal (D)",
+"Hayır, patlar"
+],
+[
+"Elektrik",
+"Hayır, çarpar"
+],
+[
+"Suyun iyi yanı",
+"Ucuz, bol, soğutur"
+],
+[
+"Suyun kötü yanı",
+"Donar, paslandırır, iletir"
+]
+],
+"y_ucgen": [
+[
+"Yanmanın ögesi",
+"Kaldırınca"
+],
+[
+"Isı",
+"Soğutma (su)"
+],
+[
+"Oksijen",
+"Boğma (köpük, kum)"
+],
+[
+"Yanıcı madde",
+"Yakıtı giderme (vanayı kapat)"
+],
+[
+"Yanma",
+"Üçünün tepkimesi"
+],
+[
+"Yangın",
+"Kontrolden çıkmış yanma"
+]
+],
+"y_tahliye": [
+[
+"Kavram",
+"Anlamı"
+],
+[
+"Tahliye",
+"Binayı düzenli boşaltma"
+],
+[
+"Kurtarma",
+"Çıkamayanı çıkarma"
+],
+[
+"Kullanılır",
+"Merdiven, yangın kapısı, acil çıkış"
+],
+[
+"Kullanılmaz",
+"Asansör"
+]
+],
+"y_afet": [
+[
+"Olay",
+"Ne kayar, ne taşar?"
+],
+[
+"Çığ",
+"Kar"
+],
+[
+"Heyelan",
+"Toprak, kaya"
+],
+[
+"Sel",
+"Su"
+],
+[
+"Tsunami",
+"Deniz"
+],
+[
+"Erozyon",
+"Toprak yavaşça aşınır"
+],
+[
+"Afet",
+"Hepsinin genel adı"
+]
+],
+"y_kopuk": [
+[
+"Soru",
+"Cevap"
+],
+[
+"İçinde ne var?",
+"Su, hava, deterjan"
+],
+[
+"Nerede?",
+"Sıvı yangını (B sınıfı)"
+],
+[
+"Ne yapar?",
+"Örter, havayı keser, soğutur"
+],
+[
+"Neden en iyi?",
+"Yeniden tutuşmayı önler"
+],
+[
+"Kullanılmaz",
+"Elektrik"
+]
+],
+"y_sinif": [
+[
+"Sınıf",
+"Yanan madde"
+],
+[
+"A",
+"Katı: odun, kâğıt, kumaş, kömür"
+],
+[
+"B",
+"Sıvı: benzin, tiner, makine yağı"
+],
+[
+"C",
+"Gaz: LPG, doğalgaz, hidrojen"
+],
+[
+"D",
+"Metal: alüminyum, magnezyum"
+],
+[
+"F",
+"Pişirme yağları"
+],
+[
+"E",
+"Türk Standartlarında yoktur"
+]
+],
+"y_gaz": [
+[
+"Özellik",
+"LPG",
+"Doğalgaz"
+],
+[
+"İçinde",
+"Propan, bütan",
+"Metan"
+],
+[
+"Havaya göre",
+"Ağır",
+"Hafif"
+],
+[
+"Birikir",
+"Yerde",
+"Tavanda"
+],
+[
+"Dedektör",
+"Zemine yakın",
+"Tavana yakın"
+],
+[
+"Kaçakta",
+"Vanayı kapat, tabandan süpür",
+"Vanayı kapat, pencereyi aç"
+]
+],
+"y_asama": [
+[
+"Sıra",
+"Oluşum",
+"Yangının evresi"
+],
+[
+"1",
+"Koku",
+"Başlangıç"
+],
+[
+"2",
+"Duman",
+"Gelişme"
+],
+[
+"3",
+"Alev",
+"Tam yanma (denge)"
+],
+[
+"4",
+"—",
+"Sönme"
+]
+],
+"y_urun": [
+[
+"Yanma ürünüdür",
+"Değildir"
+],
+[
+"Alev, ışık",
+"Asit"
+],
+[
+"Isı",
+"Doğalgaz (yanıcı madde)"
+],
+[
+"Duman, kül",
+"Oksijen (yakıcı)"
+],
+[
+"Zehirli gaz",
+"—"
+]
+],
+"y_cihaz": [
+[
+"Konu",
+"Sayı"
+],
+[
+"Asma yüksekliği",
+"En fazla 90 cm"
+],
+[
+"Genel kontrol",
+"Yılda 1"
+],
+[
+"Dolgu yenileme",
+"4 yılda 1"
+],
+[
+"Tatbikat",
+"Yılda en az 1"
+],
+[
+"Manometre",
+"Basınç, ibre yeşilde"
+]
+],
+"y_gazli": [
+[
+"Yer veya konu",
+"Söndürücü"
+],
+[
+"Bilgi işlem, santral",
+"Gazlı (halokarbon, CO2)"
+],
+[
+"Neden?",
+"İz bırakmaz, cihazı bozmaz"
+],
+[
+"Metal yangını",
+"D tozu"
+],
+[
+"A, B, C sınıfı",
+"Kuru kimyevi toz"
+],
+[
+"Tüpün itici gazı",
+"Azot"
+]
+],
+"y_sebep": [
+[
+"Neden",
+"Örnek"
+],
+[
+"İhmal",
+"Söndürülmeyen mangal, izmarit"
+],
+[
+"Sıçrama",
+"Kaynak çapağı"
+],
+[
+"Sabotaj, kundaklama",
+"Bilerek yakmak"
+],
+[
+"Bilgisizlik, kaza",
+"Yanlış kullanım"
+],
+[
+"Doğa olayı",
+"Yıldırım"
+],
+[
+"Neden değil, önlem",
+"Paratoner, sigorta"
+]
+],
+"m_kaynak": [
+[
+"Kaynak",
+"Madde"
+],
+[
+"Haşhaş",
+"Afyon, morfin, eroin, kodein"
+],
+[
+"Hint keneviri",
+"Esrar, likit esrar"
+],
+[
+"Koka yaprağı",
+"Kokain, crack"
+],
+[
+"Peyote kaktüsü",
+"Meskalin"
+],
+[
+"Laboratuvar",
+"LSD, captagon, ecstasy, metamfetamin"
+]
+],
+"m_tanim": [
+[
+"Uyuşturucu ölçütü",
+"Ölçüt değil"
+],
+[
+"Sinir sistemini etkiler",
+"Ucuz olması"
+],
+[
+"Fiziksel, ruhsal bağımlılık",
+"Yaşlanmayı geciktirme"
+],
+[
+"Sağlığa zarar",
+"—"
+],
+[
+"Topluma zarar",
+"—"
+],
+[
+"Başlama nedeni",
+"Merak, özenme, arkadaş ısrarı"
+]
+],
+"m_sinif": [
+[
+"Grup",
+"Maddeler"
+],
+[
+"Yavaşlatan (uyuşturan)",
+"Afyon, morfin, eroin, kodein, metadon, barbitürat"
+],
+[
+"Uyaran (hızlandıran)",
+"Kokain, amfetamin, metamfetamin, captagon, ecstasy"
+],
+[
+"Bozan (hayal gösteren)",
+"LSD, esrar, meskalin, bonzai"
+]
+],
+"m_yardim": [
+[
+"Merkez",
+"Kime, ne için?"
+],
+[
+"AMATEM",
+"Yetişkin bağımlı tedavisi"
+],
+[
+"ÇEMATEM",
+"Çocuk ve ergen tedavisi"
+],
+[
+"YEDAM",
+"Yeşilay danışma merkezi"
+],
+[
+"ALO 191",
+"Uyuşturucu danışma hattı"
+],
+[
+"KADES",
+"Kadına şiddet, bağımlılık değil"
+]
+],
+"m_sokak": [
+[
+"Madde",
+"Sokak adları"
+],
+[
+"Esrar",
+"Ot, cigara, kubar, papara"
+],
+[
+"Eroin",
+"Beyaz, peynir, toz"
+],
+[
+"Metamfetamin",
+"Ateş, buz, kristal, met"
+],
+[
+"Çarşaf",
+"Maddeyi kâğıda sarmak"
+]
+],
+"m_belirti": [
+[
+"Belirti",
+"Örnek"
+],
+[
+"Fiziksel (bedende)",
+"Terleme, titreme, kilo kaybı"
+],
+[
+"Davranışsal (yaptığı)",
+"Yalan, hırsızlık, evden uzaklaşma"
+],
+[
+"Psikolojik (ruhta)",
+"Ani kişilik değişimi, kaygı"
+],
+[
+"Göz bebeği büyür",
+"LSD, kokain"
+],
+[
+"Göz bebeği küçülür",
+"Eroin"
+]
 ]
 }
 }
