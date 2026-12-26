@@ -3150,6 +3150,914 @@
 "5,56 mm",
 "Tüfek fişeği"
 ]
+],
+"h_yetki": [
+[
+"Özel güvenlik yapar",
+"Kolluk veya yargı yapar"
+],
+[
+"Kimlik sorar",
+"Kimlik tespiti"
+],
+[
+"Cihazla arar",
+"Elle üst araması"
+],
+[
+"Yakalar ve teslim eder",
+"Gözaltı, tutuklama"
+],
+[
+"Delili korur",
+"Delil toplar, inceler"
+],
+[
+"Suçu kolluğa bildirir",
+"İfade alır, soruşturur"
+]
+],
+"h_silah": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Silah kimin?",
+"Kurumun"
+],
+[
+"Eve götürülür mü?",
+"Hayır, istisnası yok"
+],
+[
+"Şirket silah alır mı?",
+"Kural olarak hayır"
+],
+[
+"Şirkete istisna",
+"Para ve değerli eşya nakli, geçici koruma"
+],
+[
+"Eğitim silahı kime?",
+"Eğitim kurumuna"
+]
+],
+"h_sart": [
+[
+"Şart",
+"Silahsız",
+"Silahlı"
+],
+[
+"Yaş",
+"18",
+"21"
+],
+[
+"Okul",
+"Ortaokul (8 yıl)",
+"Lise veya dengi"
+],
+[
+"Vatandaşlık",
+"Gerekir",
+"Gerekir"
+],
+[
+"Sağlık",
+"Gerekir",
+"Gerekir"
+],
+[
+"Güvenlik soruşturması",
+"Olumlu",
+"Olumlu"
+],
+[
+"Temel eğitim",
+"Tamamlanır",
+"Tamamlanır"
+]
+],
+"h_kom": [
+[
+"Soru",
+"Cevap"
+],
+[
+"Başkan",
+"Valinin görevlendirdiği vali yardımcısı"
+],
+[
+"Üyeler",
+"Emniyet, jandarma, ticaret odası, sanayi odası"
+],
+[
+"Başvuran temsilcisi",
+"Oy hakkıyla katılır"
+],
+[
+"Karar",
+"Oy çokluğu, çekimser yok"
+],
+[
+"Eşitlik",
+"Başkanın tarafı kazanır"
+],
+[
+"İmza",
+"Başkan ve üyeler birlikte"
+]
+],
+"h_is": [
+[
+"Durum",
+"Kim feshedebilir?"
+],
+[
+"Hayati tehlike, hakaret",
+"İşçi"
+],
+[
+"Ücretin ödenmemesi",
+"İşçi"
+],
+[
+"İşin 1 haftadan uzun durması",
+"İşçi"
+],
+[
+"Hatırlatılan görevi yapmamakta ısrar",
+"İşveren"
+],
+[
+"Üst üste 2 iş günü gelmemek",
+"İşveren"
+]
+],
+"h_yaptirim": [
+[
+"Fiil",
+"Yaptırım"
+],
+[
+"Kimliğini kullandırmak",
+"İdari para cezası + iptal"
+],
+[
+"Suçu bildirmemek",
+"1 yıl görev alamaz"
+],
+[
+"Greve katılmak",
+"6 ay görev alamaz"
+],
+[
+"Silahı alan dışında kullanmak",
+"İptal, bir daha çalışamaz"
+],
+[
+"Üniformayla gösteriye katılmak",
+"İptal, bir daha çalışamaz"
+],
+[
+"Kolluğa direnmek",
+"İptal, bir daha çalışamaz"
+]
+],
+"h_izin": [
+[
+"Başvuruda yazılır",
+"Yazılmaz"
+],
+[
+"Hizmetin konusu",
+"Çalışma saati"
+],
+[
+"Hizmetin nasıl verileceği",
+"Ücret"
+],
+[
+"En çok kaç görevli",
+"Hizmetin maliyeti"
+],
+[
+"Silah ve teçhizatın miktarı, niteliği",
+"Görevlinin adli sicili"
+]
+],
+"h_engel": [
+[
+"Soruşturma bile engel",
+"Mahkûmiyet engel"
+],
+[
+"Anayasal düzene karşı suçlar",
+"Dolandırıcılık"
+],
+[
+"Özel hayata karşı suçlar",
+"Güveni kötüye kullanma"
+],
+[
+"Cinsel suçlar",
+"Hileli iflas"
+],
+[
+"Uyuşturucu suçları",
+"Sahtecilik, irtikap, kaçakçılık"
+]
+],
+"h_olay": [
+[
+"Yap",
+"Yapma"
+],
+[
+"Suçun devamını önle",
+"Delili inceleme"
+],
+[
+"Olay yerini kapat",
+"Delile dokunma"
+],
+[
+"Şüpheliyi yakala",
+"İfade alma"
+],
+[
+"Kolluğa derhâl haber ver",
+"Soruşturma yapma"
+],
+[
+"Teslim et",
+"Şüpheli paketi oynatma"
+]
+],
+"h_silahli": [
+[
+"Silahlı görev yasak",
+"Silahlı görev yapılabilir"
+],
+[
+"Okul, üniversite",
+"Banka"
+],
+[
+"Hastane",
+"Kişi koruma"
+],
+[
+"Talih oyunu işletmesi",
+"Para ve değerli eşya nakli"
+],
+[
+"İçkili yer",
+"Enerji tesisi"
+],
+[
+"Özel toplantı, spor, konser",
+"Organize sanayi bölgesi"
+]
+],
+"h_elle": [
+[
+"Yer",
+"Arama nasıl?",
+"Dayanak"
+],
+[
+"Her görev alanı",
+"Kapı, dedektör, X-ray",
+"5188 m.7"
+],
+[
+"Spor alanı",
+"Kolluk gözetiminde elle",
+"6222"
+],
+[
+"AVM, okul, terminal",
+"Elle arama yok",
+"5188 m.7"
+]
+],
+"h_kolluk": [
+[
+"Genel kolluk",
+"Özel kolluk",
+"Kolluk değil"
+],
+[
+"Polis",
+"Belediye zabıtası",
+"Özel güvenlik"
+],
+[
+"Jandarma",
+"Orman muhafaza",
+"MİT"
+],
+[
+"Sahil güvenlik",
+"Gümrük muhafaza",
+"—"
+],
+[
+"—",
+"Köy ve kır bekçisi",
+"—"
+]
+],
+"h_tarih": [
+[
+"Yıl",
+"Kanun"
+],
+[
+"1981",
+"2495 sayılı Kanun (ilk düzenleme)"
+],
+[
+"2004",
+"5188 sayılı Kanun (bugünkü)"
+],
+[
+"Amaç",
+"Kamu güvenliğini tamamlamak"
+]
+],
+"h_afet": [
+[
+"Durum",
+"Konuta girilir mi?"
+],
+[
+"Yangın, deprem",
+"Evet"
+],
+[
+"İçeriden imdat çağrısı",
+"Evet"
+],
+[
+"Dinlenmek için",
+"Hayır"
+],
+[
+"Merak, şüphe",
+"Hayır"
+]
+],
+"h_bildirim": [
+[
+"Ne?",
+"Nereye?",
+"Süre"
+],
+[
+"Göreve başlama",
+"Valilik",
+"15 gün"
+],
+[
+"Görevden ayrılma",
+"Valilik",
+"15 gün"
+],
+[
+"Kimlik kartı",
+"Valilik verir",
+"—"
+],
+[
+"Suç",
+"Genel kolluk",
+"Derhâl"
+]
+],
+"h_gecici": [
+[
+"Konu",
+"Süre veya makam"
+],
+[
+"İzni veren",
+"Valilik, komisyon kararı aranmaz"
+],
+[
+"Başvuru",
+"Etkinlikten en az 48 saat önce"
+],
+[
+"Sonuç",
+"En geç 24 saat önce bildirilir"
+],
+[
+"Kapsam",
+"Konser, toplantı, değerli eşya nakli"
+],
+[
+"Hizmet bildirimi",
+"Başladığı gün, mesai bitimine kadar"
+]
+],
+"h_egitim": [
+[
+"Konu",
+"Cevap"
+],
+[
+"Sertifika",
+"5 yıl geçerli"
+],
+[
+"Yenileme eğitimi",
+"En az 60 ders saati"
+],
+[
+"Temel eğitim",
+"En az 120 ders saati"
+],
+[
+"Kimlikte 5 yıl",
+"Sınav tarihinden başlar"
+],
+[
+"Eğitim verebilir",
+"İçişleri Bakanlığı, izinli kurumlar, üniversiteler"
+],
+[
+"Veremez",
+"MEB özel okulu, özel hoca, kurs"
+]
+],
+"h_sirket": [
+[
+"Belge",
+"Kim verir?"
+],
+[
+"Şirket faaliyet izni",
+"İçişleri Bakanlığı"
+],
+[
+"Eğitim kurumu izni",
+"İçişleri Bakanlığı"
+],
+[
+"Alarm izleme merkezi yeterliliği",
+"Valilik"
+],
+[
+"Özel güvenlik izni ve kimlik",
+"Valilik"
+],
+[
+"Yönetici eksiği",
+"2 ay içinde giderilir"
+]
+],
+"h_sorumlu": [
+[
+"Konu",
+"Cevap"
+],
+[
+"Kaç kişide zorunlu?",
+"15 ve üzeri"
+],
+[
+"Başka nerede?",
+"Şirket şubelerinde"
+],
+[
+"Öğrenim",
+"En az önlisans"
+],
+[
+"Kıyafet",
+"Sivil giyme zorunluluğu yok"
+],
+[
+"Şirket merkezi, eğitim kurumu",
+"Yönetici bulunur"
+]
+],
+"h_sigorta": [
+[
+"Kim yaptırır?",
+"Kim yaptırmaz?"
+],
+[
+"Özel güvenlik şirketi",
+"Kamu kurum ve kuruluşu"
+],
+[
+"Özel hukuk tüzel kişisi, banka",
+"—"
+],
+[
+"Görevli çalıştıran gerçek kişi",
+"—"
+]
+],
+"h_mut": [
+[
+"İlke",
+"Anlamı"
+],
+[
+"Mütekabiliyet",
+"Karşılıklılık: sen bana, ben sana"
+],
+[
+"Mülkilik",
+"Kanun ülke sınırında uygulanır"
+],
+[
+"Şahsilik",
+"Kanun vatandaşa uygulanır"
+],
+[
+"Koruma",
+"Devlet kendine karşı suçu cezalandırır"
+],
+[
+"Evrensellik",
+"Bazı suçlar her yerde yargılanır"
+]
+],
+"h_denetim": [
+[
+"Konu",
+"Kural"
+],
+[
+"Kim denetler?",
+"İçişleri Bakanlığı ve valilik"
+],
+[
+"Ne zaman?",
+"Her zaman"
+],
+[
+"Haber verilir mi?",
+"Gerekmez"
+],
+[
+"Ek tedbiri almayan",
+"İdari para cezası"
+]
+],
+"h_belge": [
+[
+"Görev",
+"Taşınan belgeler"
+],
+[
+"Silahsız",
+"Kimlik kartı"
+],
+[
+"Silahlı",
+"Kimlik kartı + silah belgesi"
+],
+[
+"Kişi koruma",
+"Kimlik kartı + silah belgesi + görev belgesi"
+],
+[
+"Değerli eşya nakli",
+"Kimlik kartı + silah belgesi + görev belgesi"
+]
+],
+"h_alan": [
+[
+"Görev",
+"Görev alanı"
+],
+[
+"Bina, tesis",
+"İzin verilen alan"
+],
+[
+"Değerli eşya nakli",
+"Güzergâhın tamamı"
+],
+[
+"Kişi koruma, kişi yanında",
+"Bütün ülke"
+],
+[
+"Kişi koruma, kişi yanında değil",
+"İzin verilen il"
+],
+[
+"Görev alanı dışında",
+"Yetki yok, sıradan vatandaş"
+]
+],
+"h_kimlik": [
+[
+"Kimlik sorulur",
+"Sorulmaz"
+],
+[
+"Konser, toplantı, spor",
+"Park ve bahçe"
+],
+[
+"Sahne gösterisi",
+"Sokak"
+],
+[
+"Düğün, cenaze",
+"Afette girilen konut"
+],
+[
+"Havalimanı, gar, terminal",
+"Olay yeri (delil koruma)"
+]
+],
+"h_emanet": [
+[
+"Eşya",
+"Ne yapılır?"
+],
+[
+"Suç eşyası, delil",
+"Emanete al, kolluğa bildir ve teslim et"
+],
+[
+"Tehlikeli eşya",
+"Emanete al"
+],
+[
+"Bulunan eşya",
+"Emanete al, sahibine tutanakla ver"
+],
+[
+"Ruhsatlı silah",
+"Emanete alınmaz, kişi içeri sokulmaz"
+]
+],
+"h_yillik": [
+[
+"Çalışma süresi",
+"Yıllık izin"
+],
+[
+"1 yıldan az",
+"Hak yok"
+],
+[
+"1-5 yıl",
+"En az 14 gün"
+],
+[
+"5-15 yıl",
+"En az 20 gün"
+],
+[
+"15 yıl ve üstü",
+"En az 26 gün"
+],
+[
+"Bölünürse",
+"Bir parça en az 10 gün"
+],
+[
+"Fazla mesai",
+"%50 zamlı"
+]
+],
+"h_kiyafet": [
+[
+"Konu",
+"Kural"
+],
+[
+"Üniformada logo",
+"Bulunur"
+],
+[
+"Polise benzerlik",
+"Yasak"
+],
+[
+"Şirket üniformasının onayı",
+"İçişleri Bakanlığı"
+],
+[
+"Sivil kıyafet izni",
+"Özel güvenlik komisyonu"
+]
+],
+"h_yasak": [
+[
+"Madde",
+"Yasak",
+"Kime?"
+],
+[
+"m.16",
+"Başka işte çalıştırma",
+"İşverene"
+],
+[
+"m.17",
+"Greve katılma",
+"Görevliye"
+],
+[
+"m.18",
+"Lokavtta uzaklaştırma",
+"İşverene"
+]
+],
+"h_yakala": [
+[
+"Dayanak",
+"Kim yakalanır?"
+],
+[
+"CMK m.90",
+"Suçüstündeki kişi (herkes yakalar)"
+],
+[
+"CMK m.168",
+"Olay yerindeki tedbire direnen"
+],
+[
+"5188 m.7",
+"Hakkında yakalama emri olan"
+],
+[
+"5188 m.7",
+"Tehlikeden korunacak kişi"
+],
+[
+"Sonrası",
+"Derhâl genel kolluğa teslim"
+]
+],
+"h_kelepce": [
+[
+"Takılabilir",
+"Takılmaz"
+],
+[
+"Kendine zarar veren",
+"Bağıran"
+],
+[
+"Başkasına zarar veren",
+"Hakaret eden"
+],
+[
+"Kaçma belirtisi olan",
+"Çocuk"
+],
+[
+"Süren şiddet",
+"Mağdur"
+]
+],
+"h_zor": [
+[
+"Aşama",
+"Örnek"
+],
+[
+"1. Uyarı",
+"Sözle durdurma"
+],
+[
+"2. Bedeni kuvvet",
+"Tutma, uzaklaştırma"
+],
+[
+"3. Maddi güç",
+"Cop, kelepçe"
+],
+[
+"4. Silah",
+"En son çare"
+],
+[
+"Üç şart",
+"Zorunlu, orantılı, kanuna uygun"
+]
+],
+"h_kamu": [
+[
+"Durum",
+"Nasıl cezalandırılır?"
+],
+[
+"Görevli, görevi içinde suç işler",
+"Kamu görevlisi gibi"
+],
+[
+"Görevliye görevi yüzünden suç işlenir",
+"Kamu görevlisine karşı işlenmiş gibi"
+]
+],
+"h_arama": [
+[
+"Özellik",
+"Önleme araması",
+"Adli arama"
+],
+[
+"Ne zaman?",
+"Suç işlenmeden",
+"Suç şüphesi doğunca"
+],
+[
+"Nerede?",
+"Kamuya açık yer",
+"Konut ve iş yeri dahil"
+],
+[
+"Konutta",
+"Yapılamaz",
+"Hâkim kararı veya savcı emriyle"
+]
+],
+"h_emir": [
+[
+"Emir",
+"Ne yapılır?"
+],
+[
+"Acil durumda sözlü emir",
+"Hemen yapılır"
+],
+[
+"Konutta, iş yerinde arama",
+"Yazılı istenir"
+],
+[
+"Kanuna aykırı görülen",
+"Yazılı istenir"
+],
+[
+"Konusu suç olan",
+"Yazılı da olsa yapılmaz"
+]
+],
+"h_hak": [
+[
+"Kişi hakları",
+"Sosyal ve ekonomik haklar",
+"Siyasi haklar"
+],
+[
+"Kişi dokunulmazlığı",
+"Çalışma ve sözleşme",
+"Dilekçe"
+],
+[
+"Özel hayatın gizliliği",
+"Eğitim",
+"Seçme, seçilme"
+],
+[
+"Haberleşme",
+"Sendika",
+"Kamu hizmetine girme"
+],
+[
+"Kişi özgürlüğü (m.19)",
+"Sağlık",
+"Siyasi parti"
+]
+],
+"h_kontrol": [
+[
+"Durum",
+"Yapılacak"
+],
+[
+"Kontrolü reddeder",
+"İçeri alma"
+],
+[
+"Israr eder, olay çıkarır",
+"Kolluğu çağır"
+],
+[
+"X-ray'de silah görülür",
+"Bandı durdur, ruhsat sor"
+],
+[
+"Yapılmaz",
+"Elle arama, çantayı zorla açma"
+]
 ]
 }
 }
