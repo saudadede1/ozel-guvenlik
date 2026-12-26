@@ -1,6 +1,6 @@
 // Bütün dosyaları telefona kaydeder; uygulama internetsiz de açılır.
 // Dosyalar değişince V de değişmeli: telefon yeni sürümü o zaman indirir.
-const ON="ozel-guvenlik-",V=ON+"b9cdca24ca";
+const ON="ozel-guvenlik-",V=ON+"a6ade30526";
 const FILES=[
  "./",
  "cizim.js",
