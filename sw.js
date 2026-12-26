@@ -1,6 +1,6 @@
 // Bütün dosyaları telefona kaydeder; uygulama internetsiz de açılır.
 // Dosyalar değişince V de değişmeli: telefon yeni sürümü o zaman indirir.
-const ON="ozel-guvenlik-",V=ON+"a6ade30526";
+const ON="ozel-guvenlik-",V=ON+"106457c1e2";
 const FILES=[
  "./",
  "cizim.js",
@@ -62,6 +62,7 @@ const FILES=[
  "icon-m512.png",
  "manifest.webmanifest",
  "notlar.json",
+ "sema.js",
  "sorular.json"
 ];
 const doldur=async()=>{const c=await caches.open(V);const var_=new Set((await c.keys()).map(r=>r.url));await Promise.all(FILES.filter(f=>!var_.has(new URL(f,registration.scope).href)).map(async f=>{const r=await fetch(new Request(f,{cache:"no-cache"}));if(!r.ok)throw new Error(f);await c.put(new URL(f,registration.scope).href,r)}))};

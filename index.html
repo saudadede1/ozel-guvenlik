@@ -126,6 +126,25 @@ input[type=search]{width:100%;height:50px;font-size:17px;border-radius:25px;bord
 .sl-svg .kl{fill:none;stroke:light-dark(#39434f,#8fa1b5);stroke-width:5;stroke-linecap:round}.sl-svg .k6{stroke-width:11}.sl-svg text.tx{fill:var(--ink);font-weight:600;font-size:14px}.sl-svg text.k{font-weight:500;font-size:13px;fill:var(--mut)}.sl-svg text.b{font-size:26px;font-weight:700}
 .lg{margin:10px 0 0;padding:0;list-style:none;font-size:15.5px;line-height:1.4}.lg li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding-block:5px}.lg i{font-style:normal;font-weight:700;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--no);color:var(--bg);font-size:14px}.lg .d i{background:var(--ok)}.lg .n i{background:var(--opt)}
 .kb{background:var(--pale);border-radius:14px;padding:16px;margin-top:22px}.kb p+p{margin-top:12px}.kb strong{display:block;color:var(--opt)}.sahne svg+small{display:block;margin:-2px 0 10px}
+/* şemalar */
+.sm-{display:grid;gap:10px;margin:12px 0 14px}.sg{background:var(--bg);border-radius:12px;padding:12px 12px 10px;border-top:4px solid var(--opt)}.sg.sd{border-color:var(--ok)}.sg.sy{border-color:var(--no)}
+.sg h4{margin:0 0 8px;font-size:16px;line-height:1.25;color:var(--opt)}.sd h4{color:var(--ok)}.sy h4{color:var(--no)}
+.sg ul,.sg ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.sg li{padding:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;font-size:15px;line-height:1.3;min-width:0}
+.sg svg{width:40px;height:40px;fill:none;stroke:var(--opt);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.sd svg{stroke:var(--ok)}.sy svg{stroke:var(--no)}.sg span{overflow-wrap:anywhere}
+.sg li>b{font:700 27px/40px "Barlow Semi Condensed",Barlow,sans-serif;color:var(--opt);white-space:nowrap}.sg li>b.u{font-size:22px}.sd li>b{color:var(--ok)}.sy li>b{color:var(--no)}
+.sa ol{grid-template-columns:minmax(0,1fr);gap:0;counter-reset:s}.sa li{flex-direction:row;text-align:start;gap:12px;padding-block:7px;position:relative;counter-increment:s}.sa li+li::before{content:"";position:absolute;inset-inline-start:19px;top:-5px;height:10px;border-inline-start:2px solid var(--opt)}.sa li>svg,.sa li>b{flex:none}.sa li>b{min-width:40px;text-align:center}.sa li>span{flex:1}.sa li::after{content:counter(s);font-weight:700;color:var(--mut)}
+@media(min-width:560px){.sg ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ac dl .sen{background:var(--pale);border-radius:12px;padding:12px;border-inline-start:4px solid var(--no)}.sen dd b{display:block;color:var(--no)}.bnz{width:100%;margin-top:20px}
+/* ateşleme döngüsü */
+.dgy{min-height:4.4em;margin:8px 0 10px}.dgy strong{display:block;color:var(--opt)}.dgb{display:grid;grid-template-columns:auto 1fr auto;gap:10px}.dgi svg{transform:scaleX(-1)}
+.dg g{transition:transform .7s ease,opacity .3s}.d-ho{transform-origin:338px 127px;transform:rotate(42deg)}.d-te{transform-origin:206px 142px}.d-ya{transform-origin:198px 114px}.d-al,.d-pa{opacity:0}
+.dg:is([data-n="1"],[data-n="2"],[data-n="3"]) .d-ho{transform:none}.dg:is([data-n="1"],[data-n="2"],[data-n="3"],[data-n="4"],[data-n="5"],[data-n="6"]) .d-te{transform:rotate(-14deg)}
+.dg:is([data-n="2"],[data-n="3"]) .d-ig{transform:translateX(-7px)}.dg[data-n="2"] .d-al{opacity:1}
+.dg:is([data-n="3"],[data-n="4"],[data-n="5"],[data-n="6"]) .d-ce{transform:translateX(-196px)}.dg:is([data-n="4"],[data-n="5"],[data-n="6"]) .d-ce{opacity:0}.dg[data-n="3"] .d-pa{opacity:1}
+.dg:is([data-n="4"],[data-n="5"]) .d-su{transform:translateX(56px)}.dg:is([data-n="4"],[data-n="5"]) .d-ya{transform:scaleX(.59)}.dg:is([data-n="4"],[data-n="5"]) .d-ho{transform:rotate(58deg)}
+.dg[data-n="4"] .d-ko{transform:translateX(52px)}.dg:is([data-n="5"],[data-n="6"]) .d-ko{transform:translate(60px,-52px)}.dg[data-n="6"] .d-ko{opacity:0}
+.d-ye{transform:translate(254px,142px) rotate(15deg)}.dg[data-n="6"] .d-ye{transform:translate(209px,88.5px)}.d-my{transform-origin:27px 128px}.dg[data-n="6"] .d-my{transform:scaleY(1.45)}.dg[data-n="6"] .d-mg{transform:translateY(-17px)}
+@media(prefers-reduced-motion:reduce){.dg g{transition:none}}
 </style>
 </head>
 <body>
@@ -138,6 +157,7 @@ input[type=search]{width:100%;height:50px;font-size:17px;border-radius:25px;bord
 <dialog id="dlg"></dialog>
 <dialog id="buyuk"><div></div><button class="btn" data-x="kapat" style="margin-top:8px">Kapat</button></dialog>
 <script src="cizim.js"></script>
+<script src="sema.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),ana=$('ana'),dlg=$('dlg');
@@ -145,7 +165,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const KONU={hukuk:'Özel güvenlik hukuku',guv:'Güvenlik tedbirleri',cihaz:'Güvenlik sistemleri ve cihazlar',ilk:'İlk yardım',yan:'Yangın ve doğal afetler',madde:'Uyuşturucu madde bilgisi',ilet:'Etkili iletişim',kal:'Kalabalık yönetimi',kor:'Kişi koruma',kol:'Genel kolluk ile ilişkiler',silah:'Silah bilgisi'};
 const H='ABCDE',IK={geri:'<path d="M15 5l-7 7 7 7"/>',nav:'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',yer:'<path d="M6 3h12v18l-6-4.500L6 21z"/>'};
 const ic=(n,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${IK[n]}</svg>`;
-let NT={},TR={},QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
+let NT={},TR={},SM={},QL=[],Q={},FG={},SN=[],tab='deneme',R=null,sonucId=null,konu=null,ara='',araN=30,filtre='kalan',acik=false;
 // ---- kayıt: a yanıtlar {anahtar:[şık,doğru,zaman]}, f işaretler {anahtar:[1/0,zaman]}, r denemeler
 const LS='ogs1';let S={a:{},f:{},r:{},o:null};
 const oku=()=>{try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.a)S={a:v.a,f:v.f||{},r:v.r||{},o:v.o||null}}catch(e){}};
@@ -208,9 +228,14 @@ const liste=(L,n)=>L.slice(0,n).map((q,i)=>{const a=A(q.i);return `<button class
 const kucuk=s=>s.toLocaleLowerCase('tr');
 const bul=()=>{const w=kucuk(ara).split(/\s+/).filter(Boolean);return w.length&&ara.trim().length>1?QL.filter(q=>!q.s&&w.every(x=>q.z.includes(x))):[]};
 const araHtml=()=>{const L=bul();return ara.trim().length>1?`<p class="sm" style="margin:12px 0 4px">${L.length} soru bulundu</p>`+liste(L,araN):''};
+function yanlisHtml(){
+  const Y=sec(QL.filter(q=>!q.s),'yanlis'),K={},G={};for(const q of Y){K[q.t]=(K[q.t]||0)+1;G[q.k]=(G[q.k]||0)+1}
+  const s=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]),g=s(G).filter(x=>x[1]>1).slice(0,5);
+  return (g.length?`<section class="sec"><h2>En çok takıldığın bilgiler</h2>${g.map(([k,n])=>`<button class="tp" data-x="kartY" data-k="${k}"><span>${esc(NT[k][0])}</span><small>${n} yanlış</small></button>`).join('')}</section>`:'')+(Y.length?`<section class="sec"><h2>Konulara göre yanlışların</h2>${s(K).map(([t,n])=>`<button class="tp" data-x="konuY" data-t="${t}"><span>${KONU[t]}</span><small>${n} yanlış</small></button>`).join('')}</section>`:'');
+}
 function vTekrar(){
   const y=sec(QL.filter(q=>!q.s),'yanlis').length,f=sec(QL.filter(q=>!q.s),'yer').length;
-  return `<header class="top"><div class="w"><h1>Tekrar</h1><p>Yanlış yaptığın soru, doğru çözene kadar burada kalır.</p></div></header><div class="w"><section class="sec"><div class="two"><button data-x="liste" data-f="yanlis" ${y?'':'disabled'}><b>${y}</b>Yanlışlarım</button><button data-x="liste" data-f="yer" ${f?'':'disabled'}><b>${f}</b>İşaretlediklerim</button></div></section>
+  return `<header class="top"><div class="w"><h1>Tekrar</h1><p>Yanlış yaptığın soru, doğru çözene kadar burada kalır.</p></div></header><div class="w"><section class="sec"><div class="two"><button data-x="liste" data-f="yanlis" ${y?'':'disabled'}><b>${y}</b>Yanlışlarım</button><button data-x="liste" data-f="yer" ${f?'':'disabled'}><b>${f}</b>İşaretlediklerim</button></div></section>${yanlisHtml()}
   <section class="sec"><h2>Soru ara</h2><input type="search" id="ara" placeholder="Örnek: hatve, turnike, kimlik sorma" aria-label="Soru ara" value="${esc(ara)}" autocomplete="off"><div id="arl">${araHtml()}</div></section></div>`;
 }
 function gorsel(k){
@@ -228,10 +253,18 @@ function parcalar(q){
   return `<figure class="sahne"><h3>${S?BAS[v.p]:'Şıklardaki terimler'}</h3>${S}<ul class="lg">${v.m.map(([h,p,o])=>`<li class="${o===1?'d':o===2?'n':''}"><i>${h}</i><span><b>${esc(TR[p][0])}:</b> ${esc(TR[p][1])}</span></li>`).join('')}</ul></figure>`;
 }
 function bilgi(q){
-  const n=NT[q.k];if(!n)return'';
-  return `<section class="kb"><h3>${esc(n[0])}</h3><p>${esc(n[1])}</p><p><strong>Aklında kalsın</strong>${esc(n[2])}</p>${n[3]?`<p><strong>Dikkat</strong>${esc(n[3])}</p>`:''}</section>`;
+  const n=NT[q.k],m=!q.f&&!q.v&&SM[q.k];if(!n)return'';
+  return `<section class="kb"><h3>${esc(n[0])}</h3>${m?sema(m):''}<p>${esc(n[1])}</p><p><strong>Aklında kalsın</strong>${esc(n[2])}</p>${n[3]?`<p><strong>Dikkat</strong>${esc(n[3])}</p>`:''}</section>`;
 }
 function kok(q){let s='',p=0;for(const [a,b] of q.u||[]){s+=esc(q.q.slice(p,a))+'<u>'+esc(q.q.slice(a,b))+'</u>';p=b}return s+esc(q.q.slice(p))}
+// silah sorularında adım adım oynatılan ateşleme döngüsü
+const dgYazi=n=>{const [a,b]=DONGU.adim[n];return `<strong>${n+1}. ${a}</strong> ${b}`};
+const dongu=q=>{const n=q.t==='silah'?DONGU.bas[q.k]:null;return n==null?'':`<figure class="dg" data-n="${n}"><h3>Silahın içinde ne oluyor?</h3>${DONGU.svg}<p class="dgy" aria-live="polite">${dgYazi(n)}</p><div class="dgb"><button class="btn b2" data-x="dg" data-v="-1" aria-label="Önceki adım">${ic('geri').replace('<svg','<svg width="22"')}</button><button class="btn" data-x="dgo">Oynat</button><button class="btn b2 dgi" data-x="dg" data-v="1" aria-label="Sonraki adım">${ic('geri').replace('<svg','<svg width="22"')}</button></div></figure>`};
+const dgGit=(f,n)=>{n=(n+7)%7;f.dataset.n=n;f.querySelector('.dgy').innerHTML=dgYazi(n)};
+let dgz=0;const dgDur=()=>{clearInterval(dgz);dgz=0;for(const b of document.querySelectorAll('[data-x=dgo]'))b.textContent='Oynat'};
+// aynı bilgi kartına bağlı öteki sorular: önce çözülmeyenler, sonra yanlışlar
+const benzer=q=>{const p=x=>{const a=A(x.i);return a?a[1]?2:1:0};return QL.filter(x=>x.k===q.k&&!x.s&&x.i!==key(q.i)).sort((a,b)=>p(a)-p(b)).slice(0,10)};
+const benzerD=q=>{const n=benzer(q).length;return n&&!R.geri?`<button class="btn b2 bnz" data-x="benzer">Benzer ${n} soru çöz</button>`:''};
 // Cevap işaretlenince hemen gösterilsin mi? (yalnız 'Sınav bitince' seçilen denemede hayır)
 const gorur=()=>!R.sinav||R.an;
 const puanS=()=>{let d=0,y=0;for(const id in R.cev)R.cev[id]===Q[id].a?d++:y++;return `${d} doğru, ${y} yanlış`};
@@ -240,10 +273,16 @@ function vSoru(){
   return `<div class="sx"><div class="w"><button class="ic" data-x="cik" aria-label="Çık">${ic('geri')}</button><div class="m">${R.p+1} / ${n}<small>${gorur()&&!R.acik&&Object.keys(R.cev).length?puanS():esc(R.ad)}</small></div>${R.sinav?`<span class="tm" id="tm">${sureYaz()}</span>`:''}<button class="ic" data-x="yer" aria-pressed="${F(q.i)}" aria-label="Soruyu işaretle" style="color:var(--opt)">${ic('yer',F(q.i))}</button><button class="ic" data-x="gez" aria-label="Bütün sorular">${ic('nav')}</button></div><div class="pb"><i style="width:${(R.p+1)/n*100}%"></i></div></div>
   <article class="w q"><small>${ad(q.i)} · ${KONU[q.t]}</small><p class="st">${kok(q)}</p>
   <div>${q.o.map((o,i)=>{let k='',e='';if(goster){if(i===q.a){k='ok';e=c===i?'Doğru bildin':'Doğru cevap'}else if(c===i){k='no';e='Senin cevabın'}}else if(c===i)k='sec';return `<button class="op ${k}" data-x="sik" data-c="${i}" ${goster?'disabled':''} aria-pressed="${c===i}"><b>${H[i]}</b><span>${e?`<em>${e}</em>`:''}${esc(o)}</span></button>`}).join('')}</div>
-  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}<h3 class="g">${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p>${esc(q.w)}</p><h3 class="r">${q.u?'Diğerleri neden cevap değil?':'Diğerleri neden yanlış?'}</h3><dl>${q.g.map(([a,t])=>`<div><dt>${[...a].join(', ')}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${parcalar(q)}${bilgi(q)}${q.f?gorsel(q.f):''}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
-  <div class="alt"><div class="w"><button class="btn b2" data-x="on" ${R.p?'':'disabled'} aria-label="Önceki soru">${ic('geri').replace('<svg','<svg width="22"')}</button>${R.sinav?`<button class="btn b2" data-x="bitir">Bitir</button>`:goster||c!=null?`<button class="btn b2" data-x="cik">Listeye dön</button>`:`<button class="btn b2" data-x="goster">Cevabı gör</button>`}<button class="btn" data-x="${R.p<n-1?'son':R.sinav?'bitir':'cik'}">${R.p<n-1?c!=null||R.acik?'Sonraki':'Boş geç':R.sinav?'Sınavı bitir':'Bitti'}</button></div></div>`;
+  ${goster?`<div class="ac" id="ac">${c>=0&&c!=null?`<p class="hk ${c===q.a?'d':'y'}" id="hk" role="status">${c===q.a?'Doğru bildin.':`Yanlış. Doğru cevap ${H[q.a]}.`}</p>`:''}<h3 class="g">${q.u?`Cevap neden ${H[q.a]}?`:`Neden ${H[q.a]} doğru?`}</h3><p>${esc(q.w)}</p><h3 class="r">${q.u?'Diğerleri neden cevap değil?':'Diğerleri neden yanlış?'}</h3><dl>${q.g.slice().sort((a,b)=>b[0].includes(H[c]||'-')-a[0].includes(H[c]||'-')).map(([a,t])=>`<div class="${c!==q.a&&a.includes(H[c]||'-')?'sen':''}"><dt>${[...a].join(', ')}</dt><dd>${c!==q.a&&a.includes(H[c]||'-')?'<b>Senin cevabın</b>':''}${esc(t)}</dd></div>`).join('')}</dl>${q.n?`<p class="nt"><b>Not:</b> ${esc(q.n)}</p>`:''}${parcalar(q)}${dongu(q)}${bilgi(q)}${q.f?gorsel(q.f):''}${benzerD(q)}${q.y?`<p class="sm" style="margin-top:16px">Bu soru şurada da çıktı: ${q.y.map(ad).join('; ')}</p>`:''}</div>`:''}</article>
+  <div class="alt"><div class="w"><button class="btn b2" data-x="on" ${R.p?'':'disabled'} aria-label="Önceki soru">${ic('geri').replace('<svg','<svg width="22"')}</button>${R.sinav?`<button class="btn b2" data-x="bitir">Bitir</button>`:goster||c!=null?`<button class="btn b2" data-x="cik">${R.geri?'Soruma dön':'Listeye dön'}</button>`:`<button class="btn b2" data-x="goster">Cevabı gör</button>`}<button class="btn" data-x="${R.p<n-1?'son':R.sinav?'bitir':'cik'}">${R.p<n-1?c!=null||R.acik?'Sonraki':'Boş geç':R.sinav?'Sınavı bitir':R.geri?'Soruma dön':'Bitti'}</button></div></div>`;
 }
 const sureYaz=()=>R.lim?sure(Math.max(0,R.lim-R.ge)):sure(R.ge);
+// hangi konu en çok puan kaybettirdi: önce 60'ın altında kalan bölüm, sonra yanlış+boş sayısı
+function oncelik(T,r){
+  const kal=t=>(yuz(t==='silah'?r.s:r.g)??100)<BARAJ,e=t=>T[t][2]-T[t][0];
+  const L=Object.keys(T).filter(e).sort((a,b)=>kal(b)-kal(a)||e(b)-e(a)).slice(0,3);
+  return L.length?`<section class="sec"><h2>Önce bunlara çalış</h2><p class="sm">En çok puanı bu konularda bıraktın. Dokun, kaçırdığın soruları çözümüyle gör.</p>${L.map(t=>`<button class="tp" data-x="eksik" data-t="${t}"><span>${KONU[t]}</span><small>${e(t)} kaçan soru</small></button>`).join('')}</section>`:'';
+}
 function vSonuc(){
   const r=S.r[sonucId];if(!r){tab='deneme';return vDeneme()}
   const T={};for(const id of r.ids){const t=T[Q[id].t]=T[Q[id].t]||[0,0,0];t[2]++;const c=r.cev[id];if(c!=null)c===Q[id].a?t[0]++:t[1]++}
@@ -252,6 +291,7 @@ function vSonuc(){
   <div class="row" style="margin-top:14px"><button class="btn" data-x="incele" data-v="y">Yanlış ve boşları incele</button><button class="btn b2" data-x="incele" data-v="h">Hepsini incele</button></div></div></header>
   <div class="w"><section class="krr ${K.ok?'':'n'}" role="status"><h2>${K.b}</h2>${K.p!=null?`<p><b class="pu">${sayi(K.p)}</b> sınav puanı</p>`:''}<p>${K.m}</p><dl>${K.B.map(([a,x,e])=>`<div class="${x==null?'':x<60?'y':'d'}"><dt>${a}</dt><dd>${x==null?'Girilmedi':`${sayi(x)} puan, ${x<60?'kaldın':'geçtin'}`}${x!=null&&x<60?`<small>${e}</small>`:''}</dd></div>`).join('')}</dl></section>
   ${s[1]?`<section class="sec">${atisSec(r.at,'atis')}</section>`:''}
+  ${oncelik(T,r)}
   <section class="sec"><h2>Konulara göre</h2><div class="cols">${Object.entries(KONU).filter(([t])=>T[t]).map(([t,a])=>`<button class="tp" data-go="konu-${t}"><span>${a}</span><small>${T[t][0]} / ${T[t][2]}</small><span class="bar"><i style="width:${T[t][0]/T[t][2]*100}%"></i><i style="width:${T[t][1]/T[t][2]*100}%"></i></span></button>`).join('')}</div></section>
   <section class="sec"><h2>Puan nasıl hesaplanır?</h2><p><b>Silahsız sınav:</b> Yalnız genel bölüme bakılır. En az 60 puan gerekir, yani 100 soruda 60 doğru.</p><p style="margin-top:8px"><b>Silahlı sınav:</b> Genel bölüm, silah bilgisi ve atış ayrı ayrı 100 puan üzerinden değerlendirilir. Üçünün her birinden en az 60 gerekir: 60 doğru, 25 silah sorusunda 15 doğru, 5 fişekte 3 isabet (en fazla 2 ıska). Bir bölümün yüksek puanı ötekinin eksiğini kapatmaz.</p><p style="margin-top:8px"><b>Sınav puanı:</b> Genel puanın yarısı, silah puanının dörtte biri ve atış puanının dörtte biri toplanır.</p><p class="sm" style="margin-top:8px">Kaynak: 5188 sayılı Kanunun uygulama yönetmeliği, madde 39 (Temmuz 2025 değişikliği). Hesapta soruların eşit puanlı olduğu ve her isabetin 20 puan ettiği varsayılır.</p></section></div>`;
 }
@@ -306,13 +346,19 @@ function sik(c){
   R.cev[id]=c;yanitla(id,c);if(R.sinav)oturum(R);const y=scrollY;ciz();scrollTo(0,y);
   const a=$('hk');if(a&&a.getBoundingClientRect().top>innerHeight-260)a.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
-const cik=()=>{const d=R.don;if(R.sinav)oturum(R);R=null;tab=d||'deneme';if(tab==='sonuc'&&!sonucId)tab='deneme';ciz(true)};
+const cik=()=>{if(R.geri){R=R.geri;ciz(true);return}const d=R.don;if(R.sinav)oturum(R);R=null;tab=d||'deneme';if(tab==='sonuc'&&!sonucId)tab='deneme';ciz(true)};
 const X={
   ekle(){
     if(ist){ist.prompt();ist=null;return}
     const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
     dlg.innerHTML=`<h2>Telefona ekle</h2><ol>${(ios?['Bu sayfayı Safari ile aç.','Paylaş düğmesine dokun (kareden çıkan ok).','“Ana Ekrana Ekle”yi seç.','“Ekle”ye dokun. Simge ana ekranına gelir.']:['Bu sayfayı Chrome ile aç.','Sağ üstteki üç noktaya dokun.','“Ana ekrana ekle” ya da “Uygulamayı yükle”yi seç.','Onayla. Simge ana ekranına gelir.']).map(x=>`<li>${x}</li>`).join('')}</ol><div class="row sec"><button class="btn" data-x="kapat">Tamam</button></div>`;dlg.showModal();
   },
+  dg(b){dgDur();const f=b.closest('.dg');dgGit(f,+f.dataset.n+ +b.dataset.v)},
+  dgo(b){if(dgz){dgDur();return}const f=b.closest('.dg');b.textContent='Durdur';dgGit(f,0);dgz=setInterval(()=>{const n=+f.dataset.n+1;if(!f.isConnected||n>6){dgDur();return}dgGit(f,n)},2600)},
+  benzer(){const q=Q[R.ids[R.p]];if(R.sinav)oturum(R);calis(benzer(q).map(x=>x.i),0,NT[q.k][0],{geri:R})},
+  konuY(b){const t=b.dataset.t;calis(sec(tekil(t),'yanlis').map(q=>q.i),0,'Yanlışlarım: '+KONU[t])},
+  kartY(b){const k=b.dataset.k;calis(sec(QL.filter(q=>!q.s),'yanlis').filter(q=>q.k===k).map(q=>q.i),0,NT[k][0])},
+  eksik(b){const r=S.r[sonucId],t=b.dataset.t;calis(r.ids.filter(i=>Q[i].t===t&&r.cev[i]!==Q[i].a),0,KONU[t],{cev:{...r.cev},acik:true})},
   kapat(b){b.closest('dialog').close()},kur(b){kurAc(b.dataset.e)},
   kb(b){kur.b=b.dataset.v;dlg.innerHTML=kur.c()},kd(b){kur.d=+b.dataset.v;dlg.innerHTML=kur.c()},ka(b){kur.an=+b.dataset.v;dlg.innerHTML=kur.c()},basla,
   devam(){R=S.o;ciz(true)},bitir(){if(dlg.open)dlg.close();bitirSor()},bitirE:bitir,gez,cik,
@@ -350,7 +396,7 @@ async function yukle(){
   const r=await fetch('sorular.json');if(!r.ok)throw 0;let m='';
   if(r.body){const o=r.body.getReader(),d=new TextDecoder;let n=0;for(;;){const {done,value}=await o.read();if(done)break;n+=value.length;m+=d.decode(value,{stream:true});$('yp').value=n/1024;$('yd').textContent=`Sorular yükleniyor: ${Math.round(n/1024)} KB`}m+=d.decode()}else m=await r.text();
   const g=await(await fetch('gorseller.json')).json();for(const f of g)FG[f.k]=f;
-  const n=await(await fetch('notlar.json')).json();NT=n.not_;TR=n.terim;
+  const n=await(await fetch('notlar.json')).json();NT=n.not_;TR=n.terim;SM=n.sema;
   QL=JSON.parse(m);for(const q of QL){Q[q.i]=q;q.e=q.i.split('-')[0];q.z=kucuk(q.q+' '+q.o[q.a])}SN=[...new Set(QL.map(q=>q.e))];
 }
 async function start(){
